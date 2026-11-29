@@ -2276,10 +2276,10 @@
     elpaBuild {
       pname = "denote-sequence";
       ename = "denote-sequence";
-      version = "0.3.3.0.20261121.4";
+      version = "0.3.3.0.20261128.7";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/denote-sequence-0.3.3.0.20261121.4.tar";
-        sha256 = "0brxigv282kpq62hlgx7ja0f32fj9m6j6srlnnsc6jnb0vmyny38";
+        url = "https://elpa.gnu.org/devel/denote-sequence-0.3.3.0.20261128.7.tar";
+        sha256 = "0bfrx3d53cksdjp9890z057nx76n3dz2n6q96gh22br165lsjq8r";
       };
       packageRequires = [ denote ];
       meta = {
@@ -2384,10 +2384,10 @@
     elpaBuild {
       pname = "dicom";
       ename = "dicom";
-      version = "1.6.0.20260821.0";
+      version = "1.6.0.20261128.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/dicom-1.6.0.20260821.0.tar";
-        sha256 = "1sicw18rpym8v8d65nwfp52dphj73absb6gvx1nlz5zp1zmqy2b4";
+        url = "https://elpa.gnu.org/devel/dicom-1.6.0.20261128.1.tar";
+        sha256 = "17glv8b5451rmi3ijdhp11qb7di0kgx1959aykqp5yzqbs6w8g6w";
       };
       packageRequires = [ compat ];
       meta = {
@@ -5462,10 +5462,10 @@
     elpaBuild {
       pname = "leaf";
       ename = "leaf";
-      version = "4.5.6.0.20261128.0";
+      version = "4.5.6.0.20261128.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/leaf-4.5.6.0.20261128.0.tar";
-        sha256 = "0ja0g1gj3dpcgd71plh1h0pfsq9dwf6drzl8bn3r1yn076vxqfpp";
+        url = "https://elpa.gnu.org/devel/leaf-4.5.6.0.20261128.1.tar";
+        sha256 = "121j81s2sfzvn05dr1kh8iiqp2mrh9ki4w3mqmrg2ylk6prh6bpq";
       };
       packageRequires = [ ];
       meta = {
@@ -6867,10 +6867,10 @@
     elpaBuild {
       pname = "orderless";
       ename = "orderless";
-      version = "1.8.0.20261013.1";
+      version = "1.8.0.20261128.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/orderless-1.8.0.20261013.1.tar";
-        sha256 = "1h734q76khv8lnq3sra0q7mvswr488hxz8my2cs6js1kzyyhmi1j";
+        url = "https://elpa.gnu.org/devel/orderless-1.8.0.20261128.2.tar";
+        sha256 = "14kc3rwmjz38dd8ws4wzxhd6939fsazghpjyjhcdi776j5gf8rxc";
       };
       packageRequires = [ compat ];
       meta = {
@@ -6889,10 +6889,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261123.1090";
+      version = "10.0pre0.20261128.1092";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261123.1090.tar";
-        sha256 = "0nr8fha6njhlyaxf42byiy4xpxw349bbrcrlr33i4jlmqivcp90x";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261128.1092.tar";
+        sha256 = "0ybg654waxzjv7dkh286bdc1zsvqz5i39g62dww1xid260vs1am7";
       };
       packageRequires = [ compat ];
       meta = {
@@ -7036,10 +7036,10 @@
     elpaBuild {
       pname = "org-modern";
       ename = "org-modern";
-      version = "1.15.0.20261116.4";
+      version = "1.15.0.20261128.5";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-modern-1.15.0.20261116.4.tar";
-        sha256 = "12fg5fg40mkbqfxq1aaxbb052asfl97il954s0y3vpxrr2c8fdpl";
+        url = "https://elpa.gnu.org/devel/org-modern-1.15.0.20261128.5.tar";
+        sha256 = "0s42lvg0y8whss9nvaccvx68g589k0r6r7rjmj57x3scy6gkjp5w";
       };
       packageRequires = [
         compat
@@ -7216,10 +7216,10 @@
     elpaBuild {
       pname = "osm";
       ename = "osm";
-      version = "2.5.0.20261025.4";
+      version = "2.5.0.20261128.7";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/osm-2.5.0.20261025.4.tar";
-        sha256 = "0gchp58b49clw2ripi1c2ryxp7kqzgs4p2cb7a0pq99mxp5jy3lh";
+        url = "https://elpa.gnu.org/devel/osm-2.5.0.20261128.7.tar";
+        sha256 = "0bh7fqfc3wvxgalqb9k98sp1wirjz6g3q5ask5w4f30lb615lg9j";
       };
       packageRequires = [ compat ];
       meta = {
@@ -10105,10 +10105,10 @@
     elpaBuild {
       pname = "tramp";
       ename = "tramp";
-      version = "2.8.2.4.0.20261030.0";
+      version = "2.8.2.5.0.20261129.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/tramp-2.8.2.4.0.20261030.0.tar";
-        sha256 = "0zyrrp3j5jy0avrv61plhvlya1j95yrdswacvzf9waml3k063rpr";
+        url = "https://elpa.gnu.org/devel/tramp-2.8.2.5.0.20261129.0.tar";
+        sha256 = "173zqn91c9yj4bsgi2611mhw6l8gdn4f5yqrbkmgqlir3c3lh084";
       };
       packageRequires = [ ];
       meta = {
@@ -10838,10 +10838,10 @@
     elpaBuild {
       pname = "vertico";
       ename = "vertico";
-      version = "2.15.0.20261126.2";
+      version = "2.15.0.20261128.3";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/vertico-2.15.0.20261126.2.tar";
-        sha256 = "1h5yk8h4hjfw994zm2zdpy9p124ipgrawxkh1yqp9rjvf7ngklqz";
+        url = "https://elpa.gnu.org/devel/vertico-2.15.0.20261128.3.tar";
+        sha256 = "0w958l4lr18rr89wz6ak98yf2drmj02r1izkafc9370736jy71ap";
       };
       packageRequires = [ compat ];
       meta = {

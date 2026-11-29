@@ -9867,10 +9867,10 @@
     elpaBuild {
       pname = "tramp";
       ename = "tramp";
-      version = "2.8.2.4";
+      version = "2.8.2.5";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/tramp-2.8.2.4.tar";
-        sha256 = "1nmvnzi5a5v7wxr1kzz1g1xcdymd4da0kygfzcsd746nmyqxipvs";
+        url = "https://elpa.gnu.org/packages/tramp-2.8.2.5.tar";
+        sha256 = "0qc71ydbn3r25c3shm153i3ngjh0wlv9ngx7hha1l00zy3mshvix";
       };
       packageRequires = [ ];
       meta = {
