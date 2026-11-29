@@ -3091,10 +3091,10 @@
     elpaBuild {
       pname = "hermes";
       ename = "hermes";
-      version = "0.9.1";
+      version = "0.9.5";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/hermes-0.9.1.tar";
-        sha256 = "17qvmpna9grnsnpx5khch5kpx5r7wzp7dxs7fj00cd1r7zc5q29c";
+        url = "https://elpa.nongnu.org/nongnu/hermes-0.9.5.tar";
+        sha256 = "1a4mnw5yhgqg9qr3121835r4lbzssdpfz815wx87ayplhdh2phnq";
       };
       packageRequires = [
         keymap-popup
@@ -3951,10 +3951,10 @@
     elpaBuild {
       pname = "mastodon";
       ename = "mastodon";
-      version = "2.1.8";
+      version = "2.1.9";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/mastodon-2.1.8.tar";
-        sha256 = "1wq3h0k8wmni4k6vdlw0id546wffncn51sjxic7a60331nvqb0xq";
+        url = "https://elpa.nongnu.org/nongnu/mastodon-2.1.9.tar";
+        sha256 = "0m9xzcgd2lrlbpjmpz5za9w67yv295lnlywwlwbfw4qgzqfnjfng";
       };
       packageRequires = [
         compat
@@ -5009,10 +5009,10 @@
     elpaBuild {
       pname = "racket-mode";
       ename = "racket-mode";
-      version = "1.0.20261025.0";
+      version = "1.0.20261128.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/racket-mode-1.0.20261025.0.tar";
-        sha256 = "0a2jh7nxv8zl2yiy5g2nph1l7zd507l5z17mjr3x1v47xf4dd9rm";
+        url = "https://elpa.nongnu.org/nongnu/racket-mode-1.0.20261128.0.tar";
+        sha256 = "0x6lavi4vfly0h76gviz8lpk8zplaq11ss3vp8wv3ca0j760340d";
       };
       packageRequires = [ compat ];
       meta = {

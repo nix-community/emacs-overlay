@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261125.195";
+      version = "2.1.0snapshot0.20261129.208";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261125.195.tar";
-        sha256 = "1gy6rp8hsizzqdw7kkdwz13pvapgkwmqqkx5w1rn4ijgmx21kp7v";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261129.208.tar";
+        sha256 = "1min5drc1snnyzw995bw45k7zg7w5a3ajn252wxllk326vkxjl3p";
       };
       packageRequires = [
         clojure-mode
@@ -3074,10 +3074,10 @@
     elpaBuild {
       pname = "hermes";
       ename = "hermes";
-      version = "0.9.1.0.20261113.0";
+      version = "0.9.5.0.20261125.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/hermes-0.9.1.0.20261113.0.tar";
-        sha256 = "1rf1qhzr6djzn3kyghvb3hr5pk1pcpvh38pwy817zscc3c4igv81";
+        url = "https://elpa.nongnu.org/nongnu-devel/hermes-0.9.5.0.20261125.0.tar";
+        sha256 = "0av2b06palf8n8476bqsr2x8mv4fxrxgciqrk8psfja0r8hm8awf";
       };
       packageRequires = [
         keymap-popup
@@ -3934,10 +3934,10 @@
     elpaBuild {
       pname = "mastodon";
       ename = "mastodon";
-      version = "2.1.8.0.20261022.85";
+      version = "2.1.9.0.20261129.85";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/mastodon-2.1.8.0.20261022.85.tar";
-        sha256 = "1rm0m3j4j8w71771z3z0x1jyk89fa6qxjjh0fgsdycijfxmz8maa";
+        url = "https://elpa.nongnu.org/nongnu-devel/mastodon-2.1.9.0.20261129.85.tar";
+        sha256 = "0gd26gxrfkcwwjn9kv00qyz29vvdga6g22nhxjgb3l219rlrfhd3";
       };
       packageRequires = [
         compat
@@ -4922,10 +4922,10 @@
     elpaBuild {
       pname = "projectile";
       ename = "projectile";
-      version = "3.5.0snapshot0.20261126.114";
+      version = "3.5.0snapshot0.20261129.117";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/projectile-3.5.0snapshot0.20261126.114.tar";
-        sha256 = "153334q6j52rrc9dsivngg5slq146b4pga23kx19rpq2a3lg5s48";
+        url = "https://elpa.nongnu.org/nongnu-devel/projectile-3.5.0snapshot0.20261129.117.tar";
+        sha256 = "0fdlc517sx3hvg39fb80h9m0vasp2m5h27nwqzllffzpzq0m817z";
       };
       packageRequires = [ compat ];
       meta = {
@@ -4943,10 +4943,10 @@
     elpaBuild {
       pname = "proof-general";
       ename = "proof-general";
-      version = "4.6snapshot0.20261127.440";
+      version = "4.6snapshot0.20261129.446";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/proof-general-4.6snapshot0.20261127.440.tar";
-        sha256 = "0bzhh3mn0bnkqib9r9yjs5cdfz07kwk18s6047h2wn6mhsb2bpnf";
+        url = "https://elpa.nongnu.org/nongnu-devel/proof-general-4.6snapshot0.20261129.446.tar";
+        sha256 = "013p0p79hv2nhrqyi6zavspl5xwb0afkf2rin5q3c8jldqkgcmwl";
       };
       packageRequires = [ ];
       meta = {
@@ -4987,10 +4987,10 @@
     elpaBuild {
       pname = "racket-mode";
       ename = "racket-mode";
-      version = "1.0.20261025.0";
+      version = "1.0.20261128.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/racket-mode-1.0.20261025.0.tar";
-        sha256 = "00nw2ngff5j4wij8zp5kksc8dar04kwypnwanjli6426ixi5crf6";
+        url = "https://elpa.nongnu.org/nongnu-devel/racket-mode-1.0.20261128.0.tar";
+        sha256 = "1virx2zh6y32bcl8rnb64x88cs6r23sci6ngcwyfnyxfbvjlsv7i";
       };
       packageRequires = [ compat ];
       meta = {
@@ -5050,10 +5050,10 @@
     elpaBuild {
       pname = "raku-mode";
       ename = "raku-mode";
-      version = "0.2.1.0.20261125.7";
+      version = "0.2.1.0.20261128.13";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/raku-mode-0.2.1.0.20261125.7.tar";
-        sha256 = "0vfmq7xxbrw0xr2spjg2yk411fsl0820gr98jchcm7h0s0brxhdn";
+        url = "https://elpa.nongnu.org/nongnu-devel/raku-mode-0.2.1.0.20261128.13.tar";
+        sha256 = "1057p0i4sqvcqzwj0vyb5kfya29rz02ldxvbqiyd5v5zcrkvqcxv";
       };
       packageRequires = [ ];
       meta = {
@@ -5417,10 +5417,10 @@
     elpaBuild {
       pname = "simple-httpd";
       ename = "simple-httpd";
-      version = "1.8.0.20261113.0";
+      version = "1.8.0.20261128.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/simple-httpd-1.8.0.20261113.0.tar";
-        sha256 = "1fyg892dhc2c40yjb72gkc4qzqlr2djfw3c8mkqm4nrzpri3yyaf";
+        url = "https://elpa.nongnu.org/nongnu-devel/simple-httpd-1.8.0.20261128.1.tar";
+        sha256 = "1a84yxmlvggf7k636kcdxf8z8kw1ik2f7faji82xijils4rka5cg";
       };
       packageRequires = [ compat ];
       meta = {
@@ -5503,10 +5503,10 @@
     elpaBuild {
       pname = "solarized-theme";
       ename = "solarized-theme";
-      version = "2.2.0.0.20261114.16";
+      version = "2.2.0.0.20261128.21";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/solarized-theme-2.2.0.0.20261114.16.tar";
-        sha256 = "1mrimbfv1dgzqwx65mwwm8g81bnd15iccwsxsdkaxkgsmdancfnj";
+        url = "https://elpa.nongnu.org/nongnu-devel/solarized-theme-2.2.0.0.20261128.21.tar";
+        sha256 = "087azaxr2v10nqj8mj1r3lf9i5r5simja9v9y1y6j4mgxbj4lchh";
       };
       packageRequires = [ ];
       meta = {
@@ -6607,10 +6607,10 @@
     elpaBuild {
       pname = "zenburn-theme";
       ename = "zenburn-theme";
-      version = "2.11.0.0.20260901.3";
+      version = "2.11.0.0.20261129.11";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/zenburn-theme-2.11.0.0.20260901.3.tar";
-        sha256 = "0sbm9n865klpggg6plmm3v7pb3082xgax3bxlv9b6mg2wifjiaim";
+        url = "https://elpa.nongnu.org/nongnu-devel/zenburn-theme-2.11.0.0.20261129.11.tar";
+        sha256 = "1j9vjb0d3bslmkzfxgkp5n9y5wqd0zi1m64cp311zkp6l3b76ar4";
       };
       packageRequires = [ ];
       meta = {
