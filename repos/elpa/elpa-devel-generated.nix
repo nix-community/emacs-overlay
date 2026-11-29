@@ -5266,10 +5266,10 @@
     elpaBuild {
       pname = "jsonrpc";
       ename = "jsonrpc";
-      version = "1.0.30.0.20261115.4";
+      version = "1.0.30.0.20261128.5";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/jsonrpc-1.0.30.0.20261115.4.tar";
-        sha256 = "1hsqjby1y4adaw7mnci7k6ibs8dccmkflzdns35wcssf8332nj9j";
+        url = "https://elpa.gnu.org/devel/jsonrpc-1.0.30.0.20261128.5.tar";
+        sha256 = "067yhxrmnhdpds49srx6zw29slwaj1rbhfq13lzz5ff86zj3r30f";
       };
       packageRequires = [ ];
       meta = {
