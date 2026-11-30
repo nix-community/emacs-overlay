@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261129.208";
+      version = "2.1.0snapshot0.20261129.230";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261129.208.tar";
-        sha256 = "1min5drc1snnyzw995bw45k7zg7w5a3ajn252wxllk326vkxjl3p";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261129.230.tar";
+        sha256 = "11rpdizp2fi8kbinvw741grwf809y3ldysnvpb963nbj6p03irkj";
       };
       packageRequires = [
         clojure-mode
@@ -3025,10 +3025,10 @@
     elpaBuild {
       pname = "helm";
       ename = "helm";
-      version = "4.0.9.0.20261121.22";
+      version = "4.0.9.0.20261129.27";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261121.22.tar";
-        sha256 = "1gg6y9ia7szcaxyhfbn1p8znhwwa3pj54585jf5cwik0xacz07rf";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261129.27.tar";
+        sha256 = "1jdvpbxvsgp8gyp6qvyd411rcxmznl6s402f9dbgwrpq24s1q76x";
       };
       packageRequires = [
         helm-core
@@ -3050,10 +3050,10 @@
     elpaBuild {
       pname = "helm-core";
       ename = "helm-core";
-      version = "4.0.9.0.20261121.22";
+      version = "4.0.9.0.20261129.27";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261121.22.tar";
-        sha256 = "0nbkp08in2lii2r0jsg0m7nfbfgmf3h9xf1vjwkn408sx6knljdn";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261129.27.tar";
+        sha256 = "0y3i199pin4hgx7ig46ybgqy76x39digfjd3znzh6r5f368q95bb";
       };
       packageRequires = [ async ];
       meta = {
@@ -4922,10 +4922,10 @@
     elpaBuild {
       pname = "projectile";
       ename = "projectile";
-      version = "3.5.0snapshot0.20261129.117";
+      version = "3.6.0snapshot0.20261129.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/projectile-3.5.0snapshot0.20261129.117.tar";
-        sha256 = "0fdlc517sx3hvg39fb80h9m0vasp2m5h27nwqzllffzpzq0m817z";
+        url = "https://elpa.nongnu.org/nongnu-devel/projectile-3.6.0snapshot0.20261129.0.tar";
+        sha256 = "0zahn5s04fchs97ijllb7fnfl804gvns19xlvvjjnk6cmrrwg7ib";
       };
       packageRequires = [ compat ];
       meta = {
@@ -6607,10 +6607,10 @@
     elpaBuild {
       pname = "zenburn-theme";
       ename = "zenburn-theme";
-      version = "2.11.0.0.20261129.11";
+      version = "2.11.0.0.20261129.12";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/zenburn-theme-2.11.0.0.20261129.11.tar";
-        sha256 = "1j9vjb0d3bslmkzfxgkp5n9y5wqd0zi1m64cp311zkp6l3b76ar4";
+        url = "https://elpa.nongnu.org/nongnu-devel/zenburn-theme-2.11.0.0.20261129.12.tar";
+        sha256 = "0zzj9mg2ayji4q1nzx3aq2zxa2zvvppx04lvwajd6p8m5bp9nxzx";
       };
       packageRequires = [ ];
       meta = {

@@ -4944,10 +4944,10 @@
     elpaBuild {
       pname = "projectile";
       ename = "projectile";
-      version = "3.4.0";
+      version = "3.5.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/projectile-3.4.0.tar";
-        sha256 = "14awc69qxq4xpz7k5hm4jsqsf9krgwf07w5k6yg5ibzk3x0prypn";
+        url = "https://elpa.nongnu.org/nongnu/projectile-3.5.0.tar";
+        sha256 = "1s39134bcmada253x7y818mxdrg2xklhsnih07ig5lwnnrps958c";
       };
       packageRequires = [ compat ];
       meta = {
