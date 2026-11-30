@@ -1414,10 +1414,10 @@
     elpaBuild {
       pname = "company";
       ename = "company";
-      version = "1.3.1.0.20261127.2";
+      version = "1.3.1.0.20261130.5";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/company-1.3.1.0.20261127.2.tar";
-        sha256 = "0wkq6fg43rq72231gckpvdxiksigvnsyw78jhw74nclsbr46xg8b";
+        url = "https://elpa.gnu.org/devel/company-1.3.1.0.20261130.5.tar";
+        sha256 = "1i0a83zcqzcyhkpadng8mw1aa4qlnhlz9igg0r1gpv44yhs7waxc";
       };
       packageRequires = [ posframe ];
       meta = {
@@ -1596,10 +1596,10 @@
     elpaBuild {
       pname = "consult-denote";
       ename = "consult-denote";
-      version = "0.5.1.0.20261120.8";
+      version = "0.5.1.0.20261130.12";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/consult-denote-0.5.1.0.20261120.8.tar";
-        sha256 = "0igriphw9jjvv2jvf3r4spsdqbgqpd6z61hd5dd8k4dw9j6dx63v";
+        url = "https://elpa.gnu.org/devel/consult-denote-0.5.1.0.20261130.12.tar";
+        sha256 = "01g2cdlwzgd4r9dy319myhjqa6mb4wj253f43l2wpls4gapphilk";
       };
       packageRequires = [
         consult
@@ -4740,10 +4740,10 @@
     elpaBuild {
       pname = "hyperbole";
       ename = "hyperbole";
-      version = "9.3.2.0.20261129.32";
+      version = "9.3.2.0.20261129.36";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/hyperbole-9.3.2.0.20261129.32.tar";
-        sha256 = "177clmb8bi3yy55595zbrkpq6pna48m4asg9yq3nbga7r35hd6h2";
+        url = "https://elpa.gnu.org/devel/hyperbole-9.3.2.0.20261129.36.tar";
+        sha256 = "0k8agdajxl9rywd319f3qyh6xf30lgr5aq5mirbbbd2b5fzxgyzq";
       };
       packageRequires = [ ];
       meta = {
@@ -6889,10 +6889,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261129.1141";
+      version = "10.0pre0.20261129.1142";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261129.1141.tar";
-        sha256 = "008ph71iyv2k9dci989dmis94i8azyhxjav7z5sm1fhcimxi0gm1";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261129.1142.tar";
+        sha256 = "10h89imjigpcfvk4g7d4r0l341ckcgvc83iiwry6asqjz1h1afah";
       };
       packageRequires = [ compat ];
       meta = {
@@ -10615,10 +10615,10 @@
     elpaBuild {
       pname = "valign";
       ename = "valign";
-      version = "3.1.1.0.20260416.235856";
+      version = "3.1.1.0.20261129.8";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/valign-3.1.1.0.20260416.235856.tar";
-        sha256 = "1apwa8sb1bpsrkk81q0z9qir71s5naiva16hn2vdjrn4cd1kzcdb";
+        url = "https://elpa.gnu.org/devel/valign-3.1.1.0.20261129.8.tar";
+        sha256 = "17j9i80i42hqhm1kqqk3nchy14syr8nilb5bp06lspfiw1n4ykl8";
       };
       packageRequires = [ ];
       meta = {
