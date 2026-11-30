@@ -461,10 +461,10 @@
     elpaBuild {
       pname = "auctex";
       ename = "auctex";
-      version = "14.2.0.0.20261126.44";
+      version = "14.2.0.0.20261129.45";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/auctex-14.2.0.0.20261126.44.tar";
-        sha256 = "08xry4vg692ypi39amgqcnh0bpscgr88ggmsh6rnm2nv4frlqm0r";
+        url = "https://elpa.gnu.org/devel/auctex-14.2.0.0.20261129.45.tar";
+        sha256 = "1i7cnmsgyxm4ahykinqx1r1mrz108wqn9wd5j311ssdr6zlplk9n";
       };
       packageRequires = [ ];
       meta = {
@@ -1342,10 +1342,10 @@
     elpaBuild {
       pname = "colorful-mode";
       ename = "colorful-mode";
-      version = "1.2.6.0.20261126.10";
+      version = "1.2.6.0.20261129.12";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/colorful-mode-1.2.6.0.20261126.10.tar";
-        sha256 = "0zgr3zz66lcjkv5r9l41xw17k81mbinckgg51r4xz5mlm2bk1giq";
+        url = "https://elpa.gnu.org/devel/colorful-mode-1.2.6.0.20261129.12.tar";
+        sha256 = "15gjdg2cwdcnkvgdxrapay6blr7awgvk7zas73iaz2jcmg5k7ay1";
       };
       packageRequires = [
         compat
@@ -4740,10 +4740,10 @@
     elpaBuild {
       pname = "hyperbole";
       ename = "hyperbole";
-      version = "9.3.2.0.20261123.26";
+      version = "9.3.2.0.20261129.32";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/hyperbole-9.3.2.0.20261123.26.tar";
-        sha256 = "136b68dcfy01y2c5d7xjpldd23p42bl8mm7wsimqjqai4cfns18a";
+        url = "https://elpa.gnu.org/devel/hyperbole-9.3.2.0.20261129.32.tar";
+        sha256 = "177clmb8bi3yy55595zbrkpq6pna48m4asg9yq3nbga7r35hd6h2";
       };
       packageRequires = [ ];
       meta = {
@@ -6311,10 +6311,10 @@
     elpaBuild {
       pname = "modus-themes";
       ename = "modus-themes";
-      version = "5.3.0.0.20261031.72";
+      version = "5.3.0.0.20261129.73";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261031.72.tar";
-        sha256 = "1ggdwcfpwm0l5c6wplfyzakksv38i7c7zb1vqwlknffvpkwl08bx";
+        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261129.73.tar";
+        sha256 = "0vhhqhi5fbwwd73zfnqyz439g8rzkfvzbdiwigidhgjjizqjq30q";
       };
       packageRequires = [ ];
       meta = {
@@ -6889,10 +6889,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261128.1092";
+      version = "10.0pre0.20261129.1141";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261128.1092.tar";
-        sha256 = "0ybg654waxzjv7dkh286bdc1zsvqz5i39g62dww1xid260vs1am7";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261129.1141.tar";
+        sha256 = "008ph71iyv2k9dci989dmis94i8azyhxjav7z5sm1fhcimxi0gm1";
       };
       packageRequires = [ compat ];
       meta = {
@@ -7216,10 +7216,10 @@
     elpaBuild {
       pname = "osm";
       ename = "osm";
-      version = "2.5.0.20261128.7";
+      version = "2.5.0.20261129.8";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/osm-2.5.0.20261128.7.tar";
-        sha256 = "0bh7fqfc3wvxgalqb9k98sp1wirjz6g3q5ask5w4f30lb615lg9j";
+        url = "https://elpa.gnu.org/devel/osm-2.5.0.20261129.8.tar";
+        sha256 = "1qp06y1nlqv7bms0alrw0l987l98c0nk8cjrd1b0hx33r80yyffy";
       };
       packageRequires = [ compat ];
       meta = {
