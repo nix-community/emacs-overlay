@@ -4416,10 +4416,10 @@
     elpaBuild {
       pname = "greenbar";
       ename = "greenbar";
-      version = "1.2.261121";
+      version = "1.2.261130";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/greenbar-1.2.261121.tar";
-        sha256 = "0irsiyd473d37q3pgqwlyarsc2qravgmgzb9i72pizdhwvjf2dvp";
+        url = "https://elpa.gnu.org/packages/greenbar-1.2.261130.tar";
+        sha256 = "0dld4fjvlif5mbd0039pn2vshxzblh5vnb63qjcmp5wbd37qf880";
       };
       packageRequires = [ ];
       meta = {
@@ -4658,10 +4658,10 @@
     elpaBuild {
       pname = "hyperbole";
       ename = "hyperbole";
-      version = "9.3.2";
+      version = "9.3.3";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/hyperbole-9.3.2.tar";
-        sha256 = "0cgdjwcyifqkaj56w70572l6lkw5v8xa773pkn1gs77g7kiddpzx";
+        url = "https://elpa.gnu.org/packages/hyperbole-9.3.3.tar";
+        sha256 = "0p6jxlf1nyn3n3z2zwz5dslkv7vz52fl774sqn15mfi86y6a4bw4";
       };
       packageRequires = [ ];
       meta = {
