@@ -589,10 +589,10 @@
     elpaBuild {
       pname = "casual";
       ename = "casual";
-      version = "3.1.0";
+      version = "3.2.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/casual-3.1.0.tar";
-        sha256 = "1msav3zw7fj5na2im8njwzy1mnyr60s7vz0k63bxyraksj1lhxak";
+        url = "https://elpa.nongnu.org/nongnu/casual-3.2.0.tar";
+        sha256 = "1wxsnjw4djaibgbmf6ljgm5f9ym0z0dz9kbrf0vfxmgcp7v53b2k";
       };
       packageRequires = [
         csv-mode
