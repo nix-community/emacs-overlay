@@ -1686,10 +1686,10 @@
     elpaBuild {
       pname = "corfu";
       ename = "corfu";
-      version = "2.16.0.20261101.3";
+      version = "2.16.0.20261201.4";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/corfu-2.16.0.20261101.3.tar";
-        sha256 = "08kqb2i0xgcjm2cwbiwwd2r9wnq0lc1z6kh87nd0aglf5vawvfxn";
+        url = "https://elpa.gnu.org/devel/corfu-2.16.0.20261201.4.tar";
+        sha256 = "0zsl7ph6k35fqly1six901hyw2rc4hxyrl3b4adcz9apl633vg88";
       };
       packageRequires = [ compat ];
       meta = {
@@ -3427,10 +3427,10 @@
     elpaBuild {
       pname = "emureader";
       ename = "emureader";
-      version = "0.4.0.0.20261201.22";
+      version = "0.4.0.0.20261201.25";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/emureader-0.4.0.0.20261201.22.tar";
-        sha256 = "0pw4kfs0mypyyi9g4bdlzz4gffgia6hw44zwy1ar4jisl2cn0vnv";
+        url = "https://elpa.gnu.org/devel/emureader-0.4.0.0.20261201.25.tar";
+        sha256 = "1hcxqp2isnrsbq5whq7wkk9vb4r6034hpnfhpm4wf7gnjmsgm1wz";
       };
       packageRequires = [ ];
       meta = {
@@ -6889,10 +6889,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261130.1152";
+      version = "10.0pre0.20261201.1157";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261130.1152.tar";
-        sha256 = "1w5gz60vqpyyf458miaip2r1qz0hdaww11q07sqp0cpzzw2vm915";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261201.1157.tar";
+        sha256 = "0b0g3i637s0qbc5md9mpr2xrjijfrbxi35z86vsgjyrpnxabn0js";
       };
       packageRequires = [ compat ];
       meta = {
@@ -10838,10 +10838,10 @@
     elpaBuild {
       pname = "vertico";
       ename = "vertico";
-      version = "2.15.0.20261128.3";
+      version = "2.15.0.20261201.4";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/vertico-2.15.0.20261128.3.tar";
-        sha256 = "0w958l4lr18rr89wz6ak98yf2drmj02r1izkafc9370736jy71ap";
+        url = "https://elpa.gnu.org/devel/vertico-2.15.0.20261201.4.tar";
+        sha256 = "1mq6gd5x338k8ixlhli1l2xsjs4hjlg7pncr44f622kp561fx319";
       };
       packageRequires = [ compat ];
       meta = {
