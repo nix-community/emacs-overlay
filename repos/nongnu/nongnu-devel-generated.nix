@@ -1851,10 +1851,10 @@
     elpaBuild {
       pname = "evil-matchit";
       ename = "evil-matchit";
-      version = "5.0.1.0.20261122.0";
+      version = "5.0.3.0.20261202.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/evil-matchit-5.0.1.0.20261122.0.tar";
-        sha256 = "1llbw2d41mmgz3qih9wr98k6w919iglygp8c9gh8zb5z7rlzgaml";
+        url = "https://elpa.nongnu.org/nongnu-devel/evil-matchit-5.0.3.0.20261202.0.tar";
+        sha256 = "0q64d26lwffrs6f216d1i3zc24maffl9hpybmxzynb93q5z6q15r";
       };
       packageRequires = [ ];
       meta = {
@@ -3025,10 +3025,10 @@
     elpaBuild {
       pname = "helm";
       ename = "helm";
-      version = "4.0.9.0.20261129.27";
+      version = "4.0.9.0.20261130.28";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261129.27.tar";
-        sha256 = "1jdvpbxvsgp8gyp6qvyd411rcxmznl6s402f9dbgwrpq24s1q76x";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261130.28.tar";
+        sha256 = "0x8k1icsa83q31im9cbnkf6mpiqirjwmdsx7914cjd2y6b7hgsq7";
       };
       packageRequires = [
         helm-core
@@ -3050,10 +3050,10 @@
     elpaBuild {
       pname = "helm-core";
       ename = "helm-core";
-      version = "4.0.9.0.20261129.27";
+      version = "4.0.9.0.20261130.28";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261129.27.tar";
-        sha256 = "0y3i199pin4hgx7ig46ybgqy76x39digfjd3znzh6r5f368q95bb";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261130.28.tar";
+        sha256 = "17lkld22x4asrjjccbyhc0klwbk3qz88bdqfk4bp56ycnhipf0fn";
       };
       packageRequires = [ async ];
       meta = {
@@ -4943,10 +4943,10 @@
     elpaBuild {
       pname = "proof-general";
       ename = "proof-general";
-      version = "4.6snapshot0.20261130.448";
+      version = "4.6snapshot0.20261201.450";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/proof-general-4.6snapshot0.20261130.448.tar";
-        sha256 = "09fv5dh8rfraljag8mp3q964ypx25a470pjvwjhhw85hdcdwsc31";
+        url = "https://elpa.nongnu.org/nongnu-devel/proof-general-4.6snapshot0.20261201.450.tar";
+        sha256 = "0zshnwav93jb5483zxyckjpgxpvifk0gf23m2xlc3ys2gfzr08w4";
       };
       packageRequires = [ ];
       meta = {
