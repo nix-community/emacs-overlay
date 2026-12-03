@@ -4116,10 +4116,10 @@
     elpaBuild {
       pname = "multiple-cursors";
       ename = "multiple-cursors";
-      version = "1.5.0.0.20261009.7";
+      version = "1.5.0.0.20261202.9";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/multiple-cursors-1.5.0.0.20261009.7.tar";
-        sha256 = "1msc9xmm60ryhakv09pa0xy5lfzz2zcabg8jppj9j0mxinmcf2bz";
+        url = "https://elpa.nongnu.org/nongnu-devel/multiple-cursors-1.5.0.0.20261202.9.tar";
+        sha256 = "1x2f73m0qfnq2gzq5ik0qscnrci9l2103a1937mbd499j8l4xk9w";
       };
       packageRequires = [ cl-lib ];
       meta = {
