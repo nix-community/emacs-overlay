@@ -2169,10 +2169,10 @@
     elpaBuild {
       pname = "denote-org";
       ename = "denote-org";
-      version = "0.3.0";
+      version = "0.3.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/denote-org-0.3.0.tar";
-        sha256 = "0r3idn17875hzmidi1xjb9hddifzby9i23j35ywzn88h9a33845k";
+        url = "https://elpa.gnu.org/packages/denote-org-0.3.1.tar";
+        sha256 = "05gwpjrvqfg6f92qqd61w6j7fybk1hhqf1w6zs18yapvpl86f0lf";
       };
       packageRequires = [ denote ];
       meta = {

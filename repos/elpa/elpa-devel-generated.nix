@@ -2122,10 +2122,10 @@
     elpaBuild {
       pname = "denote";
       ename = "denote";
-      version = "4.3.1.0.20261120.0";
+      version = "4.3.1.0.20261202.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/denote-4.3.1.0.20261120.0.tar";
-        sha256 = "1y2nkpwpllygg7iw7vid1ka0r62z2ka2l2g08fm9xgan3gjlchzp";
+        url = "https://elpa.gnu.org/devel/denote-4.3.1.0.20261202.1.tar";
+        sha256 = "06mpgcnygj95v09yda7h0wsi2jzqnczp2jq368y7npd7ind8ifav";
       };
       packageRequires = [ ];
       meta = {
@@ -2210,10 +2210,10 @@
     elpaBuild {
       pname = "denote-org";
       ename = "denote-org";
-      version = "0.3.0.0.20261016.7";
+      version = "0.3.1.0.20261203.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/denote-org-0.3.0.0.20261016.7.tar";
-        sha256 = "1xmaylw2mg8rlgmnfd8qxp6bcww86cpa69rhp9sbanhi8b9bx6in";
+        url = "https://elpa.gnu.org/devel/denote-org-0.3.1.0.20261203.0.tar";
+        sha256 = "0650dcnii0rj6nhcsk0jgji67kpw2saiwm25pzp4r1xnpi2d8nbl";
       };
       packageRequires = [ denote ];
       meta = {
@@ -6311,10 +6311,10 @@
     elpaBuild {
       pname = "modus-themes";
       ename = "modus-themes";
-      version = "5.3.0.0.20261201.74";
+      version = "5.3.0.0.20261202.75";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261201.74.tar";
-        sha256 = "0qhw9cci6wdv0fbq472d3nq1na3syn44yblqh1jvszwfyjk7qvpi";
+        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261202.75.tar";
+        sha256 = "0mhdq5s3kscaj9nwkm7spa7ypcv981jdaxm0d6g97q7cl13bps32";
       };
       packageRequires = [ ];
       meta = {
@@ -6889,10 +6889,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261201.1157";
+      version = "10.0pre0.20261202.1166";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261201.1157.tar";
-        sha256 = "0b0g3i637s0qbc5md9mpr2xrjijfrbxi35z86vsgjyrpnxabn0js";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261202.1166.tar";
+        sha256 = "0vw59nqcaggg85rbfja7kmpzarj6wl90fy4vcgmhki9skax6133v";
       };
       packageRequires = [ compat ];
       meta = {
