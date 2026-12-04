@@ -12,4 +12,5 @@ in {
   emacsPgtk = mkTestBuild pkgs.emacsPgtk;
   emacsIgc = mkTestBuild pkgs.emacs-igc;
   emacsPwayl = mkTestBuild pkgs.emacs-pwayl;
+  emacsGitPwayl = mkTestBuild pkgs.emacs-git-pwayl;
 }

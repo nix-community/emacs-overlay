@@ -148,13 +148,12 @@ let
 
   # Native Wayland backend rendered with Skia (no GTK or X).
   # See https://codeberg.org/ezemtsov/emacs
-  emacs-pwayl = let base = (mkGitEmacs "emacs-pwayl" ../repos/emacs/emacs-pwayl.json) {
+  mkPwaylEmacs = namePrefix: jsonFile:
+                let base = (mkGitEmacs namePrefix jsonFile) {
                       withX = false;
                       withToolkitScrollBars = false;
                     };
-                    emacs = emacs-pwayl;
-                in
-                  base.overrideAttrs (
+                    emacs = base.overrideAttrs (
                     oa: {
                       nativeBuildInputs = oa.nativeBuildInputs ++ [ super.wayland-scanner ];
                       buildInputs = oa.buildInputs ++ (with super; [
@@ -195,6 +194,12 @@ let
                         platforms = super.lib.platforms.linux;
                       };
                     });
+                in
+                  emacs;
+
+  emacs-pwayl = mkPwaylEmacs "emacs-pwayl" ../repos/emacs/emacs-pwayl.json;
+
+  emacs-git-pwayl = mkPwaylEmacs "emacs-git-pwayl" ../repos/emacs/emacs-git-pwayl.json;
 
   emacs-git-nox = (
     (
@@ -236,7 +241,7 @@ in
 
   inherit emacs-igc emacs-igc-pgtk;
 
-  inherit emacs-pwayl;
+  inherit emacs-pwayl emacs-git-pwayl;
 
   emacsWithPackagesFromUsePackage = import ../elisp.nix { pkgs = self; };
 
