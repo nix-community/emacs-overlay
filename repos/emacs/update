@@ -67,6 +67,7 @@ function update_unstable() {
 update_savannah_branch master
 update_savannah_branch feature/igc3
 update_codeberg_repo ezemtsov emacs wayland-31 pwayl
+update_codeberg_repo ezemtsov emacs wayland-32 git-pwayl
 update_unstable
 
 nix-build --no-out-link --show-trace ./test.nix
