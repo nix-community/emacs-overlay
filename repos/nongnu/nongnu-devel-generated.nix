@@ -3074,10 +3074,10 @@
     elpaBuild {
       pname = "hermes";
       ename = "hermes";
-      version = "0.9.5.0.20261125.0";
+      version = "0.9.6.0.20261203.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/hermes-0.9.5.0.20261125.0.tar";
-        sha256 = "0av2b06palf8n8476bqsr2x8mv4fxrxgciqrk8psfja0r8hm8awf";
+        url = "https://elpa.nongnu.org/nongnu-devel/hermes-0.9.6.0.20261203.0.tar";
+        sha256 = "0kjr3kshwcx256kbikwq7v380qr6zrhqywqynzv4c6gs7dmqf5q6";
       };
       packageRequires = [
         keymap-popup
