@@ -270,10 +270,10 @@
     elpaBuild {
       pname = "au-themes";
       ename = "au-themes";
-      version = "0.4.4";
+      version = "0.5.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/au-themes-0.4.4.tar";
-        sha256 = "1m5g78wpqphw9n3wiqa7vf6s4qdpf47slj0vf5g1ds534v3kk5sb";
+        url = "https://elpa.nongnu.org/nongnu/au-themes-0.5.1.tar";
+        sha256 = "07b7whavk5dz22r9ij624k79hdhkh2cw0ashk4xdsz6gl1hlrhlp";
       };
       packageRequires = [ modus-themes ];
       meta = {

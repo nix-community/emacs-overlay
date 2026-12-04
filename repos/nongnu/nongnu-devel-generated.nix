@@ -270,10 +270,10 @@
     elpaBuild {
       pname = "au-themes";
       ename = "au-themes";
-      version = "0.4.4.0.20261127.0";
+      version = "0.5.1.0.20261204.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/au-themes-0.4.4.0.20261127.0.tar";
-        sha256 = "055yhn7bld582n583gz4p18v3r6srwrpc60q34isvxd8p0vfikk4";
+        url = "https://elpa.nongnu.org/nongnu-devel/au-themes-0.5.1.0.20261204.0.tar";
+        sha256 = "1cgf9prpi8zcywg4kv0mlxh12ilzvn4rz39fshcvvfrfjvhxwqah";
       };
       packageRequires = [ modus-themes ];
       meta = {
@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261129.230";
+      version = "2.1.0snapshot0.20261204.236";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261129.230.tar";
-        sha256 = "11rpdizp2fi8kbinvw741grwf809y3ldysnvpb963nbj6p03irkj";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261204.236.tar";
+        sha256 = "0jindlbi24rsc8kq5jz76017yssyc6zwlr4lks76xqs8fb1yjhfw";
       };
       packageRequires = [
         clojure-mode
@@ -3025,10 +3025,10 @@
     elpaBuild {
       pname = "helm";
       ename = "helm";
-      version = "4.0.9.0.20261130.28";
+      version = "4.0.9.0.20261204.29";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261130.28.tar";
-        sha256 = "0x8k1icsa83q31im9cbnkf6mpiqirjwmdsx7914cjd2y6b7hgsq7";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261204.29.tar";
+        sha256 = "17pdav47b7gv7mw0a507f36r24vbpjlxnp7966jij5l0xih5bnz1";
       };
       packageRequires = [
         helm-core
@@ -3050,10 +3050,10 @@
     elpaBuild {
       pname = "helm-core";
       ename = "helm-core";
-      version = "4.0.9.0.20261130.28";
+      version = "4.0.9.0.20261204.29";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261130.28.tar";
-        sha256 = "17lkld22x4asrjjccbyhc0klwbk3qz88bdqfk4bp56ycnhipf0fn";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261204.29.tar";
+        sha256 = "11hz6wc37zrhn3fpidwgpzgky81xkw3b8bk3xxrwmqw8y069c8s7";
       };
       packageRequires = [ async ];
       meta = {
