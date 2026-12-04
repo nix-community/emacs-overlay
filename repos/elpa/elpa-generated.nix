@@ -5380,10 +5380,10 @@
     elpaBuild {
       pname = "leaf";
       ename = "leaf";
-      version = "4.5.6";
+      version = "4.5.7";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/leaf-4.5.6.tar";
-        sha256 = "04j11qvfi9p9m15fpnik40k0q18b37axiwyipl2vwwx6b2vsv3rs";
+        url = "https://elpa.gnu.org/packages/leaf-4.5.7.tar";
+        sha256 = "1zxrh4vdhsym7li9p37xb1hn0709ckfgl81ymmxfklapmk0s50dq";
       };
       packageRequires = [ ];
       meta = {
@@ -5941,10 +5941,10 @@
     elpaBuild {
       pname = "matlab-mode";
       ename = "matlab-mode";
-      version = "8.2.2";
+      version = "8.2.3";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/matlab-mode-8.2.2.tar";
-        sha256 = "14c4yx6cppvnink28kflchkylgc93d98clwrxaz064l2qnrfmrwv";
+        url = "https://elpa.gnu.org/packages/matlab-mode-8.2.3.tar";
+        sha256 = "0iq8s75w6adcadrb75wh4909hhlbdh51s744pzj2968b2qqdrjc8";
       };
       packageRequires = [ ];
       meta = {

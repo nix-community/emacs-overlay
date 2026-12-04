@@ -461,10 +461,10 @@
     elpaBuild {
       pname = "auctex";
       ename = "auctex";
-      version = "14.2.0.0.20261203.49";
+      version = "14.2.0.0.20261204.50";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/auctex-14.2.0.0.20261203.49.tar";
-        sha256 = "1g4acav7fv1m7z20v01xjanzqg0yfyxaa1zc3yh4qkk9y781zbwh";
+        url = "https://elpa.gnu.org/devel/auctex-14.2.0.0.20261204.50.tar";
+        sha256 = "0mvjl2jwizxcqjf47zvhrvfl3qhyxn4p3axpam9jag08wmm7yrwh";
       };
       packageRequires = [ ];
       meta = {
@@ -3292,10 +3292,10 @@
     elpaBuild {
       pname = "emacs-lisp-intro-nl";
       ename = "emacs-lisp-intro-nl";
-      version = "0.0.20261203.64";
+      version = "0.0.20261204.65";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/emacs-lisp-intro-nl-0.0.20261203.64.tar";
-        sha256 = "0fpdy1mkhm50y6vv0zxpygya1bx0nwixrd220y5azh1fcs9lvl6d";
+        url = "https://elpa.gnu.org/devel/emacs-lisp-intro-nl-0.0.20261204.65.tar";
+        sha256 = "1pcgplcd7jd72n8vlv0zirakvlzjlcma3rxliafbgqg4gkfjfy80";
       };
       packageRequires = [ ];
       meta = {
@@ -3427,10 +3427,10 @@
     elpaBuild {
       pname = "emureader";
       ename = "emureader";
-      version = "0.4.0.0.20261201.25";
+      version = "0.4.0.0.20261204.26";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/emureader-0.4.0.0.20261201.25.tar";
-        sha256 = "1hcxqp2isnrsbq5whq7wkk9vb4r6034hpnfhpm4wf7gnjmsgm1wz";
+        url = "https://elpa.gnu.org/devel/emureader-0.4.0.0.20261204.26.tar";
+        sha256 = "0mf9p7rc5c956cd746m5h6qnigzwn91mnapf6255ca1g07hbk7fp";
       };
       packageRequires = [ ];
       meta = {
@@ -5462,10 +5462,10 @@
     elpaBuild {
       pname = "leaf";
       ename = "leaf";
-      version = "4.5.6.0.20261128.1";
+      version = "4.5.7.0.20261204.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/leaf-4.5.6.0.20261128.1.tar";
-        sha256 = "121j81s2sfzvn05dr1kh8iiqp2mrh9ki4w3mqmrg2ylk6prh6bpq";
+        url = "https://elpa.gnu.org/devel/leaf-4.5.7.0.20261204.0.tar";
+        sha256 = "05h953rw6c39rq1z2hrpgw9p331pgjys8q8nhgw60fz88aza07zi";
       };
       packageRequires = [ ];
       meta = {
@@ -6025,10 +6025,10 @@
     elpaBuild {
       pname = "matlab-mode";
       ename = "matlab-mode";
-      version = "8.2.2.0.20260921.0";
+      version = "8.2.3.0.20261204.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/matlab-mode-8.2.2.0.20260921.0.tar";
-        sha256 = "077vzys9ny80dy8q96n8c321kb49102vcryhxvyimj6kbk84kk2j";
+        url = "https://elpa.gnu.org/devel/matlab-mode-8.2.3.0.20261204.0.tar";
+        sha256 = "1isgac4kp2b8rfdrbjwxj7qs2v3m22zx35cvw19yswhdxkxg157s";
       };
       packageRequires = [ ];
       meta = {
@@ -6889,10 +6889,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261203.1177";
+      version = "10.0pre0.20261204.1179";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261203.1177.tar";
-        sha256 = "1rdfgh0dmqra372hw8bb1v8m6ay2b9p7inpbsyng1ipgh46g2345";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261204.1179.tar";
+        sha256 = "0y6pc14drdp6h578r9pcaxk2zb7gji2chaj0ivf2dfmixnal682i";
       };
       packageRequires = [ compat ];
       meta = {
