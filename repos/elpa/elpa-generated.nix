@@ -3636,10 +3636,10 @@
     elpaBuild {
       pname = "ffs";
       ename = "ffs";
-      version = "0.2.3";
+      version = "0.2.4";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/ffs-0.2.3.tar";
-        sha256 = "1s8mw3kbpca468i7vx3ws4m9v6y6d7qnccwy5pbv2ribpcymyl76";
+        url = "https://elpa.gnu.org/packages/ffs-0.2.4.tar";
+        sha256 = "1pncwnn0a0zw4g85ywg5v6xn1c0xvz0hp5ymb1q6cn2vb5ck2d3c";
       };
       packageRequires = [ ];
       meta = {

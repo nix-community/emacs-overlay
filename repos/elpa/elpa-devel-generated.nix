@@ -3721,10 +3721,10 @@
     elpaBuild {
       pname = "ffs";
       ename = "ffs";
-      version = "0.2.3.0.20261127.3";
+      version = "0.2.4.0.20261204.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ffs-0.2.3.0.20261127.3.tar";
-        sha256 = "15q2cjihm5jagwhaahpcqr6pv9sfszb8wgm9vpynjbg46i1q6gda";
+        url = "https://elpa.gnu.org/devel/ffs-0.2.4.0.20261204.0.tar";
+        sha256 = "0jlgna5accp7bl21r1rn95pwyg8nvqphw5vz2jidv840mkcp7071";
       };
       packageRequires = [ ];
       meta = {
@@ -4740,10 +4740,10 @@
     elpaBuild {
       pname = "hyperbole";
       ename = "hyperbole";
-      version = "9.3.3.0.20261130.0";
+      version = "9.3.3.0.20261204.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/hyperbole-9.3.3.0.20261130.0.tar";
-        sha256 = "06r8f69q2ljin1dj9gyr4jmkgiy1lp1w63pfm8k240k1rvbay7mc";
+        url = "https://elpa.gnu.org/devel/hyperbole-9.3.3.0.20261204.1.tar";
+        sha256 = "10592sv0krjqwvvhspplwc9lrcrfdzljs9n3g481sb1alzyj929s";
       };
       packageRequires = [ ];
       meta = {
