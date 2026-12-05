@@ -2519,15 +2519,15 @@
   "repo": "tninja/ai-code-interface.el",
   "unstable": {
    "version": [
-    20261203,
-    416
+    20261205,
+    57
    ],
    "deps": [
     "magit",
     "transient"
    ],
-   "commit": "f136033c4b443a2fa79553a8a1ccd851aa795ff2",
-   "sha256": "1z1p6fkjwp7k62dbl2mfrszv3w1kfh93xc1j427qzkd52dxvi6fs"
+   "commit": "a2df182526b3442d536ecf55b8400108c9745ef5",
+   "sha256": "0wfm5sm2xnkiw2y3lnjxa0cydr7ijh5yzh3hf7v4k5x77nkjxbpi"
   },
   "stable": {
    "version": [
@@ -7945,10 +7945,10 @@
   "unstable": {
    "version": [
     20261204,
-    432
+    2325
    ],
-   "commit": "263fdffe92214788b67427835ac3bc82312d8024",
-   "sha256": "1i7whvph2vrlyk68fgvaalgi64q74fzi691wncgbh1hmqk7wag8b"
+   "commit": "4414419331f8cdef0a14d98e98529447428d622b",
+   "sha256": "0g9lrzy3a23v9dy6yjvkiasf49vv6plq44d71hd6d79hpvxs4kf6"
   },
   "stable": {
    "version": [
@@ -14326,7 +14326,7 @@
   "unstable": {
    "version": [
     20261204,
-    952
+    2038
    ],
    "deps": [
     "clojure-mode",
@@ -14338,8 +14338,8 @@
     "spinner",
     "transient"
    ],
-   "commit": "58c1040c9076d7fdcf96742a81c4d50a09823042",
-   "sha256": "0zjws8fvi5zk8axqsfdls1zlw9fbbhiqrlncszbhh3ccqd98950l"
+   "commit": "04914297673e522f7f6d74c2bf07f215c2984c73",
+   "sha256": "1ibawqfhirj1916ja8kszzp0k1qaqa95h3qrd6pp5nc4z5qydk9k"
   },
   "stable": {
    "version": [
@@ -41218,27 +41218,26 @@
   "repo": "hlissner/evil-snipe",
   "unstable": {
    "version": [
-    20261203,
-    1005
+    20261204,
+    2241
    ],
    "deps": [
     "evil"
    ],
-   "commit": "ca8ff482f5a991c0bc3f56fea2b713ed030a4430",
-   "sha256": "13jp5wl5d0nr98qdifvg169p669jzn7050851yvbyr8iqmsz560j"
+   "commit": "27d313342ff5f9c7919d0a4881fbb65277a3b71f",
+   "sha256": "01lpfd5l6iy7c5hggwy66p1wimzh8h2h8m0jby7bcmjh2a67m2wz"
   },
   "stable": {
    "version": [
     2,
-    0,
-    8
+    2,
+    0
    ],
    "deps": [
-    "cl-lib",
     "evil"
    ],
-   "commit": "dc62ac317fd29f018e9785c1b3b7dd7ad57b3938",
-   "sha256": "18j33smlajj7ynigfgm64z3kfys5idbxin2gd93civ2564n85r33"
+   "commit": "27d313342ff5f9c7919d0a4881fbb65277a3b71f",
+   "sha256": "01lpfd5l6iy7c5hggwy66p1wimzh8h2h8m0jby7bcmjh2a67m2wz"
   }
  },
  {
@@ -50289,8 +50288,8 @@
   "repo": "magit/forge",
   "unstable": {
    "version": [
-    20261121,
-    2254
+    20261203,
+    2123
    ],
    "deps": [
     "closql",
@@ -50304,8 +50303,8 @@
     "transient",
     "yaml"
    ],
-   "commit": "5dc86aa8f9918704d1e217c439d601b45d2b4c12",
-   "sha256": "1l4sp3afm971gpxlrqk36gjha93q06k3py562ndyf8jpfyvkk0qs"
+   "commit": "03a764463ec231ce799a87e6f17848b26a09a803",
+   "sha256": "0gdn6l75l7bs5ljr36ynbbccl90x1sarxcacip4mppkgx2nz4b67"
   },
   "stable": {
    "version": [
@@ -66110,11 +66109,15 @@
   "url": "https://git.savannah.gnu.org/git/hyperbole.git",
   "unstable": {
    "version": [
-    20261130,
-    1701
+    20261204,
+    2124
    ],
-   "commit": "867159f799361433ac5c5ce91f933a7d0ec1c5da",
-   "sha256": "0vkdj4nbr97gyqd7pxg2273f8bpzv8i3p2frl7scnh27k8a09hfc"
+   "commit": "7f0a0ab62e4d0f651fc2ef05708150a03ccc9111",
+   "error": [
+    "exited abnormally with code 1\n",
+    "",
+    "Initialized empty Git repository in /home/runner/work/_temp/nix-shell-3133-2460521359/nix-shell-3336-1947323772/nix-shell-3410-2901547251/git-checkout-tmp-Puq4PCoB/clone/.git/\nfatal: unable to access 'https://git.savannah.gnu.org/git/hyperbole.git/': Failed to connect to git.savannah.gnu.org:443 after 134316 ms: Could not connect to server\nfatal: unable to access 'https://git.savannah.gnu.org/git/hyperbole.git/': Failed to connect to git.savannah.gnu.org:443 after 135133 ms: Could not connect to server\nERROR: `git fetch' failed.\nThis might be due to the dumb transfer protocol not supporting shallow fetch or no-tag cloning. Trying with `--tags' and without `--depth=1'...\nfatal: unable to access 'https://git.savannah.gnu.org/git/hyperbole.git/': Failed to connect to git.savannah.gnu.org:443 after 135121 ms: Could not connect to server\nUnable to checkout 7f0a0ab62e4d0f651fc2ef05708150a03ccc9111 from https://git.savannah.gnu.org/git/hyperbole.git.\n"
+   ]
   },
   "stable": {
    "version": [
@@ -84818,10 +84821,10 @@
   "unstable": {
    "version": [
     20261204,
-    709
+    2116
    ],
-   "commit": "4667781939003a944d662c8b00b13480dd0f41d4",
-   "sha256": "0xh3arwzdq5h87p4fnnpkp4shm8blb7mq66d6f8q38x6dlccgc6i"
+   "commit": "d03e2ac5d1833330238e31d47c09fc2fe2badb2c",
+   "sha256": "1jj0whkbw1i45jdikl4bpgz1ddm59sm3a9mh8a6krsk2p682ggjn"
   },
   "stable": {
    "version": [
@@ -127549,11 +127552,11 @@
   "repo": "srfi-explorations/emacs-srfi",
   "unstable": {
    "version": [
-    20261201,
-    505
+    20261204,
+    2247
    ],
-   "commit": "00eacb439e4ac280f5c20293479073aea380449e",
-   "sha256": "1v77jp00q6kk5a2dp19gjh0rmw71ny74hddd3z3abnpbbbq4gn2j"
+   "commit": "235c06ed6e3f4af4543c2ff0b9c8ef2952770087",
+   "sha256": "0zl9l3xdbbani2gas325z9q7lipn141yhy4bfi5j0hhk0hhhljaz"
   },
   "stable": {
    "version": [
@@ -136920,11 +136923,11 @@
   "repo": "jmdeldin/underwater-theme.el",
   "unstable": {
    "version": [
-    20131118,
-    2
+    20261204,
+    2317
    ],
-   "commit": "1fbd4ecd4538256c6c46f9638f883072c73ac927",
-   "sha256": "1g1ldyz42q3i2xlgvhd4s93cvkh0fm8m3l344zjcw8rvqaisyphj"
+   "commit": "e185d257071329770962426e624309aab32a2014",
+   "sha256": "1mq2bx2y5ffcnhc5h5fz4p9lincd1bj4hl9blycmmin10hh2s5z3"
   },
   "stable": {
    "version": [
