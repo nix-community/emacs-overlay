@@ -3427,10 +3427,10 @@
     elpaBuild {
       pname = "emureader";
       ename = "emureader";
-      version = "0.4.0.0.20261205.31";
+      version = "0.4.0.0.20261206.34";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/emureader-0.4.0.0.20261205.31.tar";
-        sha256 = "1r4nrxna1jdc0284b99nmfdxz4drzcz03xngvs0m134h36shcbl0";
+        url = "https://elpa.gnu.org/devel/emureader-0.4.0.0.20261206.34.tar";
+        sha256 = "0nz7kgd7j6xzwjamd70yp6wn1kv86264wpqzigiknjcv8caigpg8";
       };
       packageRequires = [ ];
       meta = {
@@ -6889,10 +6889,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261204.1179";
+      version = "10.0pre0.20261206.1213";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261204.1179.tar";
-        sha256 = "0y6pc14drdp6h578r9pcaxk2zb7gji2chaj0ivf2dfmixnal682i";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261206.1213.tar";
+        sha256 = "1cw4y3lbja3ycn5f2rw5cwppyc8bdv8qn6pqq0hdjk0b500y0gp3";
       };
       packageRequires = [ compat ];
       meta = {
