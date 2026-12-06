@@ -1851,10 +1851,10 @@
     elpaBuild {
       pname = "evil-matchit";
       ename = "evil-matchit";
-      version = "5.0.3.0.20261202.0";
+      version = "5.0.6.0.20261205.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/evil-matchit-5.0.3.0.20261202.0.tar";
-        sha256 = "0q64d26lwffrs6f216d1i3zc24maffl9hpybmxzynb93q5z6q15r";
+        url = "https://elpa.nongnu.org/nongnu-devel/evil-matchit-5.0.6.0.20261205.0.tar";
+        sha256 = "0imbgahvplxkisk1ij2p2d5yapp2s5bcv63b68qal25d1kp2syg3";
       };
       packageRequires = [ ];
       meta = {
@@ -3335,10 +3335,10 @@
     elpaBuild {
       pname = "inf-clojure";
       ename = "inf-clojure";
-      version = "3.4.0.0.20260507.60144";
+      version = "3.4.0.0.20261205.6";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/inf-clojure-3.4.0.0.20260507.60144.tar";
-        sha256 = "031kf4yqnvggrk9flxcfwgz3ps2wpl6sxsvdkwxymdaahywv5yp2";
+        url = "https://elpa.nongnu.org/nongnu-devel/inf-clojure-3.4.0.0.20261205.6.tar";
+        sha256 = "0gwbs0b7iwn6b3ylmqn8sjia0d25bivz42sk0xp6kj4knjyp5p8v";
       };
       packageRequires = [ clojure-mode ];
       meta = {

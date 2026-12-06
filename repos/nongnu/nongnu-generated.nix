@@ -1869,10 +1869,10 @@
     elpaBuild {
       pname = "evil-matchit";
       ename = "evil-matchit";
-      version = "5.0.3";
+      version = "5.0.6";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/evil-matchit-5.0.3.tar";
-        sha256 = "1lh4870sii8ni71rqfhkl8frqahq4gg7h6rvxna2ldm48wn4pjmr";
+        url = "https://elpa.nongnu.org/nongnu/evil-matchit-5.0.6.tar";
+        sha256 = "01fq0lfmgxb53qzrp916x83czvjqx16d8nnpxdhaxrrbn68ij9s9";
       };
       packageRequires = [ ];
       meta = {
