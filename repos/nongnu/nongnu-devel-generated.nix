@@ -1851,10 +1851,10 @@
     elpaBuild {
       pname = "evil-matchit";
       ename = "evil-matchit";
-      version = "5.0.6.0.20261205.0";
+      version = "5.0.7.0.20261206.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/evil-matchit-5.0.6.0.20261205.0.tar";
-        sha256 = "0imbgahvplxkisk1ij2p2d5yapp2s5bcv63b68qal25d1kp2syg3";
+        url = "https://elpa.nongnu.org/nongnu-devel/evil-matchit-5.0.7.0.20261206.0.tar";
+        sha256 = "08725ssmcsqam1f41x5hg28fpy2dq784bydimqbc1qklpqcj9sb5";
       };
       packageRequires = [ ];
       meta = {
@@ -3025,10 +3025,10 @@
     elpaBuild {
       pname = "helm";
       ename = "helm";
-      version = "4.0.9.0.20261204.29";
+      version = "4.0.9.0.20261204.31";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261204.29.tar";
-        sha256 = "17pdav47b7gv7mw0a507f36r24vbpjlxnp7966jij5l0xih5bnz1";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261204.31.tar";
+        sha256 = "0x4xff8dcjw5xqd3rlx8lislmzpn30khq4dzyf0rpjccgg94dc1x";
       };
       packageRequires = [
         helm-core
@@ -3050,10 +3050,10 @@
     elpaBuild {
       pname = "helm-core";
       ename = "helm-core";
-      version = "4.0.9.0.20261204.29";
+      version = "4.0.9.0.20261204.31";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261204.29.tar";
-        sha256 = "11hz6wc37zrhn3fpidwgpzgky81xkw3b8bk3xxrwmqw8y069c8s7";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261204.31.tar";
+        sha256 = "15n7ni6rk5y1b78driwkkxbb4651f74bbnh5d40gd4i74j43c636";
       };
       packageRequires = [ async ];
       meta = {
