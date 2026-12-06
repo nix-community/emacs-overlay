@@ -5597,10 +5597,10 @@
     elpaBuild {
       pname = "llm";
       ename = "llm";
-      version = "0.34.0";
+      version = "0.34.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/llm-0.34.0.tar";
-        sha256 = "17r1ym0glk2clj3s25p3vck3zga9is7xpf28c3xxx52bl34aax1d";
+        url = "https://elpa.gnu.org/packages/llm-0.34.2.tar";
+        sha256 = "06094w9w7hvv0an3rqdidq28cjbymay62l6s83giq39441zz922g";
       };
       packageRequires = [
         compat
