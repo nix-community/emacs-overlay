@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261204.236";
+      version = "2.1.0snapshot0.20261207.248";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261204.236.tar";
-        sha256 = "0jindlbi24rsc8kq5jz76017yssyc6zwlr4lks76xqs8fb1yjhfw";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261207.248.tar";
+        sha256 = "1gcnr9xhraxvkbi0c4dii24k5kkzybgnyxxp4vad2zng9fv31895";
       };
       packageRequires = [
         clojure-mode
@@ -1479,6 +1479,28 @@
       packageRequires = [ ];
       meta = {
         homepage = "https://elpa.nongnu.org/nongnu-devel/elpher.html";
+        license = lib.licenses.free;
+      };
+    }
+  ) { };
+  elspell = callPackage (
+    {
+      compat,
+      elpaBuild,
+      fetchurl,
+      lib,
+    }:
+    elpaBuild {
+      pname = "elspell";
+      ename = "elspell";
+      version = "0.0.20261124.19";
+      src = fetchurl {
+        url = "https://elpa.nongnu.org/nongnu-devel/elspell-0.0.20261124.19.tar";
+        sha256 = "16ycgdir6an5452dvpz3416scwk5jq15bi3qnck16mlfmfk20nzm";
+      };
+      packageRequires = [ compat ];
+      meta = {
+        homepage = "https://elpa.nongnu.org/nongnu-devel/elspell.html";
         license = lib.licenses.free;
       };
     }
@@ -2959,10 +2981,10 @@
     elpaBuild {
       pname = "haskell-mode";
       ename = "haskell-mode";
-      version = "17.5.0.20261124.74";
+      version = "17.5.0.20261206.76";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/haskell-mode-17.5.0.20261124.74.tar";
-        sha256 = "0psp3f525mvdzhfyznyz5v4lpky79pswvhzx38zh9xxmw0bndbmf";
+        url = "https://elpa.nongnu.org/nongnu-devel/haskell-mode-17.5.0.20261206.76.tar";
+        sha256 = "0mk3435b5jwqm3r999mhc11gggwnmaa2p37szbhrsh22q2mbi0c5";
       };
       packageRequires = [ ];
       meta = {
@@ -5093,10 +5115,10 @@
     elpaBuild {
       pname = "reformatter";
       ename = "reformatter";
-      version = "0.8.0.20260619.30";
+      version = "0.8.0.20261206.32";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/reformatter-0.8.0.20260619.30.tar";
-        sha256 = "0lqigd7kr1xyzz3asy376ng5r9flda4l8njxpflgaly137ifzil3";
+        url = "https://elpa.nongnu.org/nongnu-devel/reformatter-0.8.0.20261206.32.tar";
+        sha256 = "0zsb7rd5g3413klcimvjhvj1xsg597isvxycp8956xk1nzz5d1jx";
       };
       packageRequires = [ ];
       meta = {
