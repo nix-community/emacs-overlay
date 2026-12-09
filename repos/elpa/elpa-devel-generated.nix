@@ -3292,10 +3292,10 @@
     elpaBuild {
       pname = "emacs-lisp-intro-nl";
       ename = "emacs-lisp-intro-nl";
-      version = "0.0.20261207.67";
+      version = "0.0.20261208.70";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/emacs-lisp-intro-nl-0.0.20261207.67.tar";
-        sha256 = "0zjddch0pdisi3753kpys3q0402c9pa15n0x0kav51kplb5kshyp";
+        url = "https://elpa.gnu.org/devel/emacs-lisp-intro-nl-0.0.20261208.70.tar";
+        sha256 = "0ajcb376vlncvn55cw4fc0iqz01j1v9mxmn17xq0dfagbbnhqhny";
       };
       packageRequires = [ ];
       meta = {
@@ -3427,10 +3427,10 @@
     elpaBuild {
       pname = "emureader";
       ename = "emureader";
-      version = "0.4.0.0.20261207.37";
+      version = "0.4.0.0.20261208.39";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/emureader-0.4.0.0.20261207.37.tar";
-        sha256 = "08kpdk9ibm96hr1j76sgz09vs23hpv6f26iwby4mwlxm1dryl4ql";
+        url = "https://elpa.gnu.org/devel/emureader-0.4.0.0.20261208.39.tar";
+        sha256 = "0hhj2w5z04ihy3x9xqzznsl49bgr6iyxs1xh5mj28a5nhj4fg4kp";
       };
       packageRequires = [ ];
       meta = {
@@ -6889,10 +6889,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261206.1220";
+      version = "10.0pre0.20261208.1231";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261206.1220.tar";
-        sha256 = "0by8kc1jcxxw1aayrdm0y7rir8r2scqb7xq61cmxcpyp7h2wvk5r";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261208.1231.tar";
+        sha256 = "1039zxmv4xwfvc989z1krzlqb25w1cd22kss7savswyp0lkc39fs";
       };
       packageRequires = [ compat ];
       meta = {
