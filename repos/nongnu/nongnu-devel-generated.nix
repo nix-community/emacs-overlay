@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261207.248";
+      version = "2.1.0snapshot0.20261208.249";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261207.248.tar";
-        sha256 = "1gcnr9xhraxvkbi0c4dii24k5kkzybgnyxxp4vad2zng9fv31895";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261208.249.tar";
+        sha256 = "0cr2sxhmrb5ddy741bqh3a0w0a37hp57fgapj2pgn3473gq9xr57";
       };
       packageRequires = [
         clojure-mode
@@ -5461,10 +5461,10 @@
     elpaBuild {
       pname = "slime";
       ename = "slime";
-      version = "2.32snapshot0.20261124.84";
+      version = "2.32snapshot0.20261208.86";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/slime-2.32snapshot0.20261124.84.tar";
-        sha256 = "1d7ilcchzba2a001ff221pmwpx590axyhzvllbljbwyvklx13crj";
+        url = "https://elpa.nongnu.org/nongnu-devel/slime-2.32snapshot0.20261208.86.tar";
+        sha256 = "1crx9xhy1hsill4i0frxhf9k63r24fb140z2swxg57iay25g24pf";
       };
       packageRequires = [ macrostep ];
       meta = {
