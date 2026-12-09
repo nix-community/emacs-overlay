@@ -3636,10 +3636,10 @@
     elpaBuild {
       pname = "ffs";
       ename = "ffs";
-      version = "0.2.4";
+      version = "0.2.5";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/ffs-0.2.4.tar";
-        sha256 = "1pncwnn0a0zw4g85ywg5v6xn1c0xvz0hp5ymb1q6cn2vb5ck2d3c";
+        url = "https://elpa.gnu.org/packages/ffs-0.2.5.tar";
+        sha256 = "0545pgb089a596mz2fzgjwzy16phzqcbx43xp4yqhlkn4zyv1f76";
       };
       packageRequires = [ ];
       meta = {
@@ -4658,10 +4658,10 @@
     elpaBuild {
       pname = "hyperbole";
       ename = "hyperbole";
-      version = "9.3.3";
+      version = "9.3.4";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/hyperbole-9.3.3.tar";
-        sha256 = "0p6jxlf1nyn3n3z2zwz5dslkv7vz52fl774sqn15mfi86y6a4bw4";
+        url = "https://elpa.gnu.org/packages/hyperbole-9.3.4.tar";
+        sha256 = "162fmprcp6sv762yk7xb78sq8mp97mplabq0zj9cw3br5mb53qip";
       };
       packageRequires = [ ];
       meta = {
@@ -5213,6 +5213,28 @@
       packageRequires = [ ];
       meta = {
         homepage = "https://elpa.gnu.org/packages/jumpc.html";
+        license = lib.licenses.free;
+      };
+    }
+  ) { };
+  key-game = callPackage (
+    {
+      compat,
+      elpaBuild,
+      fetchurl,
+      lib,
+    }:
+    elpaBuild {
+      pname = "key-game";
+      ename = "key-game";
+      version = "1.2.0";
+      src = fetchurl {
+        url = "https://elpa.gnu.org/packages/key-game-1.2.0.tar";
+        sha256 = "14b6wx5ij1y44894jgavp6lvvrm0vp9378hkm3cq4q2xw07ynpjm";
+      };
+      packageRequires = [ compat ];
+      meta = {
+        homepage = "https://elpa.gnu.org/packages/key-game.html";
         license = lib.licenses.free;
       };
     }

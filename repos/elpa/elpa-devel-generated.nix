@@ -461,10 +461,10 @@
     elpaBuild {
       pname = "auctex";
       ename = "auctex";
-      version = "14.2.0.0.20261206.52";
+      version = "14.2.0.0.20261208.54";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/auctex-14.2.0.0.20261206.52.tar";
-        sha256 = "155s2dv35jx1hw4v4bmwbz0rrnkyv1xaj8kaawngly05546ka03g";
+        url = "https://elpa.gnu.org/devel/auctex-14.2.0.0.20261208.54.tar";
+        sha256 = "0qn0h78jmq07cfkc9fv6098washgm5czys8z2nnpiq85w9wydv6j";
       };
       packageRequires = [ ];
       meta = {
@@ -2276,10 +2276,10 @@
     elpaBuild {
       pname = "denote-sequence";
       ename = "denote-sequence";
-      version = "0.3.3.0.20261128.7";
+      version = "0.3.3.0.20261209.10";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/denote-sequence-0.3.3.0.20261128.7.tar";
-        sha256 = "0bfrx3d53cksdjp9890z057nx76n3dz2n6q96gh22br165lsjq8r";
+        url = "https://elpa.gnu.org/devel/denote-sequence-0.3.3.0.20261209.10.tar";
+        sha256 = "0p86z8jkrsc9985r00kik0fjyan36dmxbaclj2lfjhj6f3rjsq97";
       };
       packageRequires = [ denote ];
       meta = {
@@ -3292,10 +3292,10 @@
     elpaBuild {
       pname = "emacs-lisp-intro-nl";
       ename = "emacs-lisp-intro-nl";
-      version = "0.0.20261208.70";
+      version = "0.0.20261209.72";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/emacs-lisp-intro-nl-0.0.20261208.70.tar";
-        sha256 = "0ajcb376vlncvn55cw4fc0iqz01j1v9mxmn17xq0dfagbbnhqhny";
+        url = "https://elpa.gnu.org/devel/emacs-lisp-intro-nl-0.0.20261209.72.tar";
+        sha256 = "0dn4vh3f4g23xf8pvfr31flihxvc3ipxfmbzwjgkgmb1vppaya42";
       };
       packageRequires = [ ];
       meta = {
@@ -3721,10 +3721,10 @@
     elpaBuild {
       pname = "ffs";
       ename = "ffs";
-      version = "0.2.4.0.20261204.0";
+      version = "0.2.5.0.20261208.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ffs-0.2.4.0.20261204.0.tar";
-        sha256 = "0jlgna5accp7bl21r1rn95pwyg8nvqphw5vz2jidv840mkcp7071";
+        url = "https://elpa.gnu.org/devel/ffs-0.2.5.0.20261208.0.tar";
+        sha256 = "0rd8wj8m61h87zshaz1qv4gp07nkm4bgm1f558yaalpcswjb7c67";
       };
       packageRequires = [ ];
       meta = {
@@ -4740,10 +4740,10 @@
     elpaBuild {
       pname = "hyperbole";
       ename = "hyperbole";
-      version = "9.3.3.0.20261204.1";
+      version = "9.3.4.0.20261209.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/hyperbole-9.3.3.0.20261204.1.tar";
-        sha256 = "10592sv0krjqwvvhspplwc9lrcrfdzljs9n3g481sb1alzyj929s";
+        url = "https://elpa.gnu.org/devel/hyperbole-9.3.4.0.20261209.0.tar";
+        sha256 = "001lx7cydb1hcrfki5p4fw57bcdhbjzw06573mh7b6zqwzq02m4c";
       };
       packageRequires = [ ];
       meta = {
@@ -5295,6 +5295,28 @@
       packageRequires = [ ];
       meta = {
         homepage = "https://elpa.gnu.org/devel/jumpc.html";
+        license = lib.licenses.free;
+      };
+    }
+  ) { };
+  key-game = callPackage (
+    {
+      compat,
+      elpaBuild,
+      fetchurl,
+      lib,
+    }:
+    elpaBuild {
+      pname = "key-game";
+      ename = "key-game";
+      version = "1.2.0.0.20261209.5";
+      src = fetchurl {
+        url = "https://elpa.gnu.org/devel/key-game-1.2.0.0.20261209.5.tar";
+        sha256 = "1ddq1xmiw1svys0wfp2pgwbvddypk45zin62fn2n6fv3rmyn2zzb";
+      };
+      packageRequires = [ compat ];
+      meta = {
+        homepage = "https://elpa.gnu.org/devel/key-game.html";
         license = lib.licenses.free;
       };
     }
