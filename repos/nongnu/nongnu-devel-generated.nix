@@ -51,10 +51,10 @@
     elpaBuild {
       pname = "age";
       ename = "age";
-      version = "0.1.9.0.20260919.2";
+      version = "0.1.9.0.20261209.11";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/age-0.1.9.0.20260919.2.tar";
-        sha256 = "11w0kwagzr53jp63czc12hcjwm9gsrzqxawcpycqn7y60dmck31x";
+        url = "https://elpa.nongnu.org/nongnu-devel/age-0.1.9.0.20261209.11.tar";
+        sha256 = "1d37xhkiybci9c0x452wqhp51nq0285a00lvqpvpla760pi9psb7";
       };
       packageRequires = [ ];
       meta = {
@@ -3852,10 +3852,10 @@
     elpaBuild {
       pname = "magit";
       ename = "magit";
-      version = "4.7.2.0.20261130.8";
+      version = "4.7.2.0.20261208.12";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/magit-4.7.2.0.20261130.8.tar";
-        sha256 = "0qdlly1a6khbsfb7j5rxbvn1rcvdwp8f249cymls44ndn2mfg6xn";
+        url = "https://elpa.nongnu.org/nongnu-devel/magit-4.7.2.0.20261208.12.tar";
+        sha256 = "00p8lq47b738zn5z2j7z0b1jj6biwdvnygwwnqjfmafm6yr7z59z";
       };
       packageRequires = [
         compat
@@ -3885,10 +3885,10 @@
     elpaBuild {
       pname = "magit-section";
       ename = "magit-section";
-      version = "4.7.2.0.20261130.8";
+      version = "4.7.2.0.20261208.12";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/magit-section-4.7.2.0.20261130.8.tar";
-        sha256 = "1vg0icik9mkvm4c231lzhkixlns9pbslb3l9bl6g59lb14icqjvl";
+        url = "https://elpa.nongnu.org/nongnu-devel/magit-section-4.7.2.0.20261208.12.tar";
+        sha256 = "1alhrg30qdqv9y8nns8dp33cs78ww7455bqwrpv5syq5qz4hj9z6";
       };
       packageRequires = [
         compat
@@ -4032,10 +4032,10 @@
     elpaBuild {
       pname = "meow";
       ename = "meow";
-      version = "1.5.0.0.20261118.69";
+      version = "1.5.0.0.20261209.70";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/meow-1.5.0.0.20261118.69.tar";
-        sha256 = "1iqsrwaajc77lacjrh49bz65jqi7g8r03wxw6l3vpnhwyzhnqqdb";
+        url = "https://elpa.nongnu.org/nongnu-devel/meow-1.5.0.0.20261209.70.tar";
+        sha256 = "1fi9iysnlz1i74bbpf20prraf8ynwpg0rhm16hyklpmwjbwzgk1h";
       };
       packageRequires = [ ];
       meta = {
@@ -6408,10 +6408,10 @@
     elpaBuild {
       pname = "with-editor";
       ename = "with-editor";
-      version = "3.6.0.0.20261130.3";
+      version = "3.7.0.0.20261209.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/with-editor-3.6.0.0.20261130.3.tar";
-        sha256 = "1srx7d0hd2d7b0xnpi7mh4mg72vy4x6770rayialy98dqcffdgf7";
+        url = "https://elpa.nongnu.org/nongnu-devel/with-editor-3.7.0.0.20261209.0.tar";
+        sha256 = "1n7aycnx3cw93l7vpqj04lax1d67gjrxxv5gdcvk2f1gp11a5a04";
       };
       packageRequires = [
         compat

@@ -6423,10 +6423,10 @@
     elpaBuild {
       pname = "with-editor";
       ename = "with-editor";
-      version = "3.6.0";
+      version = "3.7.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/with-editor-3.6.0.tar";
-        sha256 = "0jszkdpajy2l0q6ysm0ywj7dp3cyqdh20pr56i24171j1mga550l";
+        url = "https://elpa.nongnu.org/nongnu/with-editor-3.7.0.tar";
+        sha256 = "0k9dfm1jrqs4l2hyp8sgx7z2vvd3srnb0niav7f3bvf8qbapw671";
       };
       packageRequires = [
         compat
