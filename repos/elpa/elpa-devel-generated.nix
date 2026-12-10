@@ -6911,10 +6911,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261208.1231";
+      version = "10.0pre0.20261209.1233";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261208.1231.tar";
-        sha256 = "1039zxmv4xwfvc989z1krzlqb25w1cd22kss7savswyp0lkc39fs";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261209.1233.tar";
+        sha256 = "1f696sdyhgrf1wv1g959h3j521p74ll1flxz3zjwj3z0r1lp6ilj";
       };
       packageRequires = [ compat ];
       meta = {
