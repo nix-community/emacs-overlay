@@ -51,10 +51,10 @@
     elpaBuild {
       pname = "age";
       ename = "age";
-      version = "0.1.9.0.20261209.11";
+      version = "0.1.10.0.20261210.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/age-0.1.9.0.20261209.11.tar";
-        sha256 = "1d37xhkiybci9c0x452wqhp51nq0285a00lvqpvpla760pi9psb7";
+        url = "https://elpa.nongnu.org/nongnu-devel/age-0.1.10.0.20261210.1.tar";
+        sha256 = "1jqfpmkzic4b5373c139hvvvjriv2pnvkhnc8nhn31c43vjxv71p";
       };
       packageRequires = [ ];
       meta = {
@@ -75,10 +75,10 @@
     elpaBuild {
       pname = "aidermacs";
       ename = "aidermacs";
-      version = "1.13.0.20261120.7";
+      version = "1.13.0.20261210.8";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/aidermacs-1.13.0.20261120.7.tar";
-        sha256 = "0i8jd0y189m0bcvrj27v1c1vmm7blvm7j28s37n2vy53bq2lkx21";
+        url = "https://elpa.nongnu.org/nongnu-devel/aidermacs-1.13.0.20261210.8.tar";
+        sha256 = "1r9qi7pmf89icaraq45kai6373zfmdwj996kmzrkjzkal43gw6ns";
       };
       packageRequires = [
         compat
@@ -5009,10 +5009,10 @@
     elpaBuild {
       pname = "racket-mode";
       ename = "racket-mode";
-      version = "1.0.20261128.0";
+      version = "1.0.20261210.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/racket-mode-1.0.20261128.0.tar";
-        sha256 = "1virx2zh6y32bcl8rnb64x88cs6r23sci6ngcwyfnyxfbvjlsv7i";
+        url = "https://elpa.nongnu.org/nongnu-devel/racket-mode-1.0.20261210.0.tar";
+        sha256 = "0809sy3481bl2w8v4y83ypz8r7r3n8j8a33dvv22ajg8k24xpvgl";
       };
       packageRequires = [ compat ];
       meta = {

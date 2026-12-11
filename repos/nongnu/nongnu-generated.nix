@@ -51,10 +51,10 @@
     elpaBuild {
       pname = "age";
       ename = "age";
-      version = "0.1.9";
+      version = "0.1.10";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/age-0.1.9.tar";
-        sha256 = "0y8vlr8w4xfapixdr35acmcsll06kci04rsz5pzi20amkhrj9i50";
+        url = "https://elpa.nongnu.org/nongnu/age-0.1.10.tar";
+        sha256 = "1lr08861zqa8cw8gksr4yqsjvkln1n2srn1p8y8kxwcg1s5ihyyz";
       };
       packageRequires = [ ];
       meta = {
@@ -5009,10 +5009,10 @@
     elpaBuild {
       pname = "racket-mode";
       ename = "racket-mode";
-      version = "1.0.20261128.0";
+      version = "1.0.20261210.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/racket-mode-1.0.20261128.0.tar";
-        sha256 = "0x6lavi4vfly0h76gviz8lpk8zplaq11ss3vp8wv3ca0j760340d";
+        url = "https://elpa.nongnu.org/nongnu/racket-mode-1.0.20261210.0.tar";
+        sha256 = "16vhmz7h1p8sy2n7n2v6mdj231qvq5grza7a2sgvwfhydw9g3viz";
       };
       packageRequires = [ compat ];
       meta = {
