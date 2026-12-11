@@ -3223,10 +3223,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.34.1.0.20261124.1";
+      version = "1.34.2.0.20261210.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ellama-1.34.1.0.20261124.1.tar";
-        sha256 = "0xdx28h71kx99ryg4b3jb3wpcriwqhg9i02c5vw396qaji8mmpqc";
+        url = "https://elpa.gnu.org/devel/ellama-1.34.2.0.20261210.1.tar";
+        sha256 = "02n974hhn7iaf56spmm1f6b4rh271prmmmx2ah5pi43mdyzfg3lg";
       };
       packageRequires = [
         compat
@@ -5484,10 +5484,10 @@
     elpaBuild {
       pname = "leaf";
       ename = "leaf";
-      version = "4.5.7.0.20261204.0";
+      version = "4.5.7.0.20261210.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/leaf-4.5.7.0.20261204.0.tar";
-        sha256 = "05h953rw6c39rq1z2hrpgw9p331pgjys8q8nhgw60fz88aza07zi";
+        url = "https://elpa.gnu.org/devel/leaf-4.5.7.0.20261210.1.tar";
+        sha256 = "0ddzfc1ymks9gzwpmmw7nqqkfgixyyraqi102k3nwqsc5l6a8blc";
       };
       packageRequires = [ ];
       meta = {

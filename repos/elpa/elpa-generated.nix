@@ -3160,10 +3160,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.34.1";
+      version = "1.34.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/ellama-1.34.1.tar";
-        sha256 = "1k451dg56q5bzjky1wfca02phhnka5kd4sn5mwk6y62dlj51pddm";
+        url = "https://elpa.gnu.org/packages/ellama-1.34.2.tar";
+        sha256 = "0c5dm5z88fblx75wraxibwil1x5vb10gqw1yfpb3rq5mm8jhm418";
       };
       packageRequires = [
         compat
