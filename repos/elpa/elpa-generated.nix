@@ -3220,6 +3220,27 @@
       };
     }
   ) { };
+  emacs-lisp-intro-nl = callPackage (
+    {
+      elpaBuild,
+      fetchurl,
+      lib,
+    }:
+    elpaBuild {
+      pname = "emacs-lisp-intro-nl";
+      ename = "emacs-lisp-intro-nl";
+      version = "1.0";
+      src = fetchurl {
+        url = "https://elpa.gnu.org/packages/emacs-lisp-intro-nl-1.0.tar";
+        sha256 = "0xy7r09d1lnbh3kd3sjljqhl9mhg9dgqgfz6dgi7g509yyvabzra";
+      };
+      packageRequires = [ ];
+      meta = {
+        homepage = "https://elpa.gnu.org/packages/emacs-lisp-intro-nl.html";
+        license = lib.licenses.free;
+      };
+    }
+  ) { };
   embark = callPackage (
     {
       compat,

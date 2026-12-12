@@ -461,10 +461,10 @@
     elpaBuild {
       pname = "auctex";
       ename = "auctex";
-      version = "14.2.0.0.20261208.54";
+      version = "14.2.0.0.20261211.56";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/auctex-14.2.0.0.20261208.54.tar";
-        sha256 = "0qn0h78jmq07cfkc9fv6098washgm5czys8z2nnpiq85w9wydv6j";
+        url = "https://elpa.gnu.org/devel/auctex-14.2.0.0.20261211.56.tar";
+        sha256 = "012g1s0a283jdbqxxcnbqp1w40k87ki8h5rkdad5yb0bdbsmjivn";
       };
       packageRequires = [ ];
       meta = {
@@ -3292,10 +3292,10 @@
     elpaBuild {
       pname = "emacs-lisp-intro-nl";
       ename = "emacs-lisp-intro-nl";
-      version = "0.0.20261209.72";
+      version = "1.0.0.20261210.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/emacs-lisp-intro-nl-0.0.20261209.72.tar";
-        sha256 = "0dn4vh3f4g23xf8pvfr31flihxvc3ipxfmbzwjgkgmb1vppaya42";
+        url = "https://elpa.gnu.org/devel/emacs-lisp-intro-nl-1.0.0.20261210.0.tar";
+        sha256 = "13wwp90nwwh0pck5gwi615g9f1w5rgazpgnbgcvm3503f6x3gyad";
       };
       packageRequires = [ ];
       meta = {
@@ -6911,10 +6911,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261209.1233";
+      version = "10.0pre0.20261211.1236";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261209.1233.tar";
-        sha256 = "1f696sdyhgrf1wv1g959h3j521p74ll1flxz3zjwj3z0r1lp6ilj";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261211.1236.tar";
+        sha256 = "0xca7yhmdlrnqn583cbwyac00w36n577v15ld330cl720p95vdyk";
       };
       packageRequires = [ compat ];
       meta = {
@@ -7834,10 +7834,10 @@
     elpaBuild {
       pname = "preview-auto";
       ename = "preview-auto";
-      version = "0.5.0.0.20260708.0";
+      version = "0.5.0.0.20261108.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/preview-auto-0.5.0.0.20260708.0.tar";
-        sha256 = "1f4y9mrv7g46cvzjiygn703nfc293zha0ivsbkbj6qd6r78hklpf";
+        url = "https://elpa.gnu.org/devel/preview-auto-0.5.0.0.20261108.2.tar";
+        sha256 = "0diwayfrzr2m6kfl4pvri62pvcili28ly5a9zf294zxixmr4386d";
       };
       packageRequires = [ auctex ];
       meta = {
@@ -10038,10 +10038,10 @@
     elpaBuild {
       pname = "tmr";
       ename = "tmr";
-      version = "1.4.0.0.20261016.3";
+      version = "1.4.0.0.20261211.4";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/tmr-1.4.0.0.20261016.3.tar";
-        sha256 = "1aa2m2kk3b87nngy7d11hniv8mrhvq55rpgxdd1383fsvcvapfp4";
+        url = "https://elpa.gnu.org/devel/tmr-1.4.0.0.20261211.4.tar";
+        sha256 = "03ks2ijhvwiz3cq5j6v9b7a0sxbi3nnb5qdkwjwdgzd5j3z2cpkx";
       };
       packageRequires = [ ];
       meta = {
