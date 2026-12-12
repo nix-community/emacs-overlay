@@ -3927,10 +3927,10 @@
     elpaBuild {
       pname = "markdown-ts-appear";
       ename = "markdown-ts-appear";
-      version = "0.4.1";
+      version = "0.4.2";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/markdown-ts-appear-0.4.1.tar";
-        sha256 = "1bc7j75lxs4pd0rc4s7vyzkbzs4njz3vc59nw28sj0zlxqkqycd1";
+        url = "https://elpa.nongnu.org/nongnu/markdown-ts-appear-0.4.2.tar";
+        sha256 = "1y5a3rzw4fmmn4rrbf4np7b5dvfgwp7znzc32md2krb99lmg2say";
       };
       packageRequires = [ ];
       meta = {
