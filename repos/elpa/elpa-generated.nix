@@ -1313,23 +1313,23 @@
   ) { };
   colorful-mode = callPackage (
     {
-      cl-lib ? null,
       compat,
       elpaBuild,
       fetchurl,
       lib,
+      seq,
     }:
     elpaBuild {
       pname = "colorful-mode";
       ename = "colorful-mode";
-      version = "1.2.6";
+      version = "1.3.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/colorful-mode-1.2.6.tar";
-        sha256 = "16mbfdf1lzkiqbns4l95w052g2p4l1iwk9aggirf1q07jk4ggdmv";
+        url = "https://elpa.gnu.org/packages/colorful-mode-1.3.0.tar";
+        sha256 = "1l1755bp1lnkaz6pl82k8f1v0a7hwygscmvg7ig936ic37caxa0w";
       };
       packageRequires = [
-        cl-lib
         compat
+        seq
       ];
       meta = {
         homepage = "https://elpa.gnu.org/packages/colorful-mode.html";
@@ -2093,6 +2093,28 @@
       };
     }
   ) { };
+  denote-data = callPackage (
+    {
+      denote,
+      elpaBuild,
+      fetchurl,
+      lib,
+    }:
+    elpaBuild {
+      pname = "denote-data";
+      ename = "denote-data";
+      version = "0.0.0";
+      src = fetchurl {
+        url = "https://elpa.gnu.org/packages/denote-data-0.0.0.tar";
+        sha256 = "1miy52wk8kp109hkripjd9rv83xdwrbac8m0gzn1qgnxslwgaaf6";
+      };
+      packageRequires = [ denote ];
+      meta = {
+        homepage = "https://elpa.gnu.org/packages/denote-data.html";
+        license = lib.licenses.free;
+      };
+    }
+  ) { };
   denote-journal = callPackage (
     {
       denote,
@@ -2235,10 +2257,10 @@
     elpaBuild {
       pname = "denote-sequence";
       ename = "denote-sequence";
-      version = "0.3.3";
+      version = "0.4.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/denote-sequence-0.3.3.tar";
-        sha256 = "017h9bwaqv9lxv8ibbl739a9vkcknsv8ch2sqrbaybhri74a3mqk";
+        url = "https://elpa.gnu.org/packages/denote-sequence-0.4.0.tar";
+        sha256 = "003kp7szfbidszrvx8dczhjj44xs88bcr75vsm2j13ssrbdlzbqc";
       };
       packageRequires = [ denote ];
       meta = {
@@ -2985,10 +3007,10 @@
     elpaBuild {
       pname = "eglot";
       ename = "eglot";
-      version = "1.26";
+      version = "1.27";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/eglot-1.26.tar";
-        sha256 = "1hpf0cyqxlka6g2xd3aflz636kb8qcl3fqvdiywkiy3rqkfhi272";
+        url = "https://elpa.gnu.org/packages/eglot-1.27.tar";
+        sha256 = "0qb3qz310y3990zn0nf8yn2nvrfcjak41iys0w2rr4v61g18pfh5";
       };
       packageRequires = [
         eldoc
@@ -3229,10 +3251,10 @@
     elpaBuild {
       pname = "emacs-lisp-intro-nl";
       ename = "emacs-lisp-intro-nl";
-      version = "1.0";
+      version = "1.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/emacs-lisp-intro-nl-1.0.tar";
-        sha256 = "0xy7r09d1lnbh3kd3sjljqhl9mhg9dgqgfz6dgi7g509yyvabzra";
+        url = "https://elpa.gnu.org/packages/emacs-lisp-intro-nl-1.2.tar";
+        sha256 = "14gislq5jpi1qyipac8mkykxc1xhh6py3l5cmvraacm6rk3h3m9j";
       };
       packageRequires = [ ];
       meta = {
@@ -5205,10 +5227,10 @@
     elpaBuild {
       pname = "jsonrpc";
       ename = "jsonrpc";
-      version = "1.0.30";
+      version = "1.0.31";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/jsonrpc-1.0.30.tar";
-        sha256 = "0ms4h0d0bf3jh20wr4f8b11g4wnry9p8qh6fhra8bx7m6cs5fdi6";
+        url = "https://elpa.gnu.org/packages/jsonrpc-1.0.31.tar";
+        sha256 = "0vbhrk4cxr40kb3arp48m4w1aqvq4yp64g6gibff3pqdmjpyxqnv";
       };
       packageRequires = [ ];
       meta = {
@@ -8398,10 +8420,10 @@
     elpaBuild {
       pname = "refactor";
       ename = "refactor";
-      version = "0.1.1";
+      version = "0.1.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/refactor-0.1.1.tar";
-        sha256 = "0z93xsw7cxa9r3mjnvaas1c5hn6syhzk2lrhwx88p4gnkh38y4i2";
+        url = "https://elpa.gnu.org/packages/refactor-0.1.2.tar";
+        sha256 = "09nwdz91kbidkn9wh6allf4w7qyfam2sr82d44qkqbaa577rqfiw";
       };
       packageRequires = [ eldoc ];
       meta = {
