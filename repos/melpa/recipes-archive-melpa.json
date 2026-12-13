@@ -2222,15 +2222,15 @@
   "repo": "xenodium/agent-shell",
   "unstable": {
    "version": [
-    20261211,
-    1818
+    20261213,
+    605
    ],
    "deps": [
     "acp",
     "shell-maker"
    ],
-   "commit": "59d2cd72e0c176eb8cfed147e61fd23a9faaf678",
-   "sha256": "1xggpw0p4nrvb2jjhp1j3ymc7ijc6ip59ipd6qfzpfyfdmfy15r0"
+   "commit": "0a2c6a95b89637dc545cd5aa98fd4b15835bf0a8",
+   "sha256": "1zvy8ad0kxv3vj66p21dw99w6dq54vv3jmq0mm0zbbxrh90kcm0m"
   },
   "stable": {
    "version": [
@@ -2519,27 +2519,27 @@
   "repo": "tninja/ai-code-interface.el",
   "unstable": {
    "version": [
-    20261212,
-    1758
+    20261213,
+    506
    ],
    "deps": [
     "magit",
     "transient"
    ],
-   "commit": "287dac6d7b6d5560d838685b74686c2fc8f055d3",
-   "sha256": "0ipg6sfhyz6q2shyy1i690mf759bk2xziiymgg5q40qvc9fzmbm5"
+   "commit": "70c1bc0809c9eee5e2e410e915fc91bc0d046c36",
+   "sha256": "1ifzinvg7v7qwi1gvx7wgam4whxk0xdzaj45rcbbj2h9y07k46dr"
   },
   "stable": {
    "version": [
     2,
-    2
+    3
    ],
    "deps": [
     "magit",
     "transient"
    ],
-   "commit": "ad716a47d17b633100707001c01678673797abc3",
-   "sha256": "1541v6x42jigcx1rwx5cj1lxy9wvl39d0ic4xw541wg9apjn1gs1"
+   "commit": "d8b0303892b12879085a724b9e5a0f56f61d1ea3",
+   "sha256": "19hn0hrih0w87gqhgqrsldqzlg469jvv253akfzac5a1gxgsaa3i"
   }
  },
  {
@@ -6887,14 +6887,14 @@
   "repo": "ocodo/autothemer",
   "unstable": {
    "version": [
-    20260911,
-    529
+    20261213,
+    228
    ],
    "deps": [
     "dash"
    ],
-   "commit": "d5917521c1a0431d59431bbf1e8296affd7ddddb",
-   "sha256": "0fl3y6g1im2qr7x9a6ic6bdi4schvj87gs5qgwfggaj28lvs2c77"
+   "commit": "8c349c23d2ccb91ef2cfec0306e4f3d1d21f9652",
+   "sha256": "1jv0xjynwhvpq9ialrwnr78kswcl49g4b0dydd3jg195zs9q6ny9"
   },
   "stable": {
    "version": [
@@ -7689,11 +7689,11 @@
   "repo": "tinted-theming/base16-emacs",
   "unstable": {
    "version": [
-    20261207,
-    639
+    20261213,
+    538
    ],
-   "commit": "b3784c8d1138c7d180b2cb819621b9ab7c259896",
-   "sha256": "1iw9pnw0m82l3cpln896afhap00j0ac4f7wmj1b3phv3ii3a2kkr"
+   "commit": "cd03d303a1a62897899c0e01efefb1f2e1436ea8",
+   "sha256": "1a8sl3c9p57npm5mpp5gfh4dw1k6mj8l4aqdvi7khy3ip00y8xwj"
   },
   "stable": {
    "version": [
@@ -23459,11 +23459,11 @@
   "repo": "Anoncheg1/emacs-cui",
   "unstable": {
    "version": [
-    20261212,
-    706
+    20261213,
+    919
    ],
-   "commit": "a62ff9ac79a7ff8575ad932a42fa427186f0b5ac",
-   "sha256": "1bb99mykmxlqy92yr8gbbzscplcn2r1mdnhqjs9ziriiazpqljq8"
+   "commit": "c12f55088ca3a5599215aa646fb4890aa0f7b69e",
+   "sha256": "0zqqbzs7j92f6kc9i03wwihm1n7j0gfk0n7kkvydvh6ycinr4nk6"
   },
   "stable": {
    "version": [
@@ -31529,17 +31529,17 @@
  },
  {
   "ename": "ecb",
-  "commit": "2c6a3827d340171319d1186f1d4c4b95eaee4cb8",
-  "sha256": "1fmzfv1fdjnbybw3mi0b9vzmdvpb5g17ngiy3akscss3a3m1m6hx",
+  "commit": "f3fcf1fdfdc17b878b49b435307cef4dc0db4f08",
+  "sha256": "14f2c84sk9psrzlahhc41vsvb398vk83xiydy72jrj1z4rzkb168",
   "fetcher": "github",
   "repo": "ecb-org/ecb",
   "unstable": {
    "version": [
     20261212,
-    1440
+    2154
    ],
-   "commit": "d3133e89f313f612a7c371ed0bf0a1818780cd23",
-   "sha256": "0z7mwhwpdwpvd20hiw5ksxnkidxw5s28jbrsd1r42my8dhaq58bh"
+   "commit": "f57edf0bd813f2d2077130c796d1ff890d1f1245",
+   "sha256": "1flliq7jy3r1vwwb0f541a79a8w15cril02mb4x0jw3w0p4ppisy"
   },
   "stable": {
    "version": [
@@ -34889,8 +34889,8 @@
   "repo": "s-kostyaev/ellama",
   "unstable": {
    "version": [
-    20261210,
-    1208
+    20261212,
+    2232
    ],
    "deps": [
     "compat",
@@ -34899,14 +34899,14 @@
     "transient",
     "yaml"
    ],
-   "commit": "8826f02a2297c3ceec62d1363081c32d91915577",
-   "sha256": "0803syr6ipkb424mj0d8wjgk460a61q03xlday7783ffdvl2g186"
+   "commit": "3170ab5734ffd3aa12d7c5aa10a34306492450ce",
+   "sha256": "1nlfy5r637f4vr0bpffdcbv6ydgrhbl363z5v1hsxqpp9bff4wdq"
   },
   "stable": {
    "version": [
     1,
-    34,
-    2
+    35,
+    0
    ],
    "deps": [
     "compat",
@@ -34915,8 +34915,8 @@
     "transient",
     "yaml"
    ],
-   "commit": "8826f02a2297c3ceec62d1363081c32d91915577",
-   "sha256": "0803syr6ipkb424mj0d8wjgk460a61q03xlday7783ffdvl2g186"
+   "commit": "3170ab5734ffd3aa12d7c5aa10a34306492450ce",
+   "sha256": "1nlfy5r637f4vr0bpffdcbv6ydgrhbl363z5v1hsxqpp9bff4wdq"
   }
  },
  {
@@ -44802,15 +44802,15 @@
   "repo": "plandes/flex-compile",
   "unstable": {
    "version": [
-    20261030,
-    2142
+    20261213,
+    29
    ],
    "deps": [
     "buffer-manage",
     "dash"
    ],
-   "commit": "47f0bbcd24fe63a9c5c8c5c12e188ad3df8d1a41",
-   "sha256": "09yl0nhqnpws8sig07xdzlms0549mqh8z25xkzb5d0jhzvjk4958"
+   "commit": "23b3e81459bc6ea86146ec18dae718390e13e049",
+   "sha256": "0f5lzk4wyzl191bddb3dd97gh60xbn2j0l33npair372hb2mfd4h"
   },
   "stable": {
    "version": [
@@ -131320,14 +131320,14 @@
   "repo": "Crandel/tempel-collection",
   "unstable": {
    "version": [
-    20261029,
-    1332
+    20261212,
+    2252
    ],
    "deps": [
     "tempel"
    ],
-   "commit": "0ad9cf439449ed1ce5d7c8888d5254b7a45409f0",
-   "sha256": "0vd0vx4495nxgqj4ya7c4hlmdd59qbgf90416n6ifp07n2rpcawf"
+   "commit": "5b9dd2385c9750746021ee897a482d9be5ce4a28",
+   "sha256": "0kp2bn3rcklndliyabvqizbz5jw335nrvaxjrzcjnar2yvmjqbgv"
   },
   "stable": {
    "version": [
