@@ -902,10 +902,10 @@
     elpaBuild {
       pname = "breadcrumb";
       ename = "breadcrumb";
-      version = "1.1.0.0.20261127.4";
+      version = "1.1.0.0.20261212.5";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/breadcrumb-1.1.0.0.20261127.4.tar";
-        sha256 = "16id3vslfjjr2x7mcbc3ph6bqc32mlk31scx76dg0d1aygl78n6i";
+        url = "https://elpa.gnu.org/devel/breadcrumb-1.1.0.0.20261212.5.tar";
+        sha256 = "13zy7sr9r2a5dl8jfjyi8rab4n8b7xlnmg0c7p0v02ch6rl4vahf";
       };
       packageRequires = [ project ];
       meta = {
@@ -3245,10 +3245,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.34.2.0.20261210.1";
+      version = "1.35.0.0.20261212.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ellama-1.34.2.0.20261210.1.tar";
-        sha256 = "02n974hhn7iaf56spmm1f6b4rh271prmmmx2ah5pi43mdyzfg3lg";
+        url = "https://elpa.gnu.org/devel/ellama-1.35.0.0.20261212.1.tar";
+        sha256 = "0mxnm101b9hwclcryd8k9rsajkppmghya9skb31zhb2gis6mpmjf";
       };
       packageRequires = [
         compat
@@ -3293,10 +3293,10 @@
     elpaBuild {
       pname = "emacs-lisp-intro-es";
       ename = "emacs-lisp-intro-es";
-      version = "1.0.1.0.20260313.194210";
+      version = "1.0.1.0.20261212.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/emacs-lisp-intro-es-1.0.1.0.20260313.194210.tar";
-        sha256 = "0jrrnrbmqwj233aif8vil4zkbmbw3hjfz8d7p9n4kjyg6k3kfj36";
+        url = "https://elpa.gnu.org/devel/emacs-lisp-intro-es-1.0.1.0.20261212.1.tar";
+        sha256 = "04y1nwv8wkac8vwn23yjvqf3dz0w35vqpsvcphbfjx5sdzybfn6p";
       };
       packageRequires = [ ];
       meta = {
@@ -5723,10 +5723,10 @@
     elpaBuild {
       pname = "llm";
       ename = "llm";
-      version = "0.34.2.0.20261212.1";
+      version = "0.34.2.0.20261212.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/llm-0.34.2.0.20261212.1.tar";
-        sha256 = "15m47mkc4q5npc5dmc6p589yfli6ys2cznwn3v5fdq57vsqg6awi";
+        url = "https://elpa.gnu.org/devel/llm-0.34.2.0.20261212.2.tar";
+        sha256 = "06rljj3v0vscyxrz35b88w7gr03x4kr750p5n112bi7rf8772d74";
       };
       packageRequires = [
         compat
@@ -6154,10 +6154,10 @@
     elpaBuild {
       pname = "midi-kbd";
       ename = "midi-kbd";
-      version = "0.2.0.20221221.80736";
+      version = "0.27.0.20261212.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/midi-kbd-0.2.0.20221221.80736.tar";
-        sha256 = "0fz9r0y3qdnaq9wi00151xzqh3ygwcfw6yl32cs1vaaxv2czkjai";
+        url = "https://elpa.gnu.org/devel/midi-kbd-0.27.0.20261212.1.tar";
+        sha256 = "1mlwpl2kkwsd7bn4ybi7r4qff49k81zrywaf88m5qgwiflp627b9";
       };
       packageRequires = [ ];
       meta = {

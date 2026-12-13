@@ -3182,10 +3182,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.34.2";
+      version = "1.35.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/ellama-1.34.2.tar";
-        sha256 = "0c5dm5z88fblx75wraxibwil1x5vb10gqw1yfpb3rq5mm8jhm418";
+        url = "https://elpa.gnu.org/packages/ellama-1.35.0.tar";
+        sha256 = "0i55w9fdhdxpmlyk824xj7f1k7bx0q60kfijap19f6b773qj4y6s";
       };
       packageRequires = [
         compat
@@ -6091,10 +6091,10 @@
     elpaBuild {
       pname = "midi-kbd";
       ename = "midi-kbd";
-      version = "0.2";
+      version = "0.27";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/midi-kbd-0.2.tar";
-        sha256 = "0jd92rainjd1nx72z7mrvsxs3az6axxiw1v9sbpsj03x8qq0129q";
+        url = "https://elpa.gnu.org/packages/midi-kbd-0.27.tar";
+        sha256 = "009gjdxxzc2s54xv033swa9jrlzyxs0gygprwmvrf6832nvvfmz6";
       };
       packageRequires = [ ];
       meta = {
