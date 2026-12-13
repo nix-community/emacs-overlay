@@ -313,10 +313,10 @@
     elpaBuild {
       pname = "autothemer";
       ename = "autothemer";
-      version = "0.2.19.0.20260911.0";
+      version = "0.2.19.0.20261213.2";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/autothemer-0.2.19.0.20260911.0.tar";
-        sha256 = "1jwiq06lxkjm9z9y4q8idzai7piaxn49inbg73m06629kxcd3jpg";
+        url = "https://elpa.nongnu.org/nongnu-devel/autothemer-0.2.19.0.20261213.2.tar";
+        sha256 = "0gnah251w2r6arbknr9rz66hkgdffn1319p88bqz4x27ans5rswc";
       };
       packageRequires = [ dash ];
       meta = {
