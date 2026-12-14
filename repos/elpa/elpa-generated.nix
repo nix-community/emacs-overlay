@@ -440,10 +440,10 @@
     elpaBuild {
       pname = "auctex";
       ename = "auctex";
-      version = "14.2.0";
+      version = "14.2.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/auctex-14.2.0.tar";
-        sha256 = "1x2l096r6bhminldqn68yzvm793vcaj68d8y5injzg4m3d6jpqyp";
+        url = "https://elpa.gnu.org/packages/auctex-14.2.1.tar";
+        sha256 = "12il5xwa0v99fq3grnrdw15xzi77bsbmpx5samfzr47g6ch7hd83";
       };
       packageRequires = [ ];
       meta = {
@@ -3230,10 +3230,10 @@
     elpaBuild {
       pname = "emacs-lisp-intro-es";
       ename = "emacs-lisp-intro-es";
-      version = "1.0.1";
+      version = "1.0.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/emacs-lisp-intro-es-1.0.1.tar";
-        sha256 = "1p3k6wd94zxdmmnbiiwa2hynd2p2vpdrg0nsy86qm0gxqx3pgjf1";
+        url = "https://elpa.gnu.org/packages/emacs-lisp-intro-es-1.0.2.tar";
+        sha256 = "0gabghi2cf0gdrp1v40v91b5md0jqdr1582vd8sy6q9q6mmdr5iz";
       };
       packageRequires = [ ];
       meta = {

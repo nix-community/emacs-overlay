@@ -461,10 +461,10 @@
     elpaBuild {
       pname = "auctex";
       ename = "auctex";
-      version = "14.2.0.0.20261211.56";
+      version = "14.2.1.0.20261213.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/auctex-14.2.0.0.20261211.56.tar";
-        sha256 = "012g1s0a283jdbqxxcnbqp1w40k87ki8h5rkdad5yb0bdbsmjivn";
+        url = "https://elpa.gnu.org/devel/auctex-14.2.1.0.20261213.0.tar";
+        sha256 = "1k679xs16vv3f4w168v0mlq76adh3gym1xabcn7a6qzd0zaivd0p";
       };
       packageRequires = [ ];
       meta = {
@@ -3293,10 +3293,10 @@
     elpaBuild {
       pname = "emacs-lisp-intro-es";
       ename = "emacs-lisp-intro-es";
-      version = "1.0.1.0.20261212.1";
+      version = "1.0.2.0.20261213.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/emacs-lisp-intro-es-1.0.1.0.20261212.1.tar";
-        sha256 = "04y1nwv8wkac8vwn23yjvqf3dz0w35vqpsvcphbfjx5sdzybfn6p";
+        url = "https://elpa.gnu.org/devel/emacs-lisp-intro-es-1.0.2.0.20261213.0.tar";
+        sha256 = "0s6v405324qxys5vn898h8nqrdcarlakj5g48yv973c48m3ml57x";
       };
       packageRequires = [ ];
       meta = {
@@ -5331,10 +5331,10 @@
     elpaBuild {
       pname = "key-game";
       ename = "key-game";
-      version = "1.2.0.0.20261209.5";
+      version = "1.2.0.0.20261213.8";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/key-game-1.2.0.0.20261209.5.tar";
-        sha256 = "1ddq1xmiw1svys0wfp2pgwbvddypk45zin62fn2n6fv3rmyn2zzb";
+        url = "https://elpa.gnu.org/devel/key-game-1.2.0.0.20261213.8.tar";
+        sha256 = "0yk2lc6bj82q9jr5j5h448gnrb12s8xkp6pxn4khp18czrhm42ip";
       };
       packageRequires = [ compat ];
       meta = {
@@ -5963,10 +5963,10 @@
     elpaBuild {
       pname = "marginalia";
       ename = "marginalia";
-      version = "2.13.0.20261010.1";
+      version = "2.13.0.20261213.6";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/marginalia-2.13.0.20261010.1.tar";
-        sha256 = "1snwdjk5iai8p6bzd9dihy62ahxrmwfmdd4mxsmksl97b2y3gx61";
+        url = "https://elpa.gnu.org/devel/marginalia-2.13.0.20261213.6.tar";
+        sha256 = "1s1ai1rdrb8niq3qlmgzj454889yqkikhsbchydraxb12fb2z2vn";
       };
       packageRequires = [ compat ];
       meta = {
@@ -6933,10 +6933,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261211.1236";
+      version = "10.0pre0.20261213.1237";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261211.1236.tar";
-        sha256 = "0xca7yhmdlrnqn583cbwyac00w36n577v15ld330cl720p95vdyk";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261213.1237.tar";
+        sha256 = "1g7z20a1pfvs20bw3ynv7026y4v3ixig2ny9981mcrf5sci6kw2q";
       };
       packageRequires = [ compat ];
       meta = {
