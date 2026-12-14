@@ -3932,10 +3932,10 @@
     elpaBuild {
       pname = "markdown-ts-appear";
       ename = "markdown-ts-appear";
-      version = "0.4.2.0.20261211.0";
+      version = "0.4.2.0.20261213.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/markdown-ts-appear-0.4.2.0.20261211.0.tar";
-        sha256 = "1qv1spavn4565k1qj1hgkgyq70wwbw1dqngv78krpnx4i26chkcb";
+        url = "https://elpa.nongnu.org/nongnu-devel/markdown-ts-appear-0.4.2.0.20261213.1.tar";
+        sha256 = "106ns9y7va9y355pna9012f3lggr34whcmw1d3iq1wry1jja0zp0";
       };
       packageRequires = [ ];
       meta = {
@@ -4965,10 +4965,10 @@
     elpaBuild {
       pname = "proof-general";
       ename = "proof-general";
-      version = "4.6snapshot0.20261201.450";
+      version = "4.6snapshot0.20261213.455";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/proof-general-4.6snapshot0.20261201.450.tar";
-        sha256 = "0zshnwav93jb5483zxyckjpgxpvifk0gf23m2xlc3ys2gfzr08w4";
+        url = "https://elpa.nongnu.org/nongnu-devel/proof-general-4.6snapshot0.20261213.455.tar";
+        sha256 = "1hmhb22qpx6cmrpsirj0j5lvmaz6j2w7sz293dhhmlwzvwyzi2ql";
       };
       packageRequires = [ ];
       meta = {
