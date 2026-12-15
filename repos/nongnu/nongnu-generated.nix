@@ -1507,6 +1507,28 @@
       };
     }
   ) { };
+  elspell = callPackage (
+    {
+      compat,
+      elpaBuild,
+      fetchurl,
+      lib,
+    }:
+    elpaBuild {
+      pname = "elspell";
+      ename = "elspell";
+      version = "0.1";
+      src = fetchurl {
+        url = "https://elpa.nongnu.org/nongnu/elspell-0.1.tar";
+        sha256 = "13kvbmn70xnhwmmxzkwv3wx3hp73sac4zvyyqmv2g08wvvvbsyqq";
+      };
+      packageRequires = [ compat ];
+      meta = {
+        homepage = "https://elpa.nongnu.org/nongnu/elspell.html";
+        license = lib.licenses.free;
+      };
+    }
+  ) { };
   emacsql = callPackage (
     {
       elpaBuild,

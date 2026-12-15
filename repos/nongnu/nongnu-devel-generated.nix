@@ -1493,10 +1493,10 @@
     elpaBuild {
       pname = "elspell";
       ename = "elspell";
-      version = "0.0.20261124.19";
+      version = "0.1.0.20261214.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/elspell-0.0.20261124.19.tar";
-        sha256 = "16ycgdir6an5452dvpz3416scwk5jq15bi3qnck16mlfmfk20nzm";
+        url = "https://elpa.nongnu.org/nongnu-devel/elspell-0.1.0.20261214.0.tar";
+        sha256 = "0df1w2f8mvyr10j4a1q7c6mkjj7bscxcnnspyax0n20vss0rsc6c";
       };
       packageRequires = [ compat ];
       meta = {
@@ -1676,10 +1676,10 @@
     elpaBuild {
       pname = "evil-collection";
       ename = "evil-collection";
-      version = "3.0.3.0.20261113.18";
+      version = "3.0.3.0.20261213.21";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/evil-collection-3.0.3.0.20261113.18.tar";
-        sha256 = "1bfaszmnydj5wmwlqkbk7q1z9cpps707x1gc0vi1lkknsxk0iswf";
+        url = "https://elpa.nongnu.org/nongnu-devel/evil-collection-3.0.3.0.20261213.21.tar";
+        sha256 = "19jkz2s1954zhhq6hhghjamsic410hcqz9dldx1jyz16n99xx20g";
       };
       packageRequires = [ evil ];
       meta = {
