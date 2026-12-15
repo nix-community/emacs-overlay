@@ -2956,10 +2956,10 @@
     elpaBuild {
       pname = "eev";
       ename = "eev";
-      version = "20260903";
+      version = "20261214";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/eev-20260903.tar";
-        sha256 = "15k4dmj4brcx0kwrbgp57k7bv148vc0gvhnk8wwif4645zrwq4hg";
+        url = "https://elpa.gnu.org/packages/eev-20261214.tar";
+        sha256 = "1zwqr7k62dgg4l02kig5rm429asamda90lv4yrhg4ks3k5albjf9";
       };
       packageRequires = [ ];
       meta = {
