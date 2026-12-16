@@ -1818,10 +1818,10 @@
     elpaBuild {
       pname = "crdt";
       ename = "crdt";
-      version = "0.3.5.0.20241129.104719";
+      version = "0.3.5.0.20261214.9";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/crdt-0.3.5.0.20241129.104719.tar";
-        sha256 = "0aad3acn44av7c3cfdiyivqryvf3f330mm38w5hirv5v3zyx5arx";
+        url = "https://elpa.gnu.org/devel/crdt-0.3.5.0.20261214.9.tar";
+        sha256 = "12xrsv2ajdqrsj50q4nbl39k45kmsxxihicywii40q2wnd1yvggc";
       };
       packageRequires = [ ];
       meta = {
@@ -6933,10 +6933,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261214.1250";
+      version = "10.0pre0.20261215.1251";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261214.1250.tar";
-        sha256 = "1w5a20qwxq8byrrccf5gns4pzz64k6hwf3xkvji85gl2l6h083vz";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261215.1251.tar";
+        sha256 = "181fccal51azggg3kjzrzv2slqxpfzha2gpph5r2gqqwzwhjjx1k";
       };
       packageRequires = [ compat ];
       meta = {
