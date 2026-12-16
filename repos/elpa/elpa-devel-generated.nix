@@ -2144,10 +2144,10 @@
     elpaBuild {
       pname = "denote-data";
       ename = "denote-data";
-      version = "0.0.0.0.20261214.15";
+      version = "0.0.0.0.20261216.16";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/denote-data-0.0.0.0.20261214.15.tar";
-        sha256 = "13knrkzv4pkqi2gx840k2lzp3b0an0imkpcbhi83am1kyh8sbvdq";
+        url = "https://elpa.gnu.org/devel/denote-data-0.0.0.0.20261216.16.tar";
+        sha256 = "1q4y0wi8w9qpnfhsfy07jl52y3z7l3bisp6lzd576ixnjlsp54sz";
       };
       packageRequires = [ denote ];
       meta = {
