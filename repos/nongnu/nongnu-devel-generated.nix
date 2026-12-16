@@ -2850,10 +2850,10 @@
     elpaBuild {
       pname = "gptel";
       ename = "gptel";
-      version = "0.9.9.6.0.20261129.51";
+      version = "0.9.9.6.0.20261215.53";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/gptel-0.9.9.6.0.20261129.51.tar";
-        sha256 = "0gpzhibjgzsshg1x82bznggp11ilr9z3xc4wr4cs5sr9xy2biq66";
+        url = "https://elpa.nongnu.org/nongnu-devel/gptel-0.9.9.6.0.20261215.53.tar";
+        sha256 = "0v29ky0bj832v7a04faj6yvq4jxmcv0fz1gs64i5m70a8ir59822";
       };
       packageRequires = [
         compat
@@ -5221,10 +5221,10 @@
     elpaBuild {
       pname = "rust-mode";
       ename = "rust-mode";
-      version = "1.0.6.0.20261002.52";
+      version = "1.0.6.0.20261216.53";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/rust-mode-1.0.6.0.20261002.52.tar";
-        sha256 = "1r7zmfj42ncaz0mylm2gdyhwq9i2viibq50m2iknfzlpn11x8cqf";
+        url = "https://elpa.nongnu.org/nongnu-devel/rust-mode-1.0.6.0.20261216.53.tar";
+        sha256 = "1k4v0732ws9r8b48anbmdnj3ify4sdmf3ngz98h5izapd4488y5q";
       };
       packageRequires = [ ];
       meta = {
