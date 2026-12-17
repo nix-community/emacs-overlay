@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261212.261";
+      version = "2.1.0snapshot0.20261216.263";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261212.261.tar";
-        sha256 = "137yjwndpvfwc04jargd6s6vjllwj7dv6nn4zca3yqgjfd5qa2g4";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261216.263.tar";
+        sha256 = "1ip0fqx1r47v47yyvag8p6p5jr7kfw8slh8iwv3a803yh9s9wywq";
       };
       packageRequires = [
         clojure-mode
@@ -1401,10 +1401,10 @@
     elpaBuild {
       pname = "elfeed";
       ename = "elfeed";
-      version = "4.2.2.0.20261114.0";
+      version = "4.2.2.0.20261216.3";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/elfeed-4.2.2.0.20261114.0.tar";
-        sha256 = "1q12ab3l3swwvlyngd8ca7vw28m7m6l81hv1r4nylz3pi7qapyhx";
+        url = "https://elpa.nongnu.org/nongnu-devel/elfeed-4.2.2.0.20261216.3.tar";
+        sha256 = "1zk1dyi0r44s86mifqmiwg9f0xdbplxc18q1xq2qvcydislfmkra";
       };
       packageRequires = [ compat ];
       meta = {
@@ -4965,10 +4965,10 @@
     elpaBuild {
       pname = "proof-general";
       ename = "proof-general";
-      version = "4.6snapshot0.20261213.455";
+      version = "4.6snapshot0.20261216.462";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/proof-general-4.6snapshot0.20261213.455.tar";
-        sha256 = "1hmhb22qpx6cmrpsirj0j5lvmaz6j2w7sz293dhhmlwzvwyzi2ql";
+        url = "https://elpa.nongnu.org/nongnu-devel/proof-general-4.6snapshot0.20261216.462.tar";
+        sha256 = "09kr5s8l4gc46kv8zi96fvc3q0gc7lsfw5i9f5zillf2clkmc5k1";
       };
       packageRequires = [ ];
       meta = {
