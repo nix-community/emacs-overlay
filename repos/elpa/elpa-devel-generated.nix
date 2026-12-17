@@ -2144,10 +2144,10 @@
     elpaBuild {
       pname = "denote-data";
       ename = "denote-data";
-      version = "0.1.1.0.20261216.0";
+      version = "0.1.2.0.20261217.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/denote-data-0.1.1.0.20261216.0.tar";
-        sha256 = "0spqbkrfs8dj915n3yx5qlpjhqmi0ahrl4hanb1f7lc5py2mdsj7";
+        url = "https://elpa.gnu.org/devel/denote-data-0.1.2.0.20261217.0.tar";
+        sha256 = "13rkph5l0mjz3idgz3cg6qqflhdyd2gnzvp8haf4ikz66n9lgj6y";
       };
       packageRequires = [ denote ];
       meta = {
@@ -5506,10 +5506,10 @@
     elpaBuild {
       pname = "leaf";
       ename = "leaf";
-      version = "4.5.7.0.20261216.4";
+      version = "4.6.0.0.20261216.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/leaf-4.5.7.0.20261216.4.tar";
-        sha256 = "1h7qjxbpbfwiai8ml4qnk6j2gvbncm6znvkj9mmz1zf0ivp385vl";
+        url = "https://elpa.gnu.org/devel/leaf-4.6.0.0.20261216.0.tar";
+        sha256 = "1j3whhl9krvwyx39vsq85d0hcqg1nm54wp0v5dxh6jlp1p3jv901";
       };
       packageRequires = [ ];
       meta = {
