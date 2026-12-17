@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261216.263";
+      version = "2.1.0snapshot0.20261217.265";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261216.263.tar";
-        sha256 = "1ip0fqx1r47v47yyvag8p6p5jr7kfw8slh8iwv3a803yh9s9wywq";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261217.265.tar";
+        sha256 = "0m0c3p71bi42qs8mxl0a4dlh9i4rwl69sadlqvq1wrfvnqi3lvq1";
       };
       packageRequires = [
         clojure-mode
