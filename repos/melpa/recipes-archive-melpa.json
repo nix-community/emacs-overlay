@@ -14040,13 +14040,13 @@
   "unstable": {
    "version": [
     20261217,
-    726
+    1125
    ],
    "deps": [
     "transient"
    ],
-   "commit": "478f8d2324a7123905f6a26c4eeec43cc1c52299",
-   "sha256": "104dlx22bi4h14i84b2awdrpx5n5wfxc7ckyxnvcpasdi6qkl2gr"
+   "commit": "be327a637b44085216dea1c1fc6aff2dd9f46de2",
+   "sha256": "0isnlxf4643m1f83jgxr448ypvqsb930zn4c3mv18y29r2lg5m1a"
   },
   "stable": {
    "version": [
@@ -23490,10 +23490,10 @@
   "unstable": {
    "version": [
     20261217,
-    1015
+    1522
    ],
-   "commit": "4818aeef6183541941a247a3e5689bd57d31fdf8",
-   "sha256": "19dsp8mzm4grzklwwcsxrirvxsjwda1rkdazxsbbkxsjgh67chxb"
+   "commit": "e61a204cdd6649e2630e94f73f8b078fe5ff6a2b",
+   "sha256": "00jsq7b2982k6v13f1jbg3yb9f5ny9ps1bgmb2s6w2z1kh0l2ka0"
   },
   "stable": {
    "version": [
@@ -42949,11 +42949,11 @@
   "repo": "mscfd/emacs-f90-ts-mode",
   "unstable": {
    "version": [
-    20261128,
-    1948
+    20261217,
+    1907
    ],
-   "commit": "30ad316c95607fbf8ed740c0bdb597e31901401b",
-   "sha256": "1fdcz994bb8w0r0pa4dagxysc9w2sd2f03ndwqlw50avd2dwzaf8"
+   "commit": "c384294afea5bf0c4214ada6f18a6e5afb5faa77",
+   "sha256": "1ybqsw28gb2x1adln1wss4zpgqk9m2vmwssmvp1h4axhh825mdh8"
   },
   "stable": {
    "version": [
@@ -44338,25 +44338,25 @@
   "repo": "Anoncheg1/firstly-search",
   "unstable": {
    "version": [
-    20261216,
-    1156
+    20261217,
+    1358
    ],
    "deps": [
     "compat"
    ],
-   "commit": "f7539fd6fe5b49fc6325c8ceaebf5cad381879f6",
-   "sha256": "08vwlhdqgpkwx3nc41z444d4aa0cc4jvr8s564xa2hgdzcbq20v3"
+   "commit": "ed18c3a9c326faebace94b98aeb5595c8ce2d9bc",
+   "sha256": "1ril7h9bq4ngyvc9nmdld6ffw902irh2qjlgc75sr1hmv3dyvamg"
   },
   "stable": {
    "version": [
     1,
-    0
+    1
    ],
    "deps": [
     "compat"
    ],
-   "commit": "2f846f2233a8a953fb70111e998872435fd61f6b",
-   "sha256": "1rdibkabyphc182y7rin33k69964f60r3qhqfr34ys689lkawbv4"
+   "commit": "ed18c3a9c326faebace94b98aeb5595c8ce2d9bc",
+   "sha256": "1ril7h9bq4ngyvc9nmdld6ffw902irh2qjlgc75sr1hmv3dyvamg"
   }
  },
  {
@@ -52947,14 +52947,14 @@
   "repo": "dakra/ghostel",
   "unstable": {
    "version": [
-    20261216,
-    1620
+    20261217,
+    1636
    ],
    "deps": [
     "compat"
    ],
-   "commit": "014fc56bbc1317eede637988ef90eab6d90874a0",
-   "sha256": "01mwygyy39k6h1jj6apd2x5yxd4d83ckxknswvjgbzdawav78brv"
+   "commit": "bb3c15d122ff6349d4e5960afbfbe0f34c9adb51",
+   "sha256": "0bah6m00rip52psfysl6chqmq71fi96ld4r5qb1z4ip0anbhibgm"
   },
   "stable": {
    "version": [
@@ -59614,15 +59614,15 @@
   "repo": "emacs-helm/helm",
   "unstable": {
    "version": [
-    20261204,
-    1930
+    20261217,
+    1650
    ],
    "deps": [
     "helm-core",
     "wfnames"
    ],
-   "commit": "9c7a28602a9571aff2ae43d07cd250a0c0f18404",
-   "sha256": "1xnh319zfz3xv0gy08rjapgidi1mm3mwi54xdcasr422v0bkj8gd"
+   "commit": "181f3b1477829cb4655b44d7a372748cf8d97229",
+   "sha256": "03ksk0q1v4yv6fnfai1mpq2ds58i5i4vyx928i7wn0wfpd2gq1hx"
   },
   "stable": {
    "version": [
@@ -60425,14 +60425,14 @@
   "repo": "emacs-helm/helm",
   "unstable": {
    "version": [
-    20261129,
-    727
+    20261217,
+    1921
    ],
    "deps": [
     "async"
    ],
-   "commit": "636971e4aec2d5ec8a42cf40528abe3e303006aa",
-   "sha256": "02s6jpvh41hpiypd9iij48g16awv146npmfgngngsz21brp3gsb0"
+   "commit": "6caae5bbd05fb6781e5c9b8fd33afeefabb9377d",
+   "sha256": "1fx12z4q8nzsisk619vm13k7vilv678iizv02bcxja40q609256j"
   },
   "stable": {
    "version": [
@@ -60940,15 +60940,15 @@
   "repo": "emacs-helm/helm-firefox",
   "unstable": {
    "version": [
-    20260826,
-    519
+    20261217,
+    1655
    ],
    "deps": [
     "cl-lib",
     "helm"
    ],
-   "commit": "e91c290574df3ad514fc2bb3ffb3851fcadd0157",
-   "sha256": "108gq2rx0y5l1yrnygy6riqrfj6iyzycar6hg5i8ixscvncj4q04"
+   "commit": "2293503e652189f99da75c81d6e8eaeb71e25cda",
+   "sha256": "15f4rvgjakprjza2bcvvvh76d0z8jw2z07ajm2v366iml3j2m1w1"
   },
   "stable": {
    "version": [
@@ -87842,10 +87842,10 @@
   "unstable": {
    "version": [
     20261217,
-    1115
+    1354
    ],
-   "commit": "2f6f12e03ad8da685d6308e451fdb88ef6428d6e",
-   "sha256": "1783bi9zr7ik723chcm3iyyrlszzq8mi664ys5wbfpxn2sqabwb0"
+   "commit": "d9b4c67a2f14d05a100460b99b10325d7e6ca1d1",
+   "sha256": "13wa2brjrymb81qwav4gg9kcz8dhrx73xrs67ndhf9lfzjqb4mlh"
   },
   "stable": {
    "version": [
@@ -91993,11 +91993,11 @@
   "repo": "kn66/nucleo-completion.el",
   "unstable": {
    "version": [
-    20261216,
-    2325
+    20261217,
+    1533
    ],
-   "commit": "a853928d52213e94c3cc7ce2c4e6c470c3870a75",
-   "sha256": "1sv37gkcywdbk6mlbhwr14gncygp66580vph3zc169i5kxvlf26g"
+   "commit": "0e392aacce88f74b6e4eb217e72c8cfc923564c2",
+   "sha256": "1yb091ny41sy2r01c5nkjw123nsajvzclanqnlyg56zm4cnqyv36"
   },
   "stable": {
    "version": [
@@ -94183,11 +94183,11 @@
   "repo": "gynamics/oboe.el",
   "unstable": {
    "version": [
-    20260816,
-    1143
+    20261217,
+    1203
    ],
-   "commit": "b81cc19f474ed33a10958853f503428d271d1c2c",
-   "sha256": "0mnjrm367a7c07zrwyqx080fr0dn1dzvy3936j1ks0dvkzzh03y3"
+   "commit": "b75ebad4ffb1a0f45d8982788774b374ec59b50f",
+   "sha256": "1rbrsid4xd0ckmixjsgdrpaja8856rd5hwx4dj05jzq1d6pish07"
   }
  },
  {
@@ -103116,14 +103116,14 @@
   "repo": "jamescherti/outline-indent.el",
   "unstable": {
    "version": [
-    20261216,
-    242
+    20261217,
+    500
    ],
    "deps": [
     "kirigami"
    ],
-   "commit": "fe5d5b275f388b12e2370bdc650e57ab3fec0cb8",
-   "sha256": "04dr89i0kyzk8m7s81ik87i9lsavbv0i4fj5v4c3y49q7n6zpgn2"
+   "commit": "8ac5bf693892b2b2b0af16ef03a45a08c3fdc687",
+   "sha256": "09pw5yl7lqin22rg7gz0ibs73p6k7jzccnls7qming8gxsywzmns"
   },
   "stable": {
    "version": [
@@ -137929,10 +137929,10 @@
   "unstable": {
    "version": [
     20261217,
-    824
+    1337
    ],
-   "commit": "92c9d7de79e0342dd80dc1dffa7ead9dc081b5b0",
-   "sha256": "0d2bl47b0nfci5k30r8iwp8gsz0ccr71ar96inffb7malc20ig3r"
+   "commit": "cca5070b87ab2903ddd26086c82d932d3746aaaf",
+   "sha256": "10g2xhabn8g4v7w8c7vkfjsza84hxplz9hkpr4gki4zhhlhi4lch"
   },
   "stable": {
    "version": [
