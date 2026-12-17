@@ -698,10 +698,10 @@
     elpaBuild {
       pname = "beframe";
       ename = "beframe";
-      version = "1.6.0";
+      version = "1.6.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/beframe-1.6.0.tar";
-        sha256 = "1fj7q7ksqqk078m207nw7cgvcdj1zzcv729q6kzsx9jbqfh4bz67";
+        url = "https://elpa.gnu.org/packages/beframe-1.6.1.tar";
+        sha256 = "0c3ws6b2ycm26sgp4p022fl50njqb38sha0zxcwlyq297ilqqpg1";
       };
       packageRequires = [ ];
       meta = {
@@ -2103,10 +2103,10 @@
     elpaBuild {
       pname = "denote-data";
       ename = "denote-data";
-      version = "0.0.0";
+      version = "0.1.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/denote-data-0.0.0.tar";
-        sha256 = "1miy52wk8kp109hkripjd9rv83xdwrbac8m0gzn1qgnxslwgaaf6";
+        url = "https://elpa.gnu.org/packages/denote-data-0.1.1.tar";
+        sha256 = "1r8r1cg3bwb1axpzw9p1z7ycbnwax66n2pryiy9gj38zdyf8z9df";
       };
       packageRequires = [ denote ];
       meta = {
@@ -3386,10 +3386,10 @@
     elpaBuild {
       pname = "emureader";
       ename = "emureader";
-      version = "0.4.0";
+      version = "0.4.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/emureader-0.4.0.tar";
-        sha256 = "1mlb2fzcy4qxicggg1fjvvqkiqbli5d5azwv27njn7hrab9sqfym";
+        url = "https://elpa.gnu.org/packages/emureader-0.4.1.tar";
+        sha256 = "0rwbxp2qsy1cvh90ivdbqd6hzd4vl1gpjw9291kz60qlbqn7babr";
       };
       packageRequires = [ ];
       meta = {
