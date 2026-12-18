@@ -7900,10 +7900,10 @@
     elpaBuild {
       pname = "project";
       ename = "project";
-      version = "0.12.0.0.20260716.0";
+      version = "0.12.0.0.20261217.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/project-0.12.0.0.20260716.0.tar";
-        sha256 = "0iaqw9ci3sbq3y3ry7r3pyv4ydlbx8b01p7chqq3b3h55vdi3i1d";
+        url = "https://elpa.gnu.org/devel/project-0.12.0.0.20261217.1.tar";
+        sha256 = "1h72ywlxwadb8pmawc81kppc2ybhvf4k4x3cbp6051l94gsd25xb";
       };
       packageRequires = [ xref ];
       meta = {
