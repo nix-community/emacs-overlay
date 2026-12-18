@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261217.265";
+      version = "2.1.0snapshot0.20261217.268";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261217.265.tar";
-        sha256 = "0m0c3p71bi42qs8mxl0a4dlh9i4rwl69sadlqvq1wrfvnqi3lvq1";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261217.268.tar";
+        sha256 = "0zp1lvkb7vglqlnza1va531q4rsgx2n61hkh55n8ryg5igvp31gh";
       };
       packageRequires = [
         clojure-mode
@@ -3047,10 +3047,10 @@
     elpaBuild {
       pname = "helm";
       ename = "helm";
-      version = "4.0.9.0.20261204.31";
+      version = "4.0.9.0.20261217.35";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261204.31.tar";
-        sha256 = "0x4xff8dcjw5xqd3rlx8lislmzpn30khq4dzyf0rpjccgg94dc1x";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261217.35.tar";
+        sha256 = "06iii98iv1ifbh8z8b4r96p1licx0sxnsl5mzjnynf1djdvvsr1c";
       };
       packageRequires = [
         helm-core
@@ -3072,10 +3072,10 @@
     elpaBuild {
       pname = "helm-core";
       ename = "helm-core";
-      version = "4.0.9.0.20261204.31";
+      version = "4.0.9.0.20261217.35";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261204.31.tar";
-        sha256 = "15n7ni6rk5y1b78driwkkxbb4651f74bbnh5d40gd4i74j43c636";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261217.35.tar";
+        sha256 = "01hhimhpfvydvsz87rw7sip8igvw7yxwcni6w22nhphi8iaq11k9";
       };
       packageRequires = [ async ];
       meta = {
