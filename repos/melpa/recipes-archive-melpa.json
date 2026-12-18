@@ -31521,7 +31521,7 @@
   "unstable": {
    "version": [
     20261218,
-    1227
+    1332
    ],
    "deps": [
     "compat",
@@ -31530,8 +31530,8 @@
     "markdown-mode",
     "s"
    ],
-   "commit": "01eb5bcd84f0b56b1bee1c727e4540f3b48d686a",
-   "sha256": "172x144csbn50fln37gg9n9pw93ir63bk8z03hh67rj04dliza4h"
+   "commit": "154074685a6d22c7b48aa3d83fc62148cb44c9da",
+   "sha256": "072f507b2bjj8jhl8806q4igzn688w43qfk1jsnbx38kq53rqc75"
   },
   "stable": {
    "version": [
@@ -34912,8 +34912,8 @@
   "repo": "s-kostyaev/ellama",
   "unstable": {
    "version": [
-    20261212,
-    2232
+    20261218,
+    1638
    ],
    "deps": [
     "compat",
@@ -34922,8 +34922,8 @@
     "transient",
     "yaml"
    ],
-   "commit": "3170ab5734ffd3aa12d7c5aa10a34306492450ce",
-   "sha256": "1nlfy5r637f4vr0bpffdcbv6ydgrhbl363z5v1hsxqpp9bff4wdq"
+   "commit": "81bc3dca3e0b46d713d6e60bdc560061003550fa",
+   "sha256": "15midd39ydx3xlrpsiy9zcd3p9np4vdwjh3qfzp3ja7k560frch2"
   },
   "stable": {
    "version": [
@@ -36168,16 +36168,16 @@
   "repo": "martenlienen/emcp",
   "unstable": {
    "version": [
-    20261201,
-    1700
+    20261218,
+    1415
    ],
    "deps": [
     "elisp-refs",
     "http-server",
     "magit-section"
    ],
-   "commit": "834c90a2ab14f2edac5ef15fe159d85d3dd996e4",
-   "sha256": "07nffyz0ina130gjldjvsyzikjk2573b8f2i7w8s9i1vcswn315c"
+   "commit": "9a24d5e4122daaeb38eda91e92f4e279a36d7ac6",
+   "sha256": "1i8k7l6mx1xwp6kcyvgimzznil152yyms6pp3ahwxhh11kswa7jh"
   },
   "stable": {
    "version": [
@@ -37066,14 +37066,14 @@
   "repo": "purcell/envrc",
   "unstable": {
    "version": [
-    20261102,
-    1736
+    20261218,
+    1615
    ],
    "deps": [
     "inheritenv"
    ],
-   "commit": "be2df83609057740a19722c693eaf61a2df8d97a",
-   "sha256": "0wdj4w34gss5ln2jdxwp51lssxpvmx811j12k895qq638c95rpcx"
+   "commit": "f8c6a4302ce1f55073fdb183d503ba6de01d91bc",
+   "sha256": "0364hfyyl9wrkf62mvyp70wqfpkkbq9bjxfjbdib33dv1rqh09zx"
   },
   "stable": {
    "version": [
@@ -39106,11 +39106,11 @@
   "repo": "emacs-ess/ESS",
   "unstable": {
    "version": [
-    20260928,
-    1214
+    20261218,
+    1646
    ],
-   "commit": "9154a214ec5cfd9e3ec1aa7cc7556f997bc7c993",
-   "sha256": "11ppjn9phwzg1a71hxl360wlqa143wqqhh80q7nrakk690x5jc1v"
+   "commit": "464609d09211818da64c25b26ddaeeac5c19e8f2",
+   "sha256": "0ngy4qjin3j7gb8fm2zr7h5kbjsnp4qfyqlzs7j6l1q8550ffr9i"
   },
   "stable": {
    "version": [
@@ -63512,15 +63512,15 @@
   "repo": "bdc34/helm-taskswitch",
   "unstable": {
    "version": [
-    20261104,
-    1509
+    20261218,
+    1638
    ],
    "deps": [
     "helm",
     "websocket"
    ],
-   "commit": "2337812ad304a1a02bf7215628fdef4ebb0c27a1",
-   "sha256": "1ivvb11ipb29c8d42zh1rrngzmfrqfxsmq143rkf73cfvlm59jzp"
+   "commit": "7ac02d76ed947404a983a3c35b78dac12da4a7ea",
+   "sha256": "1rh53rl36fnhfa3vyyk0bqs79lb0xp69qrkq3xd0gywfyb6zxqa2"
   },
   "stable": {
    "version": [
@@ -65156,16 +65156,16 @@
   "repo": "thanhvg/emacs-hnreader",
   "unstable": {
    "version": [
-    20261208,
-    342
+    20261218,
+    1516
    ],
    "deps": [
     "org",
     "promise",
     "request"
    ],
-   "commit": "dcd6ea28a83b50ddce6037664d3cf2b1f7a6fe2c",
-   "sha256": "0bi3gzi89m1c9sgxlz9wx7xn5z7mjqc4qv8vn0ajigsmndmnkr0k"
+   "commit": "9bae70a91019a57276e7e55fb53f7e2c723daf51",
+   "sha256": "1pcfys0vbl4k62g2xn9jn31xa7x6jrmr6nl1l2qm7sx1j396l2aw"
   }
  },
  {
@@ -69122,14 +69122,14 @@
   "repo": "thanhvg/emacs-insta-pocket",
   "unstable": {
    "version": [
-    20261213,
-    6
+    20261218,
+    1442
    ],
    "deps": [
     "tablist"
    ],
-   "commit": "9c0c2f1f5245dbe1aeea63e89ef0732004d8f276",
-   "sha256": "0fampvzdqyd24dp38smssmda79d0nydivxi8q7a344wl2wjv60yy"
+   "commit": "f07eff6a4261bffeea3128ab746a9aa86a5cf83f",
+   "sha256": "0aisd3zbkgfh6zm653gsbqzvdlqbgd3v14dcc0fyfnyaiwkqnxl0"
   }
  },
  {
@@ -95576,14 +95576,14 @@
   "repo": "oantolin/orderless",
   "unstable": {
    "version": [
-    20261128,
-    1159
+    20261218,
+    1745
    ],
    "deps": [
     "compat"
    ],
-   "commit": "4ca773f20884ce49d142bd9f45da067edb415473",
-   "sha256": "1af4q9r7s2ha4qdlxywclzk2d10ijj72baaaj2zjn4yvazl50nvg"
+   "commit": "e4e508a90f8f9c3e04fdf4b6e8348ecd3ac141ce",
+   "sha256": "10hcv95z4yszrqqv0adi4mm9zzpjryi2kaxjih78ydjfq8ks21xw"
   },
   "stable": {
    "version": [
@@ -116456,8 +116456,8 @@
   "repo": "thanhvg/emacs-reddigg",
   "unstable": {
    "version": [
-    20261103,
-    229
+    20261218,
+    1539
    ],
    "deps": [
     "ht",
@@ -116465,8 +116465,8 @@
     "org",
     "promise"
    ],
-   "commit": "54f8bc5bfef9145937c2c6ad1cd7fcc99dc37d6a",
-   "sha256": "1ab70r9z43ni6fmn5m8cb75vqlg946g5s1ld4qxfplxd3vvz8fhd"
+   "commit": "ddaf58fc026b6fc6ce3efac6c1a3d357975c8ef6",
+   "sha256": "0x0zvvrksq4yc3rvs5nwkwgknqqlzbby6s3v13hghgci1drbq9bz"
   }
  },
  {
