@@ -1510,10 +1510,10 @@
     elpaBuild {
       pname = "cond-star";
       ename = "cond-star";
-      version = "1.0";
+      version = "1.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/cond-star-1.0.tar";
-        sha256 = "1r8wfb7g6dknpnqvsszrcdpc695srk0f8s85zi0d93k1iyl3yi2q";
+        url = "https://elpa.gnu.org/packages/cond-star-1.1.tar";
+        sha256 = "0z0666r6k6x47lgrp5sr5541kx82z05s1azgsz2fxcgzpbkgg4b2";
       };
       packageRequires = [ ];
       meta = {
@@ -1798,10 +1798,10 @@
     elpaBuild {
       pname = "crdt";
       ename = "crdt";
-      version = "0.3.5";
+      version = "0.3.6";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/crdt-0.3.5.tar";
-        sha256 = "038qivbw02h1i98ym0fwx72x05gm0j4h93a54v1l7g25drm5zm83";
+        url = "https://elpa.gnu.org/packages/crdt-0.3.6.tar";
+        sha256 = "1h2iyz5s65zscfwmfmdmmmzrrnyy1zlck65xx6zcwj43lxnqmnmx";
       };
       packageRequires = [ ];
       meta = {
@@ -2103,10 +2103,10 @@
     elpaBuild {
       pname = "denote-data";
       ename = "denote-data";
-      version = "0.1.2";
+      version = "0.1.3";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/denote-data-0.1.2.tar";
-        sha256 = "0glzcs93127isd1660v1v0jw5633g5qyrlpcvxcylpkj2gbli45f";
+        url = "https://elpa.gnu.org/packages/denote-data-0.1.3.tar";
+        sha256 = "0swwkb6fgz4376339icgzqv7bzp6rdbpzgf2kb17yk20msbx62gp";
       };
       packageRequires = [ denote ];
       meta = {
@@ -3182,10 +3182,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.35.0";
+      version = "1.36.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/ellama-1.35.0.tar";
-        sha256 = "0i55w9fdhdxpmlyk824xj7f1k7bx0q60kfijap19f6b773qj4y6s";
+        url = "https://elpa.gnu.org/packages/ellama-1.36.0.tar";
+        sha256 = "0gmf4fx9yklzf516hvn2rl7lwl1qgz7pz8nzla9pbp8fb5rm6ld8";
       };
       packageRequires = [
         compat
