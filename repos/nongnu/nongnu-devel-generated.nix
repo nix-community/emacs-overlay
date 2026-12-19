@@ -2850,10 +2850,10 @@
     elpaBuild {
       pname = "gptel";
       ename = "gptel";
-      version = "0.9.9.6.0.20261215.53";
+      version = "0.9.9.6.0.20261218.55";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/gptel-0.9.9.6.0.20261215.53.tar";
-        sha256 = "0v29ky0bj832v7a04faj6yvq4jxmcv0fz1gs64i5m70a8ir59822";
+        url = "https://elpa.nongnu.org/nongnu-devel/gptel-0.9.9.6.0.20261218.55.tar";
+        sha256 = "05j4di2mgqswqgxv9xh8dmm0x32rr7lsn0prn62k2xszrmzsk2j3";
       };
       packageRequires = [
         compat
@@ -3047,10 +3047,10 @@
     elpaBuild {
       pname = "helm";
       ename = "helm";
-      version = "4.0.9.0.20261218.36";
+      version = "4.0.9.0.20261218.44";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261218.36.tar";
-        sha256 = "1x1crd9dbvac39170fga0yvjkjhk7ggz6kx05s3xcjsmpv7digcx";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261218.44.tar";
+        sha256 = "0yiw4h83cdgda0wn84hi82m4didfgld7mkqk5hgrd5d6s295ax9x";
       };
       packageRequires = [
         helm-core
@@ -3072,10 +3072,10 @@
     elpaBuild {
       pname = "helm-core";
       ename = "helm-core";
-      version = "4.0.9.0.20261218.36";
+      version = "4.0.9.0.20261218.44";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261218.36.tar";
-        sha256 = "0i7q3hzg2vprr5hwi1m1glv0gkpxpncqk1dm0b5gvkh0b488xcj6";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261218.44.tar";
+        sha256 = "01py6mxkvw9l7rwhxgjq3p6svgj1hbmnbrvsw8v71p1dhgvshrgh";
       };
       packageRequires = [ async ];
       meta = {
@@ -5461,10 +5461,10 @@
     elpaBuild {
       pname = "slime";
       ename = "slime";
-      version = "2.32snapshot0.20261208.86";
+      version = "2.32snapshot0.20261219.87";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/slime-2.32snapshot0.20261208.86.tar";
-        sha256 = "1crx9xhy1hsill4i0frxhf9k63r24fb140z2swxg57iay25g24pf";
+        url = "https://elpa.nongnu.org/nongnu-devel/slime-2.32snapshot0.20261219.87.tar";
+        sha256 = "161pghsbnp0gdnfag0vpl7kpyjsiqjw37k0phkmzna3nxk8gvabl";
       };
       packageRequires = [ macrostep ];
       meta = {
