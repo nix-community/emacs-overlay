@@ -1243,10 +1243,10 @@
     elpaBuild {
       pname = "ebuild-mode";
       ename = "ebuild-mode";
-      version = "1.90.0.20261109.0";
+      version = "1.90.0.20261216.2";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/ebuild-mode-1.90.0.20261109.0.tar";
-        sha256 = "0l9mxip4hf7dyriy56qgyhsssn3kypn2kc8w7nvs933k6kd7pxwh";
+        url = "https://elpa.nongnu.org/nongnu-devel/ebuild-mode-1.90.0.20261216.2.tar";
+        sha256 = "0s8r8dk5mkh1jbqk7mc1fkhslyigm64n10q4pwsy6v5p489pwhfx";
       };
       packageRequires = [ ];
       meta = {
@@ -3047,10 +3047,10 @@
     elpaBuild {
       pname = "helm";
       ename = "helm";
-      version = "4.0.9.0.20261217.35";
+      version = "4.0.9.0.20261218.36";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261217.35.tar";
-        sha256 = "06iii98iv1ifbh8z8b4r96p1licx0sxnsl5mzjnynf1djdvvsr1c";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261218.36.tar";
+        sha256 = "1x1crd9dbvac39170fga0yvjkjhk7ggz6kx05s3xcjsmpv7digcx";
       };
       packageRequires = [
         helm-core
@@ -3072,10 +3072,10 @@
     elpaBuild {
       pname = "helm-core";
       ename = "helm-core";
-      version = "4.0.9.0.20261217.35";
+      version = "4.0.9.0.20261218.36";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261217.35.tar";
-        sha256 = "01hhimhpfvydvsz87rw7sip8igvw7yxwcni6w22nhphi8iaq11k9";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261218.36.tar";
+        sha256 = "0i7q3hzg2vprr5hwi1m1glv0gkpxpncqk1dm0b5gvkh0b488xcj6";
       };
       packageRequires = [ async ];
       meta = {
@@ -3357,10 +3357,10 @@
     elpaBuild {
       pname = "inf-clojure";
       ename = "inf-clojure";
-      version = "3.4.0.0.20261205.6";
+      version = "3.4.0.0.20261218.22";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/inf-clojure-3.4.0.0.20261205.6.tar";
-        sha256 = "0gwbs0b7iwn6b3ylmqn8sjia0d25bivz42sk0xp6kj4knjyp5p8v";
+        url = "https://elpa.nongnu.org/nongnu-devel/inf-clojure-3.4.0.0.20261218.22.tar";
+        sha256 = "0akcbfx9yblp5awyf8lv8m9dzqzz1bgjzhrpl7pqv5ygw50f0m07";
       };
       packageRequires = [ clojure-mode ];
       meta = {
