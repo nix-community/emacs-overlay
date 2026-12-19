@@ -2222,28 +2222,28 @@
   "repo": "xenodium/agent-shell",
   "unstable": {
    "version": [
-    20261218,
-    2058
+    20261219,
+    829
    ],
    "deps": [
     "acp",
     "shell-maker"
    ],
-   "commit": "e6cb2cc3e4f0cc6f97dbafc34dd445e0dc24805d",
-   "sha256": "02vvswd9ajjvfl23bw1ajs0dx91yrpw70kwjqjawil76hqgzpr8f"
+   "commit": "3373f1b432bef5b2736f39880106b39ed62e902c",
+   "sha256": "0qcl3ya3c3hxxj1ncrd518r10sqkk6ipb6r1mpqa2pwm2qk0j7nx"
   },
   "stable": {
    "version": [
     1,
     0,
-    8
+    9
    ],
    "deps": [
     "acp",
     "shell-maker"
    ],
-   "commit": "439f06176ce7429fd29405fa7766b8fddaeecce7",
-   "sha256": "17clpyb83mh9ddlfbci5rz5s3ma0gxfa9vkha0qq3j8zrnl4ay8l"
+   "commit": "3373f1b432bef5b2736f39880106b39ed62e902c",
+   "sha256": "0qcl3ya3c3hxxj1ncrd518r10sqkk6ipb6r1mpqa2pwm2qk0j7nx"
   }
  },
  {
@@ -42499,11 +42499,11 @@
   "repo": "extemporelang/extempore-emacs-mode",
   "unstable": {
    "version": [
-    20261127,
-    106
+    20261219,
+    305
    ],
-   "commit": "a4d175d5e226b1d4f6534b194b11a45f58bf1103",
-   "sha256": "0nyaghcvdac3sqlw099gn6kcx3pvgmglr82xwf5cib8g3y3frnvc"
+   "commit": "756f6be3713219912450f0b4139743dcfc2a6cbe",
+   "sha256": "1rbn8hk5r1zy9x6nl402gzha72bb9dlg63yjjr8arclbyfjz781k"
   }
  },
  {
@@ -56823,15 +56823,15 @@
   "repo": "karthink/gptel",
   "unstable": {
    "version": [
-    20261216,
-    559
+    20261219,
+    432
    ],
    "deps": [
     "compat",
     "transient"
    ],
-   "commit": "e514306afd19e698b8142656fd9413ccc86011ad",
-   "sha256": "1lkhx5w24smrpxyvy0irxgsdyi42jmd8n10bibcs930kxqn4lcwl"
+   "commit": "f2e817c46d69a940bc4ad04e2da9898df3d14d24",
+   "sha256": "1xrb3iv6h0r0jq8jh4qaiz4xp9wv39i9l90wxjnm2h57ys3sk6d3"
   },
   "stable": {
    "version": [
@@ -57059,15 +57059,15 @@
   "repo": "karthink/gptel-inline",
   "unstable": {
    "version": [
-    20261117,
-    327
+    20261219,
+    508
    ],
    "deps": [
     "compat",
     "gptel"
    ],
-   "commit": "79ec260888e4d1c5280f9b9d26c1b6e372387cb7",
-   "sha256": "1w6rv3x9ahrbi7krnhyqrp302f1wjrgwc782fx3zwcwz7k3mk0cz"
+   "commit": "825b5793d19abdf95e74573ef3886b6780a7d366",
+   "sha256": "0q3f6w9awxzr7h5d0zf6jywxw034xvqgix8qzqw47l0cq0g581kg"
   }
  },
  {
@@ -59614,15 +59614,15 @@
   "repo": "emacs-helm/helm",
   "unstable": {
    "version": [
-    20261217,
-    2046
+    20261218,
+    1959
    ],
    "deps": [
     "helm-core",
     "wfnames"
    ],
-   "commit": "88405aa6bad4e3f47cb4845b0236705ffeb94ab1",
-   "sha256": "12ayj2m0nrv511cwm96x8nc2m1a0bki8l9qj6jba7bxgsmlihw68"
+   "commit": "711a9f84071f6f4d3021ea244ceabff308aa0167",
+   "sha256": "1pigjfvsjinpspr5cnxmrqvc8fkc3k9f6zaa4d0n10ihphy00dv6"
   },
   "stable": {
    "version": [
@@ -60426,13 +60426,13 @@
   "unstable": {
    "version": [
     20261218,
-    533
+    639
    ],
    "deps": [
     "async"
    ],
-   "commit": "e2020a42e4091c85b149408b2bfdb12ac0082817",
-   "sha256": "0p7r9a0g7hhbjwl6g42bxqayb7wxdkvgxdf1c2ll149k5x36p2rs"
+   "commit": "fb1e7652dc7ba0c1244ab69555c5083c15a3aeca",
+   "sha256": "0j9b9w71j5zw26cywlp31826ds408d1ql0zihbj8garc6nivvflg"
   },
   "stable": {
    "version": [
@@ -94183,11 +94183,11 @@
   "repo": "gynamics/oboe.el",
   "unstable": {
    "version": [
-    20261217,
-    1747
+    20261219,
+    518
    ],
-   "commit": "5af1b2dd553de5a57e24ea27a6b2da8fbdc5d795",
-   "sha256": "1j86lzqhy5lh5311bf7p33qzzbcncsyp2sz9k7ygba2m695zk4lw"
+   "commit": "d32935426762ea55d4f5f1ffe784c2cb14d5e701",
+   "sha256": "1rmx5f473v69mrc8w1a00xwkwa4c5g4670fs43ml8wy1jkfy63xg"
   }
  },
  {
@@ -95576,14 +95576,14 @@
   "repo": "oantolin/orderless",
   "unstable": {
    "version": [
-    20261218,
-    1745
+    20261219,
+    733
    ],
    "deps": [
     "compat"
    ],
-   "commit": "e4e508a90f8f9c3e04fdf4b6e8348ecd3ac141ce",
-   "sha256": "10hcv95z4yszrqqv0adi4mm9zzpjryi2kaxjih78ydjfq8ks21xw"
+   "commit": "d177e267f07817a6cb590a81b4ff4e2fca0ce76a",
+   "sha256": "1fqmby2js83wxb9w4ll9lsvb0898w2ypwai44q06y882619slnfd"
   },
   "stable": {
    "version": [
@@ -100651,8 +100651,8 @@
   "repo": "alhassy/org-special-block-extras",
   "unstable": {
    "version": [
-    20261209,
-    1625
+    20261219,
+    1035
    ],
    "deps": [
     "dash",
@@ -100661,8 +100661,8 @@
     "s",
     "seq"
    ],
-   "commit": "901e7f27049f35e1eb2058bce835bcf9b2be99c6",
-   "sha256": "0fy5g83n1jzh198hmj3ldqw6f5qika0ci23qk414sdxw2va9ysx8"
+   "commit": "36f7f7868abb2106dd3378245572e3ee75f38853",
+   "sha256": "0ddivx6fav8yi2hrngpp5s7b0zd7xj661l2hdyy819w9vdpq02wc"
   },
   "stable": {
    "version": [
@@ -121602,11 +121602,11 @@
   "repo": "brannala/sequed",
   "unstable": {
    "version": [
-    20260219,
-    2234
+    20261219,
+    1010
    ],
-   "commit": "0156c71a163b7d55b2a8b198eab0be3de9dc229d",
-   "sha256": "1gcn6p0i05nrmrvvaq8jdkdsa2j18j0jrpbqc655agavk9lrnkzw"
+   "commit": "42cf5e8363a26d7cf63d8d212d21ad16dbbb8323",
+   "sha256": "03a2lhvzxriappdblsy1jhwizscjxj9i7s95b5pvq1g0ag2chnc1"
   }
  },
  {
@@ -124216,14 +124216,14 @@
   "repo": "slime/slime",
   "unstable": {
    "version": [
-    20261208,
-    1830
+    20261219,
+    649
    ],
    "deps": [
     "macrostep"
    ],
-   "commit": "6234c9d378f41ca074b273d45351a26b544a1435",
-   "sha256": "0yinyn6yy3wd0xdhnnww1ch1wd85y1f0g5wl62sl0f04yhz2s58y"
+   "commit": "7574ddd4cb60c831941ee7da2bb579ce6e1755aa",
+   "sha256": "0rmsk1jm2szlvjj3ymggpwx8lv8wwqhvxlbv90agny12iy0yypw3"
   },
   "stable": {
    "version": [
