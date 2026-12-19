@@ -1798,10 +1798,10 @@
     elpaBuild {
       pname = "crdt";
       ename = "crdt";
-      version = "0.3.6";
+      version = "0.3.7";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/crdt-0.3.6.tar";
-        sha256 = "1h2iyz5s65zscfwmfmdmmmzrrnyy1zlck65xx6zcwj43lxnqmnmx";
+        url = "https://elpa.gnu.org/packages/crdt-0.3.7.tar";
+        sha256 = "1vvpzr1rz9k1br1v3f8w29g7blqvg3cyvdvylzbwr3zq88d84dz7";
       };
       packageRequires = [ ];
       meta = {
@@ -3130,10 +3130,10 @@
     elpaBuild {
       pname = "elisa";
       ename = "elisa";
-      version = "1.1.7";
+      version = "1.2.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/elisa-1.1.7.tar";
-        sha256 = "042bdbaxz521xs4ra89mn408vaqax0f0dn6xl6823f4vv1spq6k7";
+        url = "https://elpa.gnu.org/packages/elisa-1.2.0.tar";
+        sha256 = "03rplrid33hln043746ya9hvj6h5cv1nl115zvi0pwxm6cbiyhd1";
       };
       packageRequires = [
         async
@@ -3182,10 +3182,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.36.0";
+      version = "1.36.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/ellama-1.36.0.tar";
-        sha256 = "0gmf4fx9yklzf516hvn2rl7lwl1qgz7pz8nzla9pbp8fb5rm6ld8";
+        url = "https://elpa.gnu.org/packages/ellama-1.36.1.tar";
+        sha256 = "0pidpjdnm5nm3001ngdmw476pzl904yr273aaa8dwwf53jwzr9kc";
       };
       packageRequires = [
         compat
@@ -3701,10 +3701,10 @@
     elpaBuild {
       pname = "filechooser";
       ename = "filechooser";
-      version = "0.3.0";
+      version = "0.4.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/filechooser-0.3.0.tar";
-        sha256 = "0cbqahw39zblw7s5876dyllimg2lb6cd1zr5scgghfdwa9al40pa";
+        url = "https://elpa.gnu.org/packages/filechooser-0.4.0.tar";
+        sha256 = "0p0gk9c2bgkkvij05mqdm7a91m80ghlxqympgfzywwhcyxpwxg40";
       };
       packageRequires = [ compat ];
       meta = {

@@ -1818,10 +1818,10 @@
     elpaBuild {
       pname = "crdt";
       ename = "crdt";
-      version = "0.3.6.0.20261218.3";
+      version = "0.3.7.0.20261218.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/crdt-0.3.6.0.20261218.3.tar";
-        sha256 = "1za0rngfv4716l8w1m95hhpwwhmncqmj69a9vyzw3xkssvmrvnna";
+        url = "https://elpa.gnu.org/devel/crdt-0.3.7.0.20261218.0.tar";
+        sha256 = "1bcn9r4xgr1clidgz364gnd4siwh5idsprqgcvif55w6k04m5rd0";
       };
       packageRequires = [ ];
       meta = {
@@ -3193,10 +3193,10 @@
     elpaBuild {
       pname = "elisa";
       ename = "elisa";
-      version = "1.1.7.0.20250202.204048";
+      version = "1.2.0.0.20261218.3";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/elisa-1.1.7.0.20250202.204048.tar";
-        sha256 = "0bs2cb2i18afd1vnrfszdj9kxqmr678l01a8l4rz19yv7iril299";
+        url = "https://elpa.gnu.org/devel/elisa-1.2.0.0.20261218.3.tar";
+        sha256 = "1z6q19yhrbsy4apqd191mvhkzm3j76vj9vv7s6yfj02m45a3kxbd";
       };
       packageRequires = [
         async
@@ -3245,10 +3245,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.36.0.0.20261218.2";
+      version = "1.36.1.0.20261218.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ellama-1.36.0.0.20261218.2.tar";
-        sha256 = "00dxr18hhmni0x2hqnb0k350y8biqqalk260w5d98rrvr0hl6xmd";
+        url = "https://elpa.gnu.org/devel/ellama-1.36.1.0.20261218.1.tar";
+        sha256 = "1fsp58cmacig8498l43ml75bcnwihh36s4q4ndaxrhlwf8qgil19";
       };
       packageRequires = [
         compat
@@ -3765,10 +3765,10 @@
     elpaBuild {
       pname = "filechooser";
       ename = "filechooser";
-      version = "0.3.0.0.20261108.1";
+      version = "0.4.0.0.20261219.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/filechooser-0.3.0.0.20261108.1.tar";
-        sha256 = "15w9gfz3h59pgmp198f0crhipz44kp2y6xrr2z5vx11adnjyn128";
+        url = "https://elpa.gnu.org/devel/filechooser-0.4.0.0.20261219.0.tar";
+        sha256 = "19q7blsxs6pz1dyf16y8104h89zwkn9fgqwjfyw5grw4r080zmja";
       };
       packageRequires = [ compat ];
       meta = {
@@ -6911,10 +6911,10 @@
     elpaBuild {
       pname = "orderless";
       ename = "orderless";
-      version = "1.8.0.20261218.4";
+      version = "1.8.0.20261219.5";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/orderless-1.8.0.20261218.4.tar";
-        sha256 = "0qrhiyl8vrgdnw5px0166jq3xd8qb9w15026w5bd9wy22ww79f79";
+        url = "https://elpa.gnu.org/devel/orderless-1.8.0.20261219.5.tar";
+        sha256 = "155avgimqha50dbvylv8bbv0x01yai62181z47cq0siy8rmyabwl";
       };
       packageRequires = [ compat ];
       meta = {
