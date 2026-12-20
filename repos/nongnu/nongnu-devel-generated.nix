@@ -313,10 +313,10 @@
     elpaBuild {
       pname = "autothemer";
       ename = "autothemer";
-      version = "0.2.19.0.20261213.2";
+      version = "0.2.20.0.20261220.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/autothemer-0.2.19.0.20261213.2.tar";
-        sha256 = "0gnah251w2r6arbknr9rz66hkgdffn1319p88bqz4x27ans5rswc";
+        url = "https://elpa.nongnu.org/nongnu-devel/autothemer-0.2.20.0.20261220.1.tar";
+        sha256 = "1c9ni7iysdaj0jk0dh0cz29yl47acqf1yy5nzs9wz6nz715hn2im";
       };
       packageRequires = [ dash ];
       meta = {
@@ -1094,10 +1094,10 @@
     elpaBuild {
       pname = "doc-show-inline";
       ename = "doc-show-inline";
-      version = "0.1.0.20260108.134251";
+      version = "0.1.0.20261220.49";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/doc-show-inline-0.1.0.20260108.134251.tar";
-        sha256 = "0i8npz6a4zyxy1w0kksflamn6w6r3wfv977s6hvprax4ajasmhzk";
+        url = "https://elpa.nongnu.org/nongnu-devel/doc-show-inline-0.1.0.20261220.49.tar";
+        sha256 = "16jgzizgl3brnzwjmaqdfbp1r5q9bdvbm85b06agn2zrvi42pcgb";
       };
       packageRequires = [ ];
       meta = {
@@ -5221,10 +5221,10 @@
     elpaBuild {
       pname = "rust-mode";
       ename = "rust-mode";
-      version = "1.0.6.0.20261216.53";
+      version = "1.0.6.0.20261219.54";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/rust-mode-1.0.6.0.20261216.53.tar";
-        sha256 = "1k4v0732ws9r8b48anbmdnj3ify4sdmf3ngz98h5izapd4488y5q";
+        url = "https://elpa.nongnu.org/nongnu-devel/rust-mode-1.0.6.0.20261219.54.tar";
+        sha256 = "16rzrqp36yigbffc9flpcs5x9axqbvnm15jip38q4faw9v6f7yb6";
       };
       packageRequires = [ ];
       meta = {
