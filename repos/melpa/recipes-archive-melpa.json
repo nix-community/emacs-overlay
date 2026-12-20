@@ -2520,14 +2520,14 @@
   "unstable": {
    "version": [
     20261220,
-    246
+    1704
    ],
    "deps": [
     "magit",
     "transient"
    ],
-   "commit": "4443b09f60d39049dba9943cfd6400130bcea6ac",
-   "sha256": "1pwj8mnq281lfalykphylmfpwyx4kwc8y06yz6i45cyvss92rigb"
+   "commit": "4997b5e8a3b3f73cff2946d8147feb3bc780f5c9",
+   "sha256": "14hzng89n7lnnjwxfh1cfnd9m2mci6kj90lbjsqlgqn2cpjrp9i3"
   },
   "stable": {
    "version": [
@@ -4925,6 +4925,21 @@
    ],
    "commit": "f629ec64f8bbac0cadb472c6741f8f33d49e9160",
    "sha256": "0dbsi5343zw7dn6qq8226iamb12nma8k9lqbvd9qlhq8k62pswas"
+  }
+ },
+ {
+  "ename": "as-org",
+  "commit": "0daf6e4ad9740744b8ac2e56f279c4bd9afed639",
+  "sha256": "0g46pk5jfgvfpbvc2aazlxgn8csxjpsmdcj0xj29li6mvda2axvk",
+  "fetcher": "github",
+  "repo": "agzam/as-org.el",
+  "unstable": {
+   "version": [
+    20261218,
+    2304
+   ],
+   "commit": "550bf893c9c51bd851d50ecd5b82364d589ebd22",
+   "sha256": "192pz8gybgblznvajn7cdifdc9hddg51ds5lpasmzq0js9gara82"
   }
  },
  {
@@ -12539,11 +12554,11 @@
   "repo": "peterstuart/cargo-transient",
   "unstable": {
    "version": [
-    20261213,
-    1551
+    20261220,
+    1500
    ],
-   "commit": "3cceb119c20a37714c7966f9ac6165e47b770a15",
-   "sha256": "1ijgl52lwhl5jif3iyhrc6zyhrjxkxs15iighsbifnp2a9vmf2ck"
+   "commit": "972573f5f7f25529690a1bb7d3ef7557d8acc02f",
+   "sha256": "08k5jk4sb9rp0afaf2ilbzqdkmsghharfbnhf04b4r02fichg1za"
   }
  },
  {
@@ -29413,7 +29428,7 @@
   "unstable": {
    "version": [
     20261220,
-    822
+    1338
    ],
    "deps": [
     "compat",
@@ -29421,8 +29436,8 @@
     "shrink-path",
     "timeout"
    ],
-   "commit": "719f30afe50c49ddfcef81e7d1c4b26fc6b9d3d7",
-   "sha256": "0hjwh6g6ajg7p64ckl890z91aks21s0qdckcq6v7php08i6j9cgb"
+   "commit": "9194380dee2b01782d71ab0c5c36e7404fe81b8c",
+   "sha256": "1nlm7yc2f3xs23yxiyd1pdrlayhipgdgfcz88byq3l2f5k8rbcbi"
   },
   "stable": {
    "version": [
@@ -64028,6 +64043,36 @@
   }
  },
  {
+  "ename": "hey",
+  "commit": "2f8837492fe2197202bacb0c04e77872c4593cbc",
+  "sha256": "1jfzqn454i5li5jn5l6afa5bxfilr77ihw03nihk7as0jdq40pv6",
+  "fetcher": "github",
+  "repo": "codingquark/hey.el",
+  "unstable": {
+   "version": [
+    20261217,
+    1219
+   ],
+   "deps": [
+    "markdown-mode"
+   ],
+   "commit": "b288e277160a80fc85e19aa65780cbd48890fb56",
+   "sha256": "18300dbhv6bnq846kr97wwgvxv92g0xdcqnkx2wq91n2dnsckv6a"
+  },
+  "stable": {
+   "version": [
+    0,
+    4,
+    0
+   ],
+   "deps": [
+    "markdown-mode"
+   ],
+   "commit": "2e56c9455fe4cb9aa6b2194ab046dec6cbccc912",
+   "sha256": "0jbnmi9aaba8gx24xdij6j2h9g0c8lk6bcg3hvs7w2qnd9p2ldgb"
+  }
+ },
+ {
   "ename": "hfst-mode",
   "commit": "e324bb114997f9cc57d76d8a66fec4ff4d1d71fe",
   "sha256": "1w342n5k9ak1m5znysvrplpr9dhmi7hxbkr4d1dx51dn0azbpjh7",
@@ -83594,6 +83639,21 @@
   }
  },
  {
+  "ename": "mathjax-preview",
+  "commit": "da89c080588f7806107a212ce6fe08f0e058a1d8",
+  "sha256": "0jlcbm23zzcw7npnk3797d7v4hc96vh9cxxgxvxxr70zkb0i8xwp",
+  "fetcher": "github",
+  "repo": "ntalbs/mathjax-preview",
+  "unstable": {
+   "version": [
+    20261215,
+    1039
+   ],
+   "commit": "1d0efa6b41a437232dc73c8b6d4bce0d959b3a4b",
+   "sha256": "05jb7ra1ia0793swyaaqcllf6749fx8la5ag63h2x5n5jla1nxxa"
+  }
+ },
+ {
   "ename": "mathprog-ts-mode",
   "commit": "076a5aca4148170e8237793df55a0c0262d08d4d",
   "sha256": "18n7g0i59jw2y1i9xhbaqxvbjwqmzava76pwiphvr7bym2ynb0sl",
@@ -84004,6 +84064,30 @@
    ],
    "commit": "10d2f88bea8528109816670676085979912648fe",
    "sha256": "1x9iscpkyczjkg5j567b1dgrmj2pm17yg666y5qlkii327k4kwl6"
+  }
+ },
+ {
+  "ename": "mdview",
+  "commit": "0dd96e604a2593a7a6843641ba116df7e2a062c1",
+  "sha256": "1n2iz3r8xbxmpynwibccvlr4jbinhahgb3ywhz7bl7d625sa09mv",
+  "fetcher": "github",
+  "repo": "vzaliva/mdview",
+  "unstable": {
+   "version": [
+    20261213,
+    1715
+   ],
+   "commit": "96da4f9e720f1646a316441d5bdea5d82e764918",
+   "sha256": "0jpc3v8732smqw35pxlq95vipkia331i778q15y928mvs333m9xw"
+  },
+  "stable": {
+   "version": [
+    0,
+    1,
+    2
+   ],
+   "commit": "0e981b50208f41a464e6a528d819e791889d61d1",
+   "sha256": "1mjbxwwsgfrk0kkgapqlbcrnqc7h72gyg2s3r82maqy3x6wjqbgi"
   }
  },
  {
@@ -91993,20 +92077,20 @@
   "repo": "kn66/nucleo-completion.el",
   "unstable": {
    "version": [
-    20261217,
-    1533
+    20261220,
+    1352
    ],
-   "commit": "0e392aacce88f74b6e4eb217e72c8cfc923564c2",
-   "sha256": "1yb091ny41sy2r01c5nkjw123nsajvzclanqnlyg56zm4cnqyv36"
+   "commit": "902a1f10d27fbbd75d3198b4a110d5a959387e8e",
+   "sha256": "132n2adjpdd2r4zhig4fv39w0j2yg0fzv1idb6d5hlvm5s2lr17r"
   },
   "stable": {
    "version": [
     0,
     1,
-    21
+    23
    ],
-   "commit": "a853928d52213e94c3cc7ce2c4e6c470c3870a75",
-   "sha256": "1sv37gkcywdbk6mlbhwr14gncygp66580vph3zc169i5kxvlf26g"
+   "commit": "902a1f10d27fbbd75d3198b4a110d5a959387e8e",
+   "sha256": "132n2adjpdd2r4zhig4fv39w0j2yg0fzv1idb6d5hlvm5s2lr17r"
   }
  },
  {
@@ -94533,26 +94617,26 @@
   "repo": "oer/oer-reveal",
   "unstable": {
    "version": [
-    20261217,
-    1058
+    20261220,
+    1532
    ],
    "deps": [
     "org-re-reveal"
    ],
-   "commit": "6e981fc31662c63c261e3762f385bc3e59ba87d5",
-   "sha256": "0wyrf5pjlwgl7pmg9cc255fxm1pdv5jxgal0478nm443bbr402y3"
+   "commit": "8902ff577a05adf35f6e275d48adc1b131f3460f",
+   "sha256": "1csc97gjylrwgwmbcaqzdsq54dyq19c38k0qicgr7w5b1xh419k9"
   },
   "stable": {
    "version": [
     5,
-    2,
+    3,
     0
    ],
    "deps": [
     "org-re-reveal"
    ],
-   "commit": "6e981fc31662c63c261e3762f385bc3e59ba87d5",
-   "sha256": "0wyrf5pjlwgl7pmg9cc255fxm1pdv5jxgal0478nm443bbr402y3"
+   "commit": "8902ff577a05adf35f6e275d48adc1b131f3460f",
+   "sha256": "1csc97gjylrwgwmbcaqzdsq54dyq19c38k0qicgr7w5b1xh419k9"
   }
  },
  {
@@ -96200,6 +96284,21 @@
    ],
    "commit": "7b7a7cbd4f25f77e8bd81783f517b2b182220fd9",
    "sha256": "0nqw4apv642vqbjjqbi960zim9lkbnaszrlasf25c9fnzdg1m134"
+  }
+ },
+ {
+  "ename": "org-better-agenda",
+  "commit": "10617925f293bb3e1da3576c4765954dc72ba4ba",
+  "sha256": "0893n12dazhqjrc4jpz23h3qay5h5s0ba4286dxwkjn4s7wm5vwk",
+  "fetcher": "github",
+  "repo": "Jovlang/org-better-agenda",
+  "unstable": {
+   "version": [
+    20261217,
+    811
+   ],
+   "commit": "74e60db21001493a6a0c3ab3fdbbf6e21f809bb2",
+   "sha256": "1g56mlgdv2lkl6s346hq1gq63433il8bnpmzdagnwrf3c91l7g2n"
   }
  },
  {
@@ -137981,20 +138080,20 @@
   "repo": "ursalang/ursa-ts-mode",
   "unstable": {
    "version": [
-    20261219,
-    1838
+    20261220,
+    1343
    ],
-   "commit": "3f16af1c6e25a0d5d195b3a5b480b7b50cd11478",
-   "sha256": "0lmgh98k5ni4p754dw0gbnw2agzjl4wacvjm3xnp2zxcpq93x4iw"
+   "commit": "9b49676c33c3492424f966945090df4d9a3738c6",
+   "sha256": "06m0ad0rx3c2xzgy8fq6ljpf5j3zvjyhxvrbc8mjq6jx4n0mwl7q"
   },
   "stable": {
    "version": [
     1,
     3,
-    12
+    13
    ],
-   "commit": "b76fb46721839ef210700ee6d00763f5646c30af",
-   "sha256": "05wshv3bv5xr8d6pdlcryfivv6f6dxyrdz1vxvawrjcw2h7m3cn1"
+   "commit": "9b49676c33c3492424f966945090df4d9a3738c6",
+   "sha256": "06m0ad0rx3c2xzgy8fq6ljpf5j3zvjyhxvrbc8mjq6jx4n0mwl7q"
   }
  },
  {
