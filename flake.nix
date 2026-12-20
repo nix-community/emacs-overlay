@@ -78,6 +78,9 @@
                 inherit (pkgs) emacs-igc emacs-igc-pgtk;
                 inherit (pkgs) emacs-pwayl emacs-git-pwayl;
               };
+
+              packages = mkEmacsSet pkgs.emacs;
+              packages-unstable = mkEmacsSet pkgs.emacs-unstable;
             };
 
         in
