@@ -3182,10 +3182,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.36.1";
+      version = "1.37.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/ellama-1.36.1.tar";
-        sha256 = "0pidpjdnm5nm3001ngdmw476pzl904yr273aaa8dwwf53jwzr9kc";
+        url = "https://elpa.gnu.org/packages/ellama-1.37.0.tar";
+        sha256 = "07jz436vng3wja5140ibsyhx557clln88scmsfx8afblh380k49v";
       };
       packageRequires = [
         compat
@@ -4480,10 +4480,10 @@
     elpaBuild {
       pname = "gtags-mode";
       ename = "gtags-mode";
-      version = "1.9.5";
+      version = "2.0.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/gtags-mode-1.9.5.tar";
-        sha256 = "1qb1wcim2abjprmn2bsc6d7vmad217fkc450dgwgxxx5spjgz40d";
+        url = "https://elpa.gnu.org/packages/gtags-mode-2.0.1.tar";
+        sha256 = "19n7r0y9m9mv0hqck9al5h7qvidnd9m0z9nk9qw264fldxbwxxk4";
       };
       packageRequires = [ ];
       meta = {

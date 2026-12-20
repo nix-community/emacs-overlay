@@ -461,10 +461,10 @@
     elpaBuild {
       pname = "auctex";
       ename = "auctex";
-      version = "14.2.1.0.20261217.1";
+      version = "14.2.1.0.20261219.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/auctex-14.2.1.0.20261217.1.tar";
-        sha256 = "00filrvlz6aimz3jb295rgwfqijn1n6zgslhr97vahddp5prkd7l";
+        url = "https://elpa.gnu.org/devel/auctex-14.2.1.0.20261219.2.tar";
+        sha256 = "02iysihmq3w0k1hgpcg2l4yv0hcfijh60ah82r2kgffnvhnbm7xn";
       };
       packageRequires = [ ];
       meta = {
@@ -3245,10 +3245,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.36.1.0.20261218.1";
+      version = "1.37.0.0.20261219.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ellama-1.36.1.0.20261218.1.tar";
-        sha256 = "1fsp58cmacig8498l43ml75bcnwihh36s4q4ndaxrhlwf8qgil19";
+        url = "https://elpa.gnu.org/devel/ellama-1.37.0.0.20261219.1.tar";
+        sha256 = "17r1g887f5jgpbzjk7wdy4zyv295cd5rl7cffgbkp3kb309807cj";
       };
       packageRequires = [
         compat
@@ -4545,10 +4545,10 @@
     elpaBuild {
       pname = "gtags-mode";
       ename = "gtags-mode";
-      version = "2.0.0.0.20261120.1";
+      version = "2.0.1.0.20261219.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/gtags-mode-2.0.0.0.20261120.1.tar";
-        sha256 = "16ar8sc8mgy7y6axb5sjlyqx6h2l13zfc02hmkq8gv3yyvcwby4y";
+        url = "https://elpa.gnu.org/devel/gtags-mode-2.0.1.0.20261219.0.tar";
+        sha256 = "18fdi1gg06g54z86124kzs8gb9ly0wl2kgndv09j2c3pwfq6sd5v";
       };
       packageRequires = [ ];
       meta = {
@@ -6933,10 +6933,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261217.1257";
+      version = "10.0pre0.20261219.1273";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261217.1257.tar";
-        sha256 = "1xmq9wvnjsghsfpc9nz4jpwbk29fmki2mgrrjw748wjj2b3zzdrk";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261219.1273.tar";
+        sha256 = "1p7mfzyaaabfvhakxnc49d6p3i334calxw1ya0wx8k63jyc5c49f";
       };
       packageRequires = [ compat ];
       meta = {
