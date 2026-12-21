@@ -1912,10 +1912,10 @@
     elpaBuild {
       pname = "evil-nerd-commenter";
       ename = "evil-nerd-commenter";
-      version = "3.6.1";
+      version = "3.6.2";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/evil-nerd-commenter-3.6.1.tar";
-        sha256 = "1nzqwqp2gq3wka2x782yqz5d8bw3wglra42907kylkqwqbxryh0w";
+        url = "https://elpa.nongnu.org/nongnu/evil-nerd-commenter-3.6.2.tar";
+        sha256 = "0c6igvrg5bhglld7jannsx4zrvawxybgiy9nwdhz26v6dkbmwfj0";
       };
       packageRequires = [ ];
       meta = {

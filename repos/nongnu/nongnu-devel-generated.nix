@@ -1894,10 +1894,10 @@
     elpaBuild {
       pname = "evil-nerd-commenter";
       ename = "evil-nerd-commenter";
-      version = "3.6.1.0.20260507.41457";
+      version = "3.6.2.0.20261221.10";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/evil-nerd-commenter-3.6.1.0.20260507.41457.tar";
-        sha256 = "023gd3br1i6pvbnan83c9825jfc20q1w5xn472qsi0035lmi6wj2";
+        url = "https://elpa.nongnu.org/nongnu-devel/evil-nerd-commenter-3.6.2.0.20261221.10.tar";
+        sha256 = "1pc0jnsbc3vzbw0hjxd8kdjww5d5biqcrlmjb2mzcnv06swccqw3";
       };
       packageRequires = [ ];
       meta = {
@@ -2850,10 +2850,10 @@
     elpaBuild {
       pname = "gptel";
       ename = "gptel";
-      version = "0.9.9.6.0.20261218.55";
+      version = "0.9.9.6.0.20261220.56";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/gptel-0.9.9.6.0.20261218.55.tar";
-        sha256 = "05j4di2mgqswqgxv9xh8dmm0x32rr7lsn0prn62k2xszrmzsk2j3";
+        url = "https://elpa.nongnu.org/nongnu-devel/gptel-0.9.9.6.0.20261220.56.tar";
+        sha256 = "1cnqj78gny018srrgrws1hs4b6v3v39j2prs9zm2ac3dwgpgcww1";
       };
       packageRequires = [
         compat
@@ -3911,10 +3911,10 @@
     elpaBuild {
       pname = "markdown-mode";
       ename = "markdown-mode";
-      version = "2.9alpha0.20261125.30";
+      version = "2.9alpha0.20261221.32";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/markdown-mode-2.9alpha0.20261125.30.tar";
-        sha256 = "1zh870sgzz35ry1wgshrslqrlmvx2c9032ri673rprx0m6cklvim";
+        url = "https://elpa.nongnu.org/nongnu-devel/markdown-mode-2.9alpha0.20261221.32.tar";
+        sha256 = "0rajz4xxv5p60ysj5d5yl707wsyna5g5gczhgsqbkpkn43w7rz0g";
       };
       packageRequires = [ ];
       meta = {
