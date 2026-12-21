@@ -1596,10 +1596,10 @@
     elpaBuild {
       pname = "consult-denote";
       ename = "consult-denote";
-      version = "0.5.1.0.20261130.12";
+      version = "0.5.2.0.20261220.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/consult-denote-0.5.1.0.20261130.12.tar";
-        sha256 = "01g2cdlwzgd4r9dy319myhjqa6mb4wj253f43l2wpls4gapphilk";
+        url = "https://elpa.gnu.org/devel/consult-denote-0.5.2.0.20261220.0.tar";
+        sha256 = "04nq04z80nsh3x2q8qh191zn3px24qkd788h9mn6hxcyrv06lnr8";
       };
       packageRequires = [
         consult
