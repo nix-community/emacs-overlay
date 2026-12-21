@@ -3534,10 +3534,10 @@
     elpaBuild {
       pname = "erc";
       ename = "erc";
-      version = "5.7snapshot0.20261207.29";
+      version = "5.7snapshot0.20261220.30";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/erc-5.7snapshot0.20261207.29.tar";
-        sha256 = "1jax9739byxb9d1kw48j3wpigqk0srsl2fcg66iyxmm6xs3f2wj4";
+        url = "https://elpa.gnu.org/devel/erc-5.7snapshot0.20261220.30.tar";
+        sha256 = "1n8hpjp8rba5m7kjzahrx0q1n69da3c6jl5pnn1ml3x5sfpgd9ja";
       };
       packageRequires = [ compat ];
       meta = {
