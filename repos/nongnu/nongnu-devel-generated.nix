@@ -3163,10 +3163,10 @@
     elpaBuild {
       pname = "hl-block-mode";
       ename = "hl-block-mode";
-      version = "0.2.0.20251230.73140";
+      version = "0.2.0.20261220.24";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/hl-block-mode-0.2.0.20251230.73140.tar";
-        sha256 = "0dzp8yqh6s1gy9hj0sri46zsl0zjdsbrhxgvg65lnfd86rv2ln9z";
+        url = "https://elpa.nongnu.org/nongnu-devel/hl-block-mode-0.2.0.20261220.24.tar";
+        sha256 = "1z33x4039a6h345yg78gannc3ismrmkpddvyxv9zfdh4d4qd4cfa";
       };
       packageRequires = [ ];
       meta = {
