@@ -2850,10 +2850,10 @@
     elpaBuild {
       pname = "gptel";
       ename = "gptel";
-      version = "0.9.9.6.0.20261220.56";
+      version = "0.9.9.6.0.20261222.57";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/gptel-0.9.9.6.0.20261220.56.tar";
-        sha256 = "1cnqj78gny018srrgrws1hs4b6v3v39j2prs9zm2ac3dwgpgcww1";
+        url = "https://elpa.nongnu.org/nongnu-devel/gptel-0.9.9.6.0.20261222.57.tar";
+        sha256 = "120f1rj6v721hmwyscwkx9gg9l5zf6qbfj2822rl1gv5w8zd21m0";
       };
       packageRequires = [
         compat
@@ -3852,10 +3852,10 @@
     elpaBuild {
       pname = "magit";
       ename = "magit";
-      version = "4.7.2.0.20261218.13";
+      version = "4.7.2.0.20261221.14";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/magit-4.7.2.0.20261218.13.tar";
-        sha256 = "1zrbnssvv3r1g4lhj8zd6v6zsjf84rvczpz3n9ba9n7l3wp2d23l";
+        url = "https://elpa.nongnu.org/nongnu-devel/magit-4.7.2.0.20261221.14.tar";
+        sha256 = "0b8ylxkgcy080ziz04d80ykygjlqy26139dm7hs70ic6pdk19m7g";
       };
       packageRequires = [
         compat
@@ -3885,10 +3885,10 @@
     elpaBuild {
       pname = "magit-section";
       ename = "magit-section";
-      version = "4.7.2.0.20261218.13";
+      version = "4.7.2.0.20261221.14";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/magit-section-4.7.2.0.20261218.13.tar";
-        sha256 = "052zzvxc1l55186hlr072gn3zih3jgc5drsb4fakhd61smai01h4";
+        url = "https://elpa.nongnu.org/nongnu-devel/magit-section-4.7.2.0.20261221.14.tar";
+        sha256 = "1ds49xaz0gp63wfi62cd6x6n2ixn5d5wd5z1d9qvan0v5q3i90ii";
       };
       packageRequires = [
         compat
