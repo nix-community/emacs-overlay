@@ -3852,10 +3852,10 @@
     elpaBuild {
       pname = "magit";
       ename = "magit";
-      version = "4.7.2.0.20261208.12";
+      version = "4.7.2.0.20261218.13";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/magit-4.7.2.0.20261208.12.tar";
-        sha256 = "00p8lq47b738zn5z2j7z0b1jj6biwdvnygwwnqjfmafm6yr7z59z";
+        url = "https://elpa.nongnu.org/nongnu-devel/magit-4.7.2.0.20261218.13.tar";
+        sha256 = "1zrbnssvv3r1g4lhj8zd6v6zsjf84rvczpz3n9ba9n7l3wp2d23l";
       };
       packageRequires = [
         compat
@@ -3885,10 +3885,10 @@
     elpaBuild {
       pname = "magit-section";
       ename = "magit-section";
-      version = "4.7.2.0.20261208.12";
+      version = "4.7.2.0.20261218.13";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/magit-section-4.7.2.0.20261208.12.tar";
-        sha256 = "1alhrg30qdqv9y8nns8dp33cs78ww7455bqwrpv5syq5qz4hj9z6";
+        url = "https://elpa.nongnu.org/nongnu-devel/magit-section-4.7.2.0.20261218.13.tar";
+        sha256 = "052zzvxc1l55186hlr072gn3zih3jgc5drsb4fakhd61smai01h4";
       };
       packageRequires = [
         compat
@@ -5461,10 +5461,10 @@
     elpaBuild {
       pname = "slime";
       ename = "slime";
-      version = "2.32snapshot0.20261219.87";
+      version = "2.32snapshot0.20261221.88";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/slime-2.32snapshot0.20261219.87.tar";
-        sha256 = "161pghsbnp0gdnfag0vpl7kpyjsiqjw37k0phkmzna3nxk8gvabl";
+        url = "https://elpa.nongnu.org/nongnu-devel/slime-2.32snapshot0.20261221.88.tar";
+        sha256 = "14y7whsrvajq7ds7kg3ylx8g6m1r2jvd4djlj3jaggn1fmjsnkrb";
       };
       packageRequires = [ macrostep ];
       meta = {
@@ -6146,10 +6146,10 @@
     elpaBuild {
       pname = "undo-fu";
       ename = "undo-fu";
-      version = "0.5.0.20261022.55";
+      version = "0.5.0.20261023.56";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/undo-fu-0.5.0.20261022.55.tar";
-        sha256 = "0rf2xg5jxgsrd7g1f9v6mbx08g8qn6q6rrwqynqs9x906ib3s4p4";
+        url = "https://elpa.nongnu.org/nongnu-devel/undo-fu-0.5.0.20261023.56.tar";
+        sha256 = "1a83l038qq6qfbx6147by5g4m4xm66lnnb1l299hy57sdlvj9dyk";
       };
       packageRequires = [ ];
       meta = {
@@ -6408,10 +6408,10 @@
     elpaBuild {
       pname = "with-editor";
       ename = "with-editor";
-      version = "3.7.0.0.20261209.0";
+      version = "3.7.0.0.20261218.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/with-editor-3.7.0.0.20261209.0.tar";
-        sha256 = "1n7aycnx3cw93l7vpqj04lax1d67gjrxxv5gdcvk2f1gp11a5a04";
+        url = "https://elpa.nongnu.org/nongnu-devel/with-editor-3.7.0.0.20261218.1.tar";
+        sha256 = "1swsw3x5691c0nm4r932x2mda0m3g0rxiff4gcz237rqwlij23v1";
       };
       packageRequires = [
         compat
