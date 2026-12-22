@@ -1414,10 +1414,10 @@
     elpaBuild {
       pname = "company";
       ename = "company";
-      version = "1.3.1.0.20261130.5";
+      version = "1.3.1.0.20261221.13";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/company-1.3.1.0.20261130.5.tar";
-        sha256 = "1i0a83zcqzcyhkpadng8mw1aa4qlnhlz9igg0r1gpv44yhs7waxc";
+        url = "https://elpa.gnu.org/devel/company-1.3.1.0.20261221.13.tar";
+        sha256 = "0v98i8jg90ril386hrwd6f8xdxbnia5k94pd184fa136h4lmdjyb";
       };
       packageRequires = [ posframe ];
       meta = {
@@ -1818,10 +1818,10 @@
     elpaBuild {
       pname = "crdt";
       ename = "crdt";
-      version = "0.3.7.0.20261218.0";
+      version = "0.3.7.0.20261220.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/crdt-0.3.7.0.20261218.0.tar";
-        sha256 = "1bcn9r4xgr1clidgz364gnd4siwh5idsprqgcvif55w6k04m5rd0";
+        url = "https://elpa.gnu.org/devel/crdt-0.3.7.0.20261220.1.tar";
+        sha256 = "015kzwphihl04x17xr494cysklikpwpscxy0y443a0qjlsgxjwnp";
       };
       packageRequires = [ ];
       meta = {
@@ -2456,10 +2456,10 @@
     elpaBuild {
       pname = "diff-hl";
       ename = "diff-hl";
-      version = "1.11.2.0.20261123.8";
+      version = "1.11.2.0.20261221.12";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/diff-hl-1.11.2.0.20261123.8.tar";
-        sha256 = "1icxg47bbs6y9d9qdwnh4i7gchcav9jyss3vxi0jj5132winrinr";
+        url = "https://elpa.gnu.org/devel/diff-hl-1.11.2.0.20261221.12.tar";
+        sha256 = "0swas4q9c0nsk3484y6l0wzvrkdwp8djb4ipyxb4s1xfq58hk19a";
       };
       packageRequires = [ cl-lib ];
       meta = {
@@ -3245,10 +3245,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.37.0.0.20261219.1";
+      version = "1.39.0.0.20261220.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ellama-1.37.0.0.20261219.1.tar";
-        sha256 = "17r1g887f5jgpbzjk7wdy4zyv295cd5rl7cffgbkp3kb309807cj";
+        url = "https://elpa.gnu.org/devel/ellama-1.39.0.0.20261220.1.tar";
+        sha256 = "1larqckw9prybqiwl1pwpv94zcl9bj9aax68fw8yfvib411sfia4";
       };
       packageRequires = [
         compat
@@ -6933,10 +6933,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261219.1273";
+      version = "10.0pre0.20261221.1278";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261219.1273.tar";
-        sha256 = "1p7mfzyaaabfvhakxnc49d6p3i334calxw1ya0wx8k63jyc5c49f";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261221.1278.tar";
+        sha256 = "191r86s9wz71rxbhx2g4g4kc8yc39d8msfqf3x0k17jiikfcdrn1";
       };
       packageRequires = [ compat ];
       meta = {
@@ -10259,10 +10259,10 @@
     elpaBuild {
       pname = "transient";
       ename = "transient";
-      version = "0.13.9.0.20261130.10";
+      version = "0.13.9.0.20261221.12";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/transient-0.13.9.0.20261130.10.tar";
-        sha256 = "0m2py90rp8nwic1sb2xyv9qbpc38wi683yblgflli4w96m8zrddy";
+        url = "https://elpa.gnu.org/devel/transient-0.13.9.0.20261221.12.tar";
+        sha256 = "01xh4fm5v9na0zk9h2w55agga9gfh5brrfx03nd9c9y8m9pa2irp";
       };
       packageRequires = [
         compat
