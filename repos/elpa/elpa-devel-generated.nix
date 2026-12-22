@@ -1414,10 +1414,10 @@
     elpaBuild {
       pname = "company";
       ename = "company";
-      version = "1.3.1.0.20261221.13";
+      version = "1.3.1.0.20261222.18";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/company-1.3.1.0.20261221.13.tar";
-        sha256 = "0v98i8jg90ril386hrwd6f8xdxbnia5k94pd184fa136h4lmdjyb";
+        url = "https://elpa.gnu.org/devel/company-1.3.1.0.20261222.18.tar";
+        sha256 = "1kq6f2pmj75yqdghlrlczn2fdk7bfjqdj7k4g4hidpmm191pakn1";
       };
       packageRequires = [ posframe ];
       meta = {
@@ -6933,10 +6933,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261221.1278";
+      version = "10.0pre0.20261221.1280";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261221.1278.tar";
-        sha256 = "191r86s9wz71rxbhx2g4g4kc8yc39d8msfqf3x0k17jiikfcdrn1";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261221.1280.tar";
+        sha256 = "14hlv45wf5pvkjdk04wfi6xdv16f6hzmfkd5j1fgl7dwb4ibj7rb";
       };
       packageRequires = [ compat ];
       meta = {
