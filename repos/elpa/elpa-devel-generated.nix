@@ -1414,10 +1414,10 @@
     elpaBuild {
       pname = "company";
       ename = "company";
-      version = "1.3.1.0.20261222.18";
+      version = "1.3.1.0.20261222.22";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/company-1.3.1.0.20261222.18.tar";
-        sha256 = "1kq6f2pmj75yqdghlrlczn2fdk7bfjqdj7k4g4hidpmm191pakn1";
+        url = "https://elpa.gnu.org/devel/company-1.3.1.0.20261222.22.tar";
+        sha256 = "0i19yds534i81plfkfar52w1msg0p2lg2n2rdjjfak1xdyn4hpa3";
       };
       packageRequires = [ posframe ];
       meta = {
@@ -2122,10 +2122,10 @@
     elpaBuild {
       pname = "denote";
       ename = "denote";
-      version = "4.3.1.0.20261216.9";
+      version = "4.3.1.0.20261222.12";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/denote-4.3.1.0.20261216.9.tar";
-        sha256 = "0wqj7vd1rlxp4bmf24hphdmjvjanxwdv9paa5gqwk9r9zp6hxwlw";
+        url = "https://elpa.gnu.org/devel/denote-4.3.1.0.20261222.12.tar";
+        sha256 = "1l4sspsjj6n8mjmmkb089wq8w5jx5pglkwpd3ybwa7s5ainamws4";
       };
       packageRequires = [ ];
       meta = {
@@ -5963,10 +5963,10 @@
     elpaBuild {
       pname = "marginalia";
       ename = "marginalia";
-      version = "2.13.0.20261213.6";
+      version = "2.13.0.20261222.8";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/marginalia-2.13.0.20261213.6.tar";
-        sha256 = "1s1ai1rdrb8niq3qlmgzj454889yqkikhsbchydraxb12fb2z2vn";
+        url = "https://elpa.gnu.org/devel/marginalia-2.13.0.20261222.8.tar";
+        sha256 = "1mbkbwg7m72zvksn0066g5wazlcaz2pz6xfp7qmj1srri8zynfa9";
       };
       packageRequires = [ compat ];
       meta = {
@@ -6933,10 +6933,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261221.1280";
+      version = "10.0pre0.20261222.1283";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261221.1280.tar";
-        sha256 = "14hlv45wf5pvkjdk04wfi6xdv16f6hzmfkd5j1fgl7dwb4ibj7rb";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261222.1283.tar";
+        sha256 = "0sg6xh40vyixp8dg4b4r6dz0mgfyplk38y402qjzjyd6dz0mn7ar";
       };
       packageRequires = [ compat ];
       meta = {
