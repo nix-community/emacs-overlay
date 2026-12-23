@@ -1798,10 +1798,10 @@
     elpaBuild {
       pname = "crdt";
       ename = "crdt";
-      version = "0.3.7";
+      version = "0.3.8";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/crdt-0.3.7.tar";
-        sha256 = "1vvpzr1rz9k1br1v3f8w29g7blqvg3cyvdvylzbwr3zq88d84dz7";
+        url = "https://elpa.gnu.org/packages/crdt-0.3.8.tar";
+        sha256 = "0k3jgga3x132rqq66gb8xdjvi8ynmikvpmkba25vsaf4q4rcgawb";
       };
       packageRequires = [ ];
       meta = {
@@ -5270,10 +5270,10 @@
     elpaBuild {
       pname = "key-game";
       ename = "key-game";
-      version = "1.2.0";
+      version = "1.2.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/key-game-1.2.0.tar";
-        sha256 = "14b6wx5ij1y44894jgavp6lvvrm0vp9378hkm3cq4q2xw07ynpjm";
+        url = "https://elpa.gnu.org/packages/key-game-1.2.1.tar";
+        sha256 = "1r8vjgxpqmr3iv04g2vjrxbdjl8352b09bij5mhp9fhmahd51dxg";
       };
       packageRequires = [ compat ];
       meta = {
@@ -6873,6 +6873,27 @@
       packageRequires = [ ];
       meta = {
         homepage = "https://elpa.gnu.org/packages/org.html";
+        license = lib.licenses.free;
+      };
+    }
+  ) { };
+  org-agenda-notify = callPackage (
+    {
+      elpaBuild,
+      fetchurl,
+      lib,
+    }:
+    elpaBuild {
+      pname = "org-agenda-notify";
+      ename = "org-agenda-notify";
+      version = "1.1.3";
+      src = fetchurl {
+        url = "https://elpa.gnu.org/packages/org-agenda-notify-1.1.3.tar";
+        sha256 = "0gx0ma7yiqqj05dz9yj7jkflzihs9xm97wm1abyl47xsf2x1zhqf";
+      };
+      packageRequires = [ ];
+      meta = {
+        homepage = "https://elpa.gnu.org/packages/org-agenda-notify.html";
         license = lib.licenses.free;
       };
     }
