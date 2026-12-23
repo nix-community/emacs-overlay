@@ -355,10 +355,10 @@
     elpaBuild {
       pname = "bash-completion";
       ename = "bash-completion";
-      version = "3.2.1snapshot0.20261105.26";
+      version = "3.2.1snapshot0.20261222.34";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/bash-completion-3.2.1snapshot0.20261105.26.tar";
-        sha256 = "0wgnqwsn6i5izc8ckx1000qdfw8fy863zx2b9hk7jw95fpvyni1d";
+        url = "https://elpa.nongnu.org/nongnu-devel/bash-completion-3.2.1snapshot0.20261222.34.tar";
+        sha256 = "1s3alk2ligcylyc0ljxh9psxvl9csl64l80d91kl2gdwkidwa6pg";
       };
       packageRequires = [ ];
       meta = {
@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261217.268";
+      version = "2.1.0snapshot0.20261222.272";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261217.268.tar";
-        sha256 = "0zp1lvkb7vglqlnza1va531q4rsgx2n61hkh55n8ryg5igvp31gh";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261222.272.tar";
+        sha256 = "0z45fvlgzl9xy9hhkywnki50j0dx2kxa5g6vg6q8wv60bczdpzf7";
       };
       packageRequires = [
         clojure-mode
@@ -1425,10 +1425,10 @@
     elpaBuild {
       pname = "elfeed-web";
       ename = "elfeed-web";
-      version = "4.1.0.0.20260821.0";
+      version = "4.1.0.0.20261222.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/elfeed-web-4.1.0.0.20260821.0.tar";
-        sha256 = "1l0niic37zhzbhy5bdngf6m8zxl411svj98x9h6k3p6rd5597lms";
+        url = "https://elpa.nongnu.org/nongnu-devel/elfeed-web-4.1.0.0.20261222.1.tar";
+        sha256 = "14mg1879ppgimqbk32iw5197qzadfknrhbzdw9d4njymi1wk9d18";
       };
       packageRequires = [
         compat
@@ -4922,10 +4922,10 @@
     elpaBuild {
       pname = "project-nix-store";
       ename = "project-nix-store";
-      version = "0.13.0.0.20261201.11";
+      version = "0.13.0.0.20261222.12";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/project-nix-store-0.13.0.0.20261201.11.tar";
-        sha256 = "1ag1v8apglsrip628hiipnw0ll9r3vz8rrxhysh0dxf8kd64ygzq";
+        url = "https://elpa.nongnu.org/nongnu-devel/project-nix-store-0.13.0.0.20261222.12.tar";
+        sha256 = "0giln6b62p6bpm7dbsc0b8kzs38sf277q5jk955v2wg214j70y3d";
       };
       packageRequires = [ ];
       meta = {
@@ -4965,10 +4965,10 @@
     elpaBuild {
       pname = "proof-general";
       ename = "proof-general";
-      version = "4.6snapshot0.20261216.462";
+      version = "4.6snapshot0.20261222.469";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/proof-general-4.6snapshot0.20261216.462.tar";
-        sha256 = "09kr5s8l4gc46kv8zi96fvc3q0gc7lsfw5i9f5zillf2clkmc5k1";
+        url = "https://elpa.nongnu.org/nongnu-devel/proof-general-4.6snapshot0.20261222.469.tar";
+        sha256 = "1wycq1151nrg2fgag2l470hg17g7d1jxlndgwlfqg8mmp3xqaziz";
       };
       packageRequires = [ ];
       meta = {
@@ -5461,10 +5461,10 @@
     elpaBuild {
       pname = "slime";
       ename = "slime";
-      version = "2.32snapshot0.20261221.88";
+      version = "2.32snapshot0.20261222.92";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/slime-2.32snapshot0.20261221.88.tar";
-        sha256 = "14y7whsrvajq7ds7kg3ylx8g6m1r2jvd4djlj3jaggn1fmjsnkrb";
+        url = "https://elpa.nongnu.org/nongnu-devel/slime-2.32snapshot0.20261222.92.tar";
+        sha256 = "0n0vawa2sd2bvqr05x98zmf7dyh19m1nmapjf0gw9kdfdv91h2zm";
       };
       packageRequires = [ macrostep ];
       meta = {
@@ -5546,10 +5546,10 @@
     elpaBuild {
       pname = "spacemacs-theme";
       ename = "spacemacs-theme";
-      version = "0.2.0.20260906.51";
+      version = "0.2.0.20261222.53";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/spacemacs-theme-0.2.0.20260906.51.tar";
-        sha256 = "1dbr8my2zm0s3cbdvh075m43a4ls9kjr7d9q4psax0xfiba5lgc9";
+        url = "https://elpa.nongnu.org/nongnu-devel/spacemacs-theme-0.2.0.20261222.53.tar";
+        sha256 = "1iv2q2nbq086zzc33agcwi38r50cvrz9rlsfnrfbb0ha1ricsj80";
       };
       packageRequires = [ ];
       meta = {
@@ -5672,10 +5672,10 @@
     elpaBuild {
       pname = "subed";
       ename = "subed";
-      version = "1.5.5.0.20261129.9";
+      version = "1.5.6.0.20261222.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/subed-1.5.5.0.20261129.9.tar";
-        sha256 = "1q2cgaj8ckkxf55hblajz0kd4hqx0xj8s8f7fyglnflwm3fb5gwb";
+        url = "https://elpa.nongnu.org/nongnu-devel/subed-1.5.6.0.20261222.0.tar";
+        sha256 = "14f7jd10g5dh3bnghgi064wad5kcjsgxyrnbd0j6bgnymsrcr90c";
       };
       packageRequires = [ ];
       meta = {

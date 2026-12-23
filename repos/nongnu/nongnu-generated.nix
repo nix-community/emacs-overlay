@@ -5687,10 +5687,10 @@
     elpaBuild {
       pname = "subed";
       ename = "subed";
-      version = "1.5.5";
+      version = "1.5.6";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/subed-1.5.5.tar";
-        sha256 = "0z1wiil4j0rvq241gd94hganqbvkwg1mm49zkn1mgl631j4dc8d0";
+        url = "https://elpa.nongnu.org/nongnu/subed-1.5.6.tar";
+        sha256 = "1izd932hn5yqbcpmbcn924qzmy0bfjl7y4pgww06fpgb8jbp6mdj";
       };
       packageRequires = [ ];
       meta = {
