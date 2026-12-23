@@ -355,10 +355,10 @@
     elpaBuild {
       pname = "bash-completion";
       ename = "bash-completion";
-      version = "3.2.1snapshot0.20261222.34";
+      version = "3.2.1.0.20261222.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/bash-completion-3.2.1snapshot0.20261222.34.tar";
-        sha256 = "1s3alk2ligcylyc0ljxh9psxvl9csl64l80d91kl2gdwkidwa6pg";
+        url = "https://elpa.nongnu.org/nongnu-devel/bash-completion-3.2.1.0.20261222.0.tar";
+        sha256 = "0vbqqg4180ff8zsk52ja56l1w6ap662apfhd3zcvxs5b1r48d4nj";
       };
       packageRequires = [ ];
       meta = {
@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261222.272";
+      version = "2.1.0snapshot0.20261223.273";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261222.272.tar";
-        sha256 = "0z45fvlgzl9xy9hhkywnki50j0dx2kxa5g6vg6q8wv60bczdpzf7";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261223.273.tar";
+        sha256 = "1j50lki46s878xqg7c7hp02wr7xj9mvgvyjj2qw8zigrc3lz3x91";
       };
       packageRequires = [
         clojure-mode
@@ -3047,10 +3047,10 @@
     elpaBuild {
       pname = "helm";
       ename = "helm";
-      version = "4.0.9.0.20261218.44";
+      version = "4.0.9.0.20261223.48";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261218.44.tar";
-        sha256 = "0yiw4h83cdgda0wn84hi82m4didfgld7mkqk5hgrd5d6s295ax9x";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261223.48.tar";
+        sha256 = "1vwkfwih4xdx7i9nxwsda8vhy508ks3s6jk6r4aj4z5553x2m304";
       };
       packageRequires = [
         helm-core
@@ -3072,10 +3072,10 @@
     elpaBuild {
       pname = "helm-core";
       ename = "helm-core";
-      version = "4.0.9.0.20261218.44";
+      version = "4.0.9.0.20261223.48";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261218.44.tar";
-        sha256 = "01py6mxkvw9l7rwhxgjq3p6svgj1hbmnbrvsw8v71p1dhgvshrgh";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261223.48.tar";
+        sha256 = "14m1f78l9vqgikfznzpcx5a1darbxqq0gcibh0pm5ggk1i7r71aw";
       };
       packageRequires = [ async ];
       meta = {
@@ -5094,10 +5094,10 @@
     elpaBuild {
       pname = "recomplete";
       ename = "recomplete";
-      version = "0.2.0.20260504.120143";
+      version = "0.2.0.20261223.43";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/recomplete-0.2.0.20260504.120143.tar";
-        sha256 = "0za4w629nwd1yra59qrn9j8ll9w8bl10skx9xk16lcli7g479j2s";
+        url = "https://elpa.nongnu.org/nongnu-devel/recomplete-0.2.0.20261223.43.tar";
+        sha256 = "0axk456z2n0nk97rmfxz7rlnnwpczcaffww8ggaa1mjkcgvppklm";
       };
       packageRequires = [ with-command-redo ];
       meta = {

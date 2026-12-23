@@ -355,10 +355,10 @@
     elpaBuild {
       pname = "bash-completion";
       ename = "bash-completion";
-      version = "3.2";
+      version = "3.2.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/bash-completion-3.2.tar";
-        sha256 = "19xpv87nb1gskfsfqj8hmhbzlhxk0m6dflizsnrq94bh7rbw3s12";
+        url = "https://elpa.nongnu.org/nongnu/bash-completion-3.2.1.tar";
+        sha256 = "19b19cws7sw5bdy4zi9kgw3n5g7pvvs00xa4qrildcjnv3s9i8hx";
       };
       packageRequires = [ ];
       meta = {
