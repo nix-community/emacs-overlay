@@ -2236,14 +2236,14 @@
    "version": [
     1,
     1,
-    5
+    7
    ],
    "deps": [
     "acp",
     "shell-maker"
    ],
-   "commit": "b5cc0d75d5a5194998a60f3c92a5edcbaaf5e58f",
-   "sha256": "00b5kkdvvx00g8gzd9kqgp06zl76wskx6ad0a40ygvv1hli1jg6s"
+   "commit": "f514d2b022195d5e9d8ab8d8f905ac5a9f4e8fb0",
+   "sha256": "13px7n17psbmqc9gq9qv62x10qasclxsz8asg6f0nd85qvp3kipz"
   }
  },
  {
@@ -14391,7 +14391,7 @@
   "unstable": {
    "version": [
     20261223,
-    604
+    2059
    ],
    "deps": [
     "clojure-mode",
@@ -14403,8 +14403,8 @@
     "spinner",
     "transient"
    ],
-   "commit": "ac71979cd278429537f5edcbcbbbac52541b0080",
-   "sha256": "012cnj045xv0ihgrpyjq6xx2mdzdznnrajcn096kphlg3anx7hbc"
+   "commit": "37aa41e7528afbd8a2284cb2b374c73463032ae1",
+   "sha256": "1z988fl2i7hn08q7sqg6fzry8z94y5jv4l9fsx0pqw75g2d6166x"
   },
   "stable": {
    "version": [
@@ -17528,14 +17528,14 @@
   "repo": "company-mode/company-mode",
   "unstable": {
    "version": [
-    20261222,
-    1353
+    20261224,
+    433
    ],
    "deps": [
     "posframe"
    ],
-   "commit": "2eeebeea0f28497aece0f322346d61fe82ec1786",
-   "sha256": "10ygbi7vfwrhj8hf5m68vv546a5df5bidqr23svs1cr9wh3z7l8g"
+   "commit": "bb815484fa0ae3c09741ba21959a6361569ae83a",
+   "sha256": "132yqdggdi25czcyglq3q5kjshkn8rrcdfy0mia1r4ck5r8qz1lz"
   },
   "stable": {
    "version": [
@@ -20648,15 +20648,15 @@
   "repo": "lanceberge/consult-jj",
   "unstable": {
    "version": [
-    20261222,
-    2116
+    20261223,
+    2051
    ],
    "deps": [
     "consult",
     "transient"
    ],
-   "commit": "b5583632459e61e05a684a4eed356ac707543c32",
-   "sha256": "0jzzbp2zpkx5pmj613sm0frqzv82bvw6cwf7fn6gri6wqxdgxp3l"
+   "commit": "8cad9dac1080ee418084a791a71f9c1bd838f884",
+   "sha256": "0sd24kq2b5lxsyabxcpzxv9jp8rvj55c2k3g9wp8dg6c7sb7qdb7"
   },
   "stable": {
    "version": [
@@ -35003,8 +35003,8 @@
   "repo": "s-kostyaev/ellama",
   "unstable": {
    "version": [
-    20261220,
-    2154
+    20261224,
+    3
    ],
    "deps": [
     "compat",
@@ -35013,14 +35013,14 @@
     "transient",
     "yaml"
    ],
-   "commit": "dc8feabd16d6c9a077764f28ab64e5c7dc592271",
-   "sha256": "0vdgifascig5b4psrnzsyghw47qdwh2adqjaffcvf5dfywjmrdby"
+   "commit": "ac2732d4882eb459e97608d43747f51fe894228f",
+   "sha256": "1xfvwy1v91rwydi55hf7q4bwlbqs271kdszwq4gh3kx3vd20g7c1"
   },
   "stable": {
    "version": [
     1,
     39,
-    0
+    1
    ],
    "deps": [
     "compat",
@@ -35029,8 +35029,8 @@
     "transient",
     "yaml"
    ],
-   "commit": "dc8feabd16d6c9a077764f28ab64e5c7dc592271",
-   "sha256": "0vdgifascig5b4psrnzsyghw47qdwh2adqjaffcvf5dfywjmrdby"
+   "commit": "ac2732d4882eb459e97608d43747f51fe894228f",
+   "sha256": "1xfvwy1v91rwydi55hf7q4bwlbqs271kdszwq4gh3kx3vd20g7c1"
   }
  },
  {
@@ -81647,15 +81647,15 @@
   "repo": "jonathanchu/magit-gh",
   "unstable": {
    "version": [
-    20260818,
-    436
+    20261224,
+    23
    ],
    "deps": [
     "magit",
     "transient"
    ],
-   "commit": "17edb32ace7d4374559e337c927c6e34550c52ba",
-   "sha256": "0inmarc4jcgi5wvpys665p947hahn0857cvaqpzdbqws2rg4gvkr"
+   "commit": "5d6f5e479b032718f4d1230cf791ad34f1cae05b",
+   "sha256": "06z839ic2d9hkxzir9li7l0xh7vixjq8jjsc2arcq2aps3wh1n7j"
   }
  },
  {
@@ -95539,8 +95539,8 @@
   "repo": "sczi/opencode.el",
   "unstable": {
    "version": [
-    20261222,
-    414
+    20261223,
+    1804
    ],
    "deps": [
     "magit",
@@ -95548,8 +95548,8 @@
     "plz-event-source",
     "plz-media-type"
    ],
-   "commit": "e4f27c5654245a9c03da32cd7241401032b0c5ed",
-   "sha256": "0zr2kix0aya7xxcmvf5c0q22z6jxdkcn8646i3s7g7y25nj10pyq"
+   "commit": "0642e5a27e89414db423c59d56a3343fee7d0739",
+   "sha256": "1sz457hp8yrl7l9v1nalnffw85sqk5hia6bbb1mwa6w87injjhpd"
   },
   "stable": {
    "version": [
@@ -100401,8 +100401,8 @@
   "repo": "ahmed-shariff/org-roam-ql",
   "unstable": {
    "version": [
-    20261126,
-    1830
+    20261223,
+    2132
    ],
    "deps": [
     "dash",
@@ -100411,8 +100411,8 @@
     "s",
     "transient"
    ],
-   "commit": "217c1d0151f4596c35a53d0e66887f07589efacd",
-   "sha256": "1baqnjjj2ll3kc9a9gc9j51dfp19cmm26vydjn6clj60c6znj4sx"
+   "commit": "7e046fe0155d227a239df4ace100be88f5594333",
+   "sha256": "00aqbk0b06x1k1lkpym2pamy1nxbp004jr04gxph5sqh8iw4rjdj"
   },
   "stable": {
    "version": [
@@ -129457,9 +129457,16 @@
   "ename": "sv-kalender",
   "commit": "6638a308fcc0204c64a58dd6fb64e10ffb1222c5",
   "sha256": "18m27vimx8aykywq78nva74c20a9fbkw3ll31kqdmz1k0cy1diwi",
-  "error": "Not in archive",
   "fetcher": "github",
-  "repo": "impaktor/sv-kalender"
+  "repo": "impaktor/sv-kalender",
+  "unstable": {
+   "version": [
+    20261223,
+    1337
+   ],
+   "commit": "42933434d59e3ed9146dc05cadb551e46d24e328",
+   "sha256": "0nlg096j3iavcjyrbdjaf8i96pgj6cwinnvwgl0r3ad568h0a23f"
+  }
  },
  {
   "ename": "sv-kalender-namnsdagar",
