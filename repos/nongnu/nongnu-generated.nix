@@ -1266,10 +1266,10 @@
     elpaBuild {
       pname = "ebuild-mode";
       ename = "ebuild-mode";
-      version = "1.90";
+      version = "1.91";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/ebuild-mode-1.90.tar";
-        sha256 = "1s82p760iq4hgv4vprcplcslyp4r9ij62wbsm5clwzbi0p0af5zh";
+        url = "https://elpa.nongnu.org/nongnu/ebuild-mode-1.91.tar";
+        sha256 = "093s3vr9dk0b1ya4awra0pa6ici2yc0fv78pr97hs6ww4zbjjgbf";
       };
       packageRequires = [ ];
       meta = {
@@ -1912,10 +1912,10 @@
     elpaBuild {
       pname = "evil-nerd-commenter";
       ename = "evil-nerd-commenter";
-      version = "3.6.2";
+      version = "3.6.3";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/evil-nerd-commenter-3.6.2.tar";
-        sha256 = "0c6igvrg5bhglld7jannsx4zrvawxybgiy9nwdhz26v6dkbmwfj0";
+        url = "https://elpa.nongnu.org/nongnu/evil-nerd-commenter-3.6.3.tar";
+        sha256 = "0d3qhxdkw5fmbkaxs821bv3p783jc49886g99dz7apivdhs080dg";
       };
       packageRequires = [ ];
       meta = {

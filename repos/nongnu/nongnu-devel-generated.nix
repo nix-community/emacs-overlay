@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261223.273";
+      version = "2.1.0snapshot0.20261223.275";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261223.273.tar";
-        sha256 = "1j50lki46s878xqg7c7hp02wr7xj9mvgvyjj2qw8zigrc3lz3x91";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261223.275.tar";
+        sha256 = "0carzpfmlg1kyhavd9bc7cl3f93xjc9gi3z8jgsrdq4ds4mkp4dh";
       };
       packageRequires = [
         clojure-mode
@@ -1243,10 +1243,10 @@
     elpaBuild {
       pname = "ebuild-mode";
       ename = "ebuild-mode";
-      version = "1.90.0.20261216.2";
+      version = "1.91.0.20261223.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/ebuild-mode-1.90.0.20261216.2.tar";
-        sha256 = "0s8r8dk5mkh1jbqk7mc1fkhslyigm64n10q4pwsy6v5p489pwhfx";
+        url = "https://elpa.nongnu.org/nongnu-devel/ebuild-mode-1.91.0.20261223.0.tar";
+        sha256 = "1jypxxrq7cwnj54wcwlr7f3alcxc387ddkqn6ar67928si7lvazf";
       };
       packageRequires = [ ];
       meta = {
@@ -1894,10 +1894,10 @@
     elpaBuild {
       pname = "evil-nerd-commenter";
       ename = "evil-nerd-commenter";
-      version = "3.6.2.0.20261221.10";
+      version = "3.6.3.0.20261223.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/evil-nerd-commenter-3.6.2.0.20261221.10.tar";
-        sha256 = "1pc0jnsbc3vzbw0hjxd8kdjww5d5biqcrlmjb2mzcnv06swccqw3";
+        url = "https://elpa.nongnu.org/nongnu-devel/evil-nerd-commenter-3.6.3.0.20261223.0.tar";
+        sha256 = "0yn6fafqzi98a8xg89qibq0ahs6rddijh3zb2rx2nfqabmkgdrw4";
       };
       packageRequires = [ ];
       meta = {
@@ -3047,10 +3047,10 @@
     elpaBuild {
       pname = "helm";
       ename = "helm";
-      version = "4.0.9.0.20261223.48";
+      version = "4.0.9.0.20261223.49";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261223.48.tar";
-        sha256 = "1vwkfwih4xdx7i9nxwsda8vhy508ks3s6jk6r4aj4z5553x2m304";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-4.0.9.0.20261223.49.tar";
+        sha256 = "1ybzd6xpq7kzxdfz3jdinvfv135xdfhkv3wwi819kaasd9nz8gqd";
       };
       packageRequires = [
         helm-core
@@ -3072,10 +3072,10 @@
     elpaBuild {
       pname = "helm-core";
       ename = "helm-core";
-      version = "4.0.9.0.20261223.48";
+      version = "4.0.9.0.20261223.49";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261223.48.tar";
-        sha256 = "14m1f78l9vqgikfznzpcx5a1darbxqq0gcibh0pm5ggk1i7r71aw";
+        url = "https://elpa.nongnu.org/nongnu-devel/helm-core-4.0.9.0.20261223.49.tar";
+        sha256 = "0hmxqid96ax2zbs60dq2zjv0xcsf30n7k9kasdgfv30sf7dc81nz";
       };
       packageRequires = [ async ];
       meta = {
@@ -6146,10 +6146,10 @@
     elpaBuild {
       pname = "undo-fu";
       ename = "undo-fu";
-      version = "0.5.0.20261023.56";
+      version = "0.5.0.20261223.57";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/undo-fu-0.5.0.20261023.56.tar";
-        sha256 = "1a83l038qq6qfbx6147by5g4m4xm66lnnb1l299hy57sdlvj9dyk";
+        url = "https://elpa.nongnu.org/nongnu-devel/undo-fu-0.5.0.20261223.57.tar";
+        sha256 = "1pdi5p93fkk2smrc3a58rsw4vg4wiivfky9g2ygqx7fjk34d4qwd";
       };
       packageRequires = [ ];
       meta = {
