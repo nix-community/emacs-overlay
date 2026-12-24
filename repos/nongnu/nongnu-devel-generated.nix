@@ -1894,10 +1894,10 @@
     elpaBuild {
       pname = "evil-nerd-commenter";
       ename = "evil-nerd-commenter";
-      version = "3.6.3.0.20261223.0";
+      version = "3.6.3.0.20261223.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/evil-nerd-commenter-3.6.3.0.20261223.0.tar";
-        sha256 = "0yn6fafqzi98a8xg89qibq0ahs6rddijh3zb2rx2nfqabmkgdrw4";
+        url = "https://elpa.nongnu.org/nongnu-devel/evil-nerd-commenter-3.6.3.0.20261223.1.tar";
+        sha256 = "0vs97daw3dacym2wh6khcrx37y9mjjlxvgb0g2ckd0p557x2g089";
       };
       packageRequires = [ ];
       meta = {
