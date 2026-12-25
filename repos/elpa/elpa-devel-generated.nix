@@ -4094,10 +4094,10 @@
     elpaBuild {
       pname = "futur";
       ename = "futur";
-      version = "2.1.0.20261102.1";
+      version = "2.1.0.20261224.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/futur-2.1.0.20261102.1.tar";
-        sha256 = "099i3bwn1biv67p8kibsrjy434nwfcq9xldlnbn0pdy6bgls7g7b";
+        url = "https://elpa.gnu.org/devel/futur-2.1.0.20261224.2.tar";
+        sha256 = "143b2da6xndy7bg1kr3r5yrqqjgf2mhfhd7kw7cgi0py1hxr51l3";
       };
       packageRequires = [ ];
       meta = {
@@ -5331,10 +5331,10 @@
     elpaBuild {
       pname = "key-game";
       ename = "key-game";
-      version = "1.2.1.0.20261223.0";
+      version = "1.2.1.0.20261225.3";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/key-game-1.2.1.0.20261223.0.tar";
-        sha256 = "1xmxj484aih3dbglpdnwc6awc2dn6l446mryamz5ib5sfagdv5rv";
+        url = "https://elpa.gnu.org/devel/key-game-1.2.1.0.20261225.3.tar";
+        sha256 = "07hywjr2sws13pfdmq76dlmilnz094ak7f173yp662gbd846ih76";
       };
       packageRequires = [ compat ];
       meta = {
@@ -5506,10 +5506,10 @@
     elpaBuild {
       pname = "leaf";
       ename = "leaf";
-      version = "4.6.0.0.20261216.0";
+      version = "4.6.0.0.20261225.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/leaf-4.6.0.0.20261216.0.tar";
-        sha256 = "1j3whhl9krvwyx39vsq85d0hcqg1nm54wp0v5dxh6jlp1p3jv901";
+        url = "https://elpa.gnu.org/devel/leaf-4.6.0.0.20261225.1.tar";
+        sha256 = "0kli00mrnia163fphda7y4sc1wmb3d19fiinkqzmvr0rrvpm85jb";
       };
       packageRequires = [ ];
       meta = {
@@ -7687,10 +7687,10 @@
     elpaBuild {
       pname = "po-mode";
       ename = "po-mode";
-      version = "2.33.0.20261114.6";
+      version = "2.34.0.20261224.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/po-mode-2.33.0.20261114.6.tar";
-        sha256 = "1hhqzahy7sya5qi5l8g88ppghmw7yxiacymqlsn7xyfk7jhik2df";
+        url = "https://elpa.gnu.org/devel/po-mode-2.34.0.20261224.0.tar";
+        sha256 = "084b0qlhhz0faxfkn0jprq03crnhzx0yrj0c0hp3q9j27wlirbap";
       };
       packageRequires = [ ];
       meta = {

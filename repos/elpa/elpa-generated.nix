@@ -7619,10 +7619,10 @@
     elpaBuild {
       pname = "po-mode";
       ename = "po-mode";
-      version = "2.33";
+      version = "2.34";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/po-mode-2.33.tar";
-        sha256 = "09npvv28klncad7cdj5hads5q65gksi7zzlacr0cikp250ygdphr";
+        url = "https://elpa.gnu.org/packages/po-mode-2.34.tar";
+        sha256 = "1n7iyblzh14igs46fyn9jm2irn4ss3pqkbaq5v8mm945bnb42b4d";
       };
       packageRequires = [ ];
       meta = {
