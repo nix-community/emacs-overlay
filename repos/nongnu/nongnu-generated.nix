@@ -270,10 +270,10 @@
     elpaBuild {
       pname = "au-themes";
       ename = "au-themes";
-      version = "0.5.1";
+      version = "0.6.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/au-themes-0.5.1.tar";
-        sha256 = "07b7whavk5dz22r9ij624k79hdhkh2cw0ashk4xdsz6gl1hlrhlp";
+        url = "https://elpa.nongnu.org/nongnu/au-themes-0.6.0.tar";
+        sha256 = "0gnqs79shg2x21l7b3xp7dphfglgikp9npf08skbx7p912134pk3";
       };
       packageRequires = [ modus-themes ];
       meta = {
@@ -3949,10 +3949,10 @@
     elpaBuild {
       pname = "markdown-ts-appear";
       ename = "markdown-ts-appear";
-      version = "0.4.2";
+      version = "0.4.3";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/markdown-ts-appear-0.4.2.tar";
-        sha256 = "1y5a3rzw4fmmn4rrbf4np7b5dvfgwp7znzc32md2krb99lmg2say";
+        url = "https://elpa.nongnu.org/nongnu/markdown-ts-appear-0.4.3.tar";
+        sha256 = "1l39vkgb07hip5raqqqdz58gkfjcrjwnh328zjdw0mqzi308f3l7";
       };
       packageRequires = [ ];
       meta = {

@@ -270,10 +270,10 @@
     elpaBuild {
       pname = "au-themes";
       ename = "au-themes";
-      version = "0.5.1.0.20261204.0";
+      version = "0.6.0.0.20261224.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/au-themes-0.5.1.0.20261204.0.tar";
-        sha256 = "1cgf9prpi8zcywg4kv0mlxh12ilzvn4rz39fshcvvfrfjvhxwqah";
+        url = "https://elpa.nongnu.org/nongnu-devel/au-themes-0.6.0.0.20261224.1.tar";
+        sha256 = "1ycdwz61rrjgy9kkn2bclz8b4lgqyixsc05cfl9vkwnyxpg0rfis";
       };
       packageRequires = [ modus-themes ];
       meta = {
@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261223.275";
+      version = "2.1.0snapshot0.20261224.283";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261223.275.tar";
-        sha256 = "0carzpfmlg1kyhavd9bc7cl3f93xjc9gi3z8jgsrdq4ds4mkp4dh";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261224.283.tar";
+        sha256 = "0p4kamnv01gx1wxf3w51nn70mqbdfapbpbg145b679yq7xw4f5zz";
       };
       packageRequires = [
         clojure-mode
@@ -3932,10 +3932,10 @@
     elpaBuild {
       pname = "markdown-ts-appear";
       ename = "markdown-ts-appear";
-      version = "0.4.2.0.20261213.1";
+      version = "0.4.3.0.20261224.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/markdown-ts-appear-0.4.2.0.20261213.1.tar";
-        sha256 = "106ns9y7va9y355pna9012f3lggr34whcmw1d3iq1wry1jja0zp0";
+        url = "https://elpa.nongnu.org/nongnu-devel/markdown-ts-appear-0.4.3.0.20261224.1.tar";
+        sha256 = "1j2vhihyvn011l288q3xnj7m8cs50py5j6bba7r2051bcc31d4lj";
       };
       packageRequires = [ ];
       meta = {
