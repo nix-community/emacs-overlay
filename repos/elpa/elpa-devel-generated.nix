@@ -2122,10 +2122,10 @@
     elpaBuild {
       pname = "denote";
       ename = "denote";
-      version = "4.3.1.0.20261222.12";
+      version = "4.3.1.0.20261224.14";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/denote-4.3.1.0.20261222.12.tar";
-        sha256 = "1l4sspsjj6n8mjmmkb089wq8w5jx5pglkwpd3ybwa7s5ainamws4";
+        url = "https://elpa.gnu.org/devel/denote-4.3.1.0.20261224.14.tar";
+        sha256 = "071il4rd5mdmd1fxhf0gpbbl8yhyshk8ayc9ps4fizgsqzwmfqiq";
       };
       packageRequires = [ ];
       meta = {
@@ -3961,10 +3961,10 @@
     elpaBuild {
       pname = "fontaine";
       ename = "fontaine";
-      version = "3.1.0.0.20261016.1";
+      version = "3.1.0.0.20261224.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/fontaine-3.1.0.0.20261016.1.tar";
-        sha256 = "0l12808ydv7smnvznwzyq299b1afh0mqsgvn683q1f2zkscn1skd";
+        url = "https://elpa.gnu.org/devel/fontaine-3.1.0.0.20261224.2.tar";
+        sha256 = "18vmq1m94q4rnjvphalsmq9ym7dvky8ci8sq4ksk9p6s8n4zd5k3";
       };
       packageRequires = [ ];
       meta = {
@@ -5224,10 +5224,10 @@
     elpaBuild {
       pname = "jit-spell";
       ename = "jit-spell";
-      version = "0.6.1.0.20261124.0";
+      version = "0.6.1.0.20261224.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/jit-spell-0.6.1.0.20261124.0.tar";
-        sha256 = "0mg6qvi6gx8h7nkbkpspbh3lsf20jnzp0v4rf7kq26p71qkb8mf6";
+        url = "https://elpa.gnu.org/devel/jit-spell-0.6.1.0.20261224.1.tar";
+        sha256 = "05r6lf2cwakiagmmx218qv9djgfvwb3663fcyr6qanjqqqzrjnzz";
       };
       packageRequires = [ compat ];
       meta = {
@@ -6933,10 +6933,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261223.1290";
+      version = "10.0pre0.20261224.1330";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261223.1290.tar";
-        sha256 = "1a8q27fjs9j7z95fblrcrfnmdwy08lwlj54ldcblcwr3yl416k4d";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261224.1330.tar";
+        sha256 = "05r5i04v2hqvv4x9g4pp0adjlmlfrsmjh8la6x1i3nzhfc6lv8kh";
       };
       packageRequires = [ compat ];
       meta = {
