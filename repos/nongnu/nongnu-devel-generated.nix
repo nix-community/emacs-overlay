@@ -902,10 +902,10 @@
     elpaBuild {
       pname = "cycle-at-point";
       ename = "cycle-at-point";
-      version = "0.2.0.20260502.92709";
+      version = "0.2.0.20261226.14";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cycle-at-point-0.2.0.20260502.92709.tar";
-        sha256 = "0nyk8p55xjkfzxyrpgz7dy2k7scgdi3h4x9hiw1xcrbcfxnlaxks";
+        url = "https://elpa.nongnu.org/nongnu-devel/cycle-at-point-0.2.0.20261226.14.tar";
+        sha256 = "13fg961r05vg6mrv7f9b80m3231ica8n4ffvfhrc0pq10nfiz70r";
       };
       packageRequires = [ recomplete ];
       meta = {
