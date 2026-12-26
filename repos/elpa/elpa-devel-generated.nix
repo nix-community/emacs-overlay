@@ -1818,10 +1818,10 @@
     elpaBuild {
       pname = "crdt";
       ename = "crdt";
-      version = "0.3.8.0.20261222.0";
+      version = "0.3.9.0.20261225.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/crdt-0.3.8.0.20261222.0.tar";
-        sha256 = "0zhyhr305ib2x7swcdj8n5579ilvhj23nza81bszph0nbncl3ffj";
+        url = "https://elpa.gnu.org/devel/crdt-0.3.9.0.20261225.0.tar";
+        sha256 = "0fqxw2mpa3xb86gd64bdxs6wivr37accwdhs04jik50a2f3jagks";
       };
       packageRequires = [ ];
       meta = {
@@ -1988,10 +1988,10 @@
     elpaBuild {
       pname = "dape";
       ename = "dape";
-      version = "0.28.0.0.20261113.2";
+      version = "0.28.0.0.20261225.5";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/dape-0.28.0.0.20261113.2.tar";
-        sha256 = "1k2xjax7wra53mx9rg7ra9gb7c9q5izlh22i83mdsnfyzwiyzbdd";
+        url = "https://elpa.gnu.org/devel/dape-0.28.0.0.20261225.5.tar";
+        sha256 = "15cp0wkwi47djwshbcndlwqp95sra3wjm01cz0gz09q42g1b8c6w";
       };
       packageRequires = [ jsonrpc ];
       meta = {
@@ -6355,10 +6355,10 @@
     elpaBuild {
       pname = "modus-themes";
       ename = "modus-themes";
-      version = "5.3.0.0.20261214.79";
+      version = "5.3.0.0.20261225.80";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261214.79.tar";
-        sha256 = "0ik1f913q4vmydglm9fcrrw2vqy47gfq40vs6qylrci0wzlaka84";
+        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261225.80.tar";
+        sha256 = "0h4rhaxx9xlc072xk00vjgnadsmqwvmf5hzgiqm028ncbjz075zr";
       };
       packageRequires = [ ];
       meta = {
@@ -6933,10 +6933,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261224.1330";
+      version = "10.0pre0.20261225.1363";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261224.1330.tar";
-        sha256 = "05r5i04v2hqvv4x9g4pp0adjlmlfrsmjh8la6x1i3nzhfc6lv8kh";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261225.1363.tar";
+        sha256 = "1lfykqqbzkn3wnqqqmkh24n9aamzw9j9zr7vvpghw6c5z1fhwj1i";
       };
       packageRequires = [ compat ];
       meta = {

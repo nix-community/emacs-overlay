@@ -1798,10 +1798,10 @@
     elpaBuild {
       pname = "crdt";
       ename = "crdt";
-      version = "0.3.8";
+      version = "0.3.9";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/crdt-0.3.8.tar";
-        sha256 = "0k3jgga3x132rqq66gb8xdjvi8ynmikvpmkba25vsaf4q4rcgawb";
+        url = "https://elpa.gnu.org/packages/crdt-0.3.9.tar";
+        sha256 = "09zbwpp2ibzraxd78n7ym4fmj0fl6h5nljs0rr5liw0dqsh20m5r";
       };
       packageRequires = [ ];
       meta = {
