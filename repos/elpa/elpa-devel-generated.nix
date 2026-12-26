@@ -461,10 +461,10 @@
     elpaBuild {
       pname = "auctex";
       ename = "auctex";
-      version = "14.2.1.0.20261219.2";
+      version = "14.2.1.0.20261225.5";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/auctex-14.2.1.0.20261219.2.tar";
-        sha256 = "02iysihmq3w0k1hgpcg2l4yv0hcfijh60ah82r2kgffnvhnbm7xn";
+        url = "https://elpa.gnu.org/devel/auctex-14.2.1.0.20261225.5.tar";
+        sha256 = "0hh6x2cryiy5693dn3cljsgw6rhvskg0lqasqrizm730qigr32wp";
       };
       packageRequires = [ ];
       meta = {
