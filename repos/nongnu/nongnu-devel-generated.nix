@@ -3357,10 +3357,10 @@
     elpaBuild {
       pname = "inf-clojure";
       ename = "inf-clojure";
-      version = "3.4.0.0.20261218.22";
+      version = "3.4.0.0.20261225.23";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/inf-clojure-3.4.0.0.20261218.22.tar";
-        sha256 = "0akcbfx9yblp5awyf8lv8m9dzqzz1bgjzhrpl7pqv5ygw50f0m07";
+        url = "https://elpa.nongnu.org/nongnu-devel/inf-clojure-3.4.0.0.20261225.23.tar";
+        sha256 = "0i1i6cv6xb9lfq7dxkjss3sfwv9ica10q33dsb17vzxc10r0slqq";
       };
       packageRequires = [ clojure-mode ];
       meta = {
@@ -3911,10 +3911,10 @@
     elpaBuild {
       pname = "markdown-mode";
       ename = "markdown-mode";
-      version = "2.9alpha0.20261221.32";
+      version = "2.9alpha0.20261225.36";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/markdown-mode-2.9alpha0.20261221.32.tar";
-        sha256 = "0rajz4xxv5p60ysj5d5yl707wsyna5g5gczhgsqbkpkn43w7rz0g";
+        url = "https://elpa.nongnu.org/nongnu-devel/markdown-mode-2.9alpha0.20261225.36.tar";
+        sha256 = "099iav4ykai3rgn6a32c244aj5vn1yr4qa7kf2hqr1kx1yh2ghxy";
       };
       packageRequires = [ ];
       meta = {
