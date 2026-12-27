@@ -1818,10 +1818,10 @@
     elpaBuild {
       pname = "crdt";
       ename = "crdt";
-      version = "0.3.9.0.20261225.0";
+      version = "0.3.10.0.20261226.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/crdt-0.3.9.0.20261225.0.tar";
-        sha256 = "0fqxw2mpa3xb86gd64bdxs6wivr37accwdhs04jik50a2f3jagks";
+        url = "https://elpa.gnu.org/devel/crdt-0.3.10.0.20261226.0.tar";
+        sha256 = "0fq6p0k6f32fb8z2qj6ry7fsnz1kbqmi57l012bnqx7wn82g193q";
       };
       packageRequires = [ ];
       meta = {
@@ -6355,10 +6355,10 @@
     elpaBuild {
       pname = "modus-themes";
       ename = "modus-themes";
-      version = "5.3.0.0.20261225.80";
+      version = "5.3.0.0.20261226.81";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261225.80.tar";
-        sha256 = "0h4rhaxx9xlc072xk00vjgnadsmqwvmf5hzgiqm028ncbjz075zr";
+        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261226.81.tar";
+        sha256 = "0dh9i54qlg0cp6fxfnqlrxm8p8iqjy7amsim9jjk81hn8gdbbba1";
       };
       packageRequires = [ ];
       meta = {
@@ -6933,10 +6933,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261225.1363";
+      version = "10.0pre0.20261226.1380";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261225.1363.tar";
-        sha256 = "1lfykqqbzkn3wnqqqmkh24n9aamzw9j9zr7vvpghw6c5z1fhwj1i";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261226.1380.tar";
+        sha256 = "00hcnnd0c5pcck2pshnhyzffcc5xwiin6bfcxnpjmlpg37nz7vpz";
       };
       packageRequires = [ compat ];
       meta = {
