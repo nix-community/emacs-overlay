@@ -902,10 +902,10 @@
     elpaBuild {
       pname = "cycle-at-point";
       ename = "cycle-at-point";
-      version = "0.2.0.20261226.14";
+      version = "0.2.0.20261226.24";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cycle-at-point-0.2.0.20261226.14.tar";
-        sha256 = "13fg961r05vg6mrv7f9b80m3231ica8n4ffvfhrc0pq10nfiz70r";
+        url = "https://elpa.nongnu.org/nongnu-devel/cycle-at-point-0.2.0.20261226.24.tar";
+        sha256 = "0lvnfqsis789qj4kcfbgx2d05z9yqn7lsd2jdmaqrimvmwqsqib1";
       };
       packageRequires = [ recomplete ];
       meta = {
@@ -1051,10 +1051,10 @@
     elpaBuild {
       pname = "diff-ansi";
       ename = "diff-ansi";
-      version = "0.2.0.20260713.62";
+      version = "0.2.0.20261226.71";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/diff-ansi-0.2.0.20260713.62.tar";
-        sha256 = "0gxf2cjk96c5kx80qsn4w9ckg738zis2hhvbp26dgzkppmwxdwyk";
+        url = "https://elpa.nongnu.org/nongnu-devel/diff-ansi-0.2.0.20261226.71.tar";
+        sha256 = "0x1759kdaswn6kr7gwcknkhhfslnzk9m6q26mzdxg3bjya9nl0s2";
       };
       packageRequires = [ ];
       meta = {
@@ -3096,10 +3096,10 @@
     elpaBuild {
       pname = "hermes";
       ename = "hermes";
-      version = "0.9.6.0.20261203.0";
+      version = "0.9.7.0.20261226.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/hermes-0.9.6.0.20261203.0.tar";
-        sha256 = "0kjr3kshwcx256kbikwq7v380qr6zrhqywqynzv4c6gs7dmqf5q6";
+        url = "https://elpa.nongnu.org/nongnu-devel/hermes-0.9.7.0.20261226.0.tar";
+        sha256 = "0ykl33v2n8yfv1yfbz97hl8dzzbng3556sbrxck3s3rch3jghk7d";
       };
       packageRequires = [
         keymap-popup
@@ -3163,10 +3163,10 @@
     elpaBuild {
       pname = "hl-block-mode";
       ename = "hl-block-mode";
-      version = "0.2.0.20261220.24";
+      version = "0.2.0.20261224.27";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/hl-block-mode-0.2.0.20261220.24.tar";
-        sha256 = "1z33x4039a6h345yg78gannc3ismrmkpddvyxv9zfdh4d4qd4cfa";
+        url = "https://elpa.nongnu.org/nongnu-devel/hl-block-mode-0.2.0.20261224.27.tar";
+        sha256 = "0vc04y7496b4awxlm8b83dr73sp79msq5vf7mn8swig4jrd3ac16";
       };
       packageRequires = [ ];
       meta = {
@@ -3288,10 +3288,10 @@
     elpaBuild {
       pname = "idle-highlight-mode";
       ename = "idle-highlight-mode";
-      version = "1.1.5.0.20260108.131100";
+      version = "1.1.5.0.20261226.2";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/idle-highlight-mode-1.1.5.0.20260108.131100.tar";
-        sha256 = "0s1snfinjjhfp08ilwf1f6p6w55k95b79ymz8y0rp6dc7drlk59h";
+        url = "https://elpa.nongnu.org/nongnu-devel/idle-highlight-mode-1.1.5.0.20261226.2.tar";
+        sha256 = "0qssgd87xibfk7zhdai0i4yyvdjpz6dcw2n0xnanm5azg45hddii";
       };
       packageRequires = [ ];
       meta = {
