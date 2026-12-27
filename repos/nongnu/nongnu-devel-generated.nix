@@ -5221,10 +5221,10 @@
     elpaBuild {
       pname = "rust-mode";
       ename = "rust-mode";
-      version = "1.0.6.0.20261219.54";
+      version = "1.0.6.0.20261227.57";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/rust-mode-1.0.6.0.20261219.54.tar";
-        sha256 = "16rzrqp36yigbffc9flpcs5x9axqbvnm15jip38q4faw9v6f7yb6";
+        url = "https://elpa.nongnu.org/nongnu-devel/rust-mode-1.0.6.0.20261227.57.tar";
+        sha256 = "1b1ban2yddk6ssaxaj52r44cax82axagn12lb5aqyf0n0g89g799";
       };
       packageRequires = [ ];
       meta = {
