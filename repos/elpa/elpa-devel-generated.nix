@@ -3245,10 +3245,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.39.1.0.20261224.1";
+      version = "1.40.0.0.20261226.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ellama-1.39.1.0.20261224.1.tar";
-        sha256 = "05qd2mmz69703xs8dai11pfx4cc6hpg5lfgvxmjv57rpvp07p0c9";
+        url = "https://elpa.gnu.org/devel/ellama-1.40.0.0.20261226.1.tar";
+        sha256 = "12ysd7ypddvhvz9db5s1a2z7nhlnqdwqspi2y775gi81vmms7n34";
       };
       packageRequires = [
         compat
@@ -3581,10 +3581,10 @@
     elpaBuild {
       pname = "ess";
       ename = "ess";
-      version = "26.5.0.0.20261218.10";
+      version = "26.5.0.0.20261226.12";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ess-26.5.0.0.20261218.10.tar";
-        sha256 = "02j9fv97f7vdpvwjicw6cdc184fslc4z97y7ihq62ql0d7jb6p6m";
+        url = "https://elpa.gnu.org/devel/ess-26.5.0.0.20261226.12.tar";
+        sha256 = "1v1s5nbqz2dsg16vacg3dpakbqqmhl4abnc7cj8d0z9fc7jnihh7";
       };
       packageRequires = [ ];
       meta = {
@@ -4094,10 +4094,10 @@
     elpaBuild {
       pname = "futur";
       ename = "futur";
-      version = "2.1.0.20261224.2";
+      version = "2.1.0.20261226.3";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/futur-2.1.0.20261224.2.tar";
-        sha256 = "143b2da6xndy7bg1kr3r5yrqqjgf2mhfhd7kw7cgi0py1hxr51l3";
+        url = "https://elpa.gnu.org/devel/futur-2.1.0.20261226.3.tar";
+        sha256 = "1wrgqbj7m2v79di58sy511ffbjkd9nchc94cjm0my1dmkq9873gg";
       };
       packageRequires = [ ];
       meta = {
