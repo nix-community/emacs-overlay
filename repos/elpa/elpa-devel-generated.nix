@@ -6026,10 +6026,10 @@
     elpaBuild {
       pname = "mathjax";
       ename = "mathjax";
-      version = "0.1.0.20251012.85017";
+      version = "0.1.0.20261227.3";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/mathjax-0.1.0.20251012.85017.tar";
-        sha256 = "1yd547wvnp2f8pd6n9n52xk4h117301rix9x8lpxpabfhw0fxq2d";
+        url = "https://elpa.gnu.org/devel/mathjax-0.1.0.20261227.3.tar";
+        sha256 = "1mhx5zb9g1acax37n7r6zqx8gy8gbz0rxiaa8909lwv117pbqgfn";
       };
       packageRequires = [ ];
       meta = {
@@ -6933,10 +6933,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261226.1380";
+      version = "10.0pre0.20261227.1383";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261226.1380.tar";
-        sha256 = "00hcnnd0c5pcck2pshnhyzffcc5xwiin6bfcxnpjmlpg37nz7vpz";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261227.1383.tar";
+        sha256 = "0c6hkjw69gxb8ihmh0s103wsk4gchrxi2l4kmfvap4j93wbabmba";
       };
       packageRequires = [ compat ];
       meta = {
