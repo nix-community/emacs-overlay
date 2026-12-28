@@ -3096,10 +3096,10 @@
     elpaBuild {
       pname = "hermes";
       ename = "hermes";
-      version = "0.9.10.0.20261227.0";
+      version = "0.9.12.0.20261227.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/hermes-0.9.10.0.20261227.0.tar";
-        sha256 = "1vihfrpi5p9zv3lslfp4nlgkg84m3irw76rxkkd60m5m5s1nz4cc";
+        url = "https://elpa.nongnu.org/nongnu-devel/hermes-0.9.12.0.20261227.0.tar";
+        sha256 = "1iwh8vik0l8qpg473jq2gjn81nvflczdip6kv81lzb5005p2s4ws";
       };
       packageRequires = [
         keymap-popup
@@ -3911,10 +3911,10 @@
     elpaBuild {
       pname = "markdown-mode";
       ename = "markdown-mode";
-      version = "2.9alpha0.20261225.36";
+      version = "2.9alpha0.20261228.41";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/markdown-mode-2.9alpha0.20261225.36.tar";
-        sha256 = "099iav4ykai3rgn6a32c244aj5vn1yr4qa7kf2hqr1kx1yh2ghxy";
+        url = "https://elpa.nongnu.org/nongnu-devel/markdown-mode-2.9alpha0.20261228.41.tar";
+        sha256 = "12dj5cvphc6m9i67jx27b9ignwj1f4hanl01178j3rbk060dyzfc";
       };
       packageRequires = [ ];
       meta = {
