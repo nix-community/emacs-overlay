@@ -3113,10 +3113,10 @@
     elpaBuild {
       pname = "hermes";
       ename = "hermes";
-      version = "0.9.7";
+      version = "0.9.10";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/hermes-0.9.7.tar";
-        sha256 = "0nwm9syfglxkvjm14qkzmc7528k1ya3s1hj2qig1fdfl3bb4vgsc";
+        url = "https://elpa.nongnu.org/nongnu/hermes-0.9.10.tar";
+        sha256 = "0ypr9vqc3sjnrzy28vsgzrqjnywc1wyqf9wa8w7xndl6lnwk99zj";
       };
       packageRequires = [
         keymap-popup
