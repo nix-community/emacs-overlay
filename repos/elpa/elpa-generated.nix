@@ -1798,10 +1798,10 @@
     elpaBuild {
       pname = "crdt";
       ename = "crdt";
-      version = "0.3.10";
+      version = "0.3.11";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/crdt-0.3.10.tar";
-        sha256 = "1n1b6y0cd3n8nai2r07nzvm2920mmw2zb10rvmq2cffbjnkl9833";
+        url = "https://elpa.gnu.org/packages/crdt-0.3.11.tar";
+        sha256 = "1wlyz97jmbb3q35hl5q2bycvidp0pdf5vhmgj03i5518kz9cwji1";
       };
       packageRequires = [ ];
       meta = {
@@ -3182,10 +3182,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.40.0";
+      version = "1.43.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/ellama-1.40.0.tar";
-        sha256 = "19ppjwi932jjp8gm2qc50dsaj50n586pfrjh4c3fxs4jmj0pc7kx";
+        url = "https://elpa.gnu.org/packages/ellama-1.43.1.tar";
+        sha256 = "14zj3d4h9fsnlfz113rjd2camg851zf6a46d6kfaji1wh5xggsrw";
       };
       packageRequires = [
         compat
@@ -9149,10 +9149,10 @@
     elpaBuild {
       pname = "spacious-padding";
       ename = "spacious-padding";
-      version = "0.9.1";
+      version = "0.9.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/spacious-padding-0.9.1.tar";
-        sha256 = "1kkf66ydnf99qcnchi73k9w18lgw39chv89r7qm4w79y7k8f5lxz";
+        url = "https://elpa.gnu.org/packages/spacious-padding-0.9.2.tar";
+        sha256 = "13vg0zlngi2srcqcq2rld2nrkxqbkxzs2xqyxk5rnp6jy2bgy2kr";
       };
       packageRequires = [ ];
       meta = {

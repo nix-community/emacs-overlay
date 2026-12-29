@@ -461,10 +461,10 @@
     elpaBuild {
       pname = "auctex";
       ename = "auctex";
-      version = "14.2.1.0.20261225.5";
+      version = "14.2.1.0.20261228.6";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/auctex-14.2.1.0.20261225.5.tar";
-        sha256 = "0hh6x2cryiy5693dn3cljsgw6rhvskg0lqasqrizm730qigr32wp";
+        url = "https://elpa.gnu.org/devel/auctex-14.2.1.0.20261228.6.tar";
+        sha256 = "1xkhsmjn642rxjlkd0jsd520rcn0399c93llpv8zw315g5gg07fj";
       };
       packageRequires = [ ];
       meta = {
@@ -1818,10 +1818,10 @@
     elpaBuild {
       pname = "crdt";
       ename = "crdt";
-      version = "0.3.10.0.20261226.0";
+      version = "0.3.11.0.20261228.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/crdt-0.3.10.0.20261226.0.tar";
-        sha256 = "0fq6p0k6f32fb8z2qj6ry7fsnz1kbqmi57l012bnqx7wn82g193q";
+        url = "https://elpa.gnu.org/devel/crdt-0.3.11.0.20261228.0.tar";
+        sha256 = "12jwwm97l0c8zxfmmsw6yp11l9si3jlydcp3bq1ixa5sf5601byq";
       };
       packageRequires = [ ];
       meta = {
@@ -2813,16 +2813,17 @@
       elpaBuild,
       fetchurl,
       lib,
+      modus-themes,
     }:
     elpaBuild {
       pname = "doric-themes";
       ename = "doric-themes";
-      version = "1.4.0.0.20261218.6";
+      version = "1.4.0.0.20261228.7";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/doric-themes-1.4.0.0.20261218.6.tar";
-        sha256 = "0zwn5c1c2fjjwhzpxdbv1jx7jpq04y2nvzaaya58jsnwg6hyyyc8";
+        url = "https://elpa.gnu.org/devel/doric-themes-1.4.0.0.20261228.7.tar";
+        sha256 = "0nlndm9km26gk7wg8d1cn796vkh2150qj3qqprh5i2y5kybx70hb";
       };
-      packageRequires = [ ];
+      packageRequires = [ modus-themes ];
       meta = {
         homepage = "https://elpa.gnu.org/devel/doric-themes.html";
         license = lib.licenses.free;
@@ -3245,10 +3246,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.40.0.0.20261226.1";
+      version = "1.43.1.0.20261228.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ellama-1.40.0.0.20261226.1.tar";
-        sha256 = "12ysd7ypddvhvz9db5s1a2z7nhlnqdwqspi2y775gi81vmms7n34";
+        url = "https://elpa.gnu.org/devel/ellama-1.43.1.0.20261228.1.tar";
+        sha256 = "0lf0r5zjz6f1a1xn0y7xn8i2z1wn801vp04h4az3dpcz79s8wmy7";
       };
       packageRequires = [
         compat
@@ -5723,10 +5724,10 @@
     elpaBuild {
       pname = "llm";
       ename = "llm";
-      version = "0.34.2.0.20261228.4";
+      version = "0.34.2.0.20261228.5";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/llm-0.34.2.0.20261228.4.tar";
-        sha256 = "01ll2xal99jbh7miwfcyc6r5i7insiy1ppjgcsg4cfsvh8rr4wj8";
+        url = "https://elpa.gnu.org/devel/llm-0.34.2.0.20261228.5.tar";
+        sha256 = "0ai7fs0jalnxwl38q4xg13ja85d4vhdrm79fjvbgs7kmn625nd1m";
       };
       packageRequires = [
         compat
@@ -6355,10 +6356,10 @@
     elpaBuild {
       pname = "modus-themes";
       ename = "modus-themes";
-      version = "5.3.0.0.20261226.81";
+      version = "5.3.0.0.20261228.82";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261226.81.tar";
-        sha256 = "0dh9i54qlg0cp6fxfnqlrxm8p8iqjy7amsim9jjk81hn8gdbbba1";
+        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261228.82.tar";
+        sha256 = "03x129jj01x9w2c0afqf4q60cig9x1a992my5ar9drc5g5xlk5xb";
       };
       packageRequires = [ ];
       meta = {
@@ -6933,10 +6934,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261228.1384";
+      version = "10.0pre0.20261228.1385";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261228.1384.tar";
-        sha256 = "082pr6yd0d3m1rm8yisf28yvkmahrznvwsvikkvl2fk5s5izc26m";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261228.1385.tar";
+        sha256 = "03v07bsy3828fnl02fqq8cxarrhkinhrsyz81hn0hhd4xqaih1p1";
       };
       packageRequires = [ compat ];
       meta = {
@@ -9320,10 +9321,10 @@
     elpaBuild {
       pname = "spacious-padding";
       ename = "spacious-padding";
-      version = "0.9.1.0.20261019.1";
+      version = "0.9.2.0.20261228.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/spacious-padding-0.9.1.0.20261019.1.tar";
-        sha256 = "1jap1qv5g7n5qa9w6cqs944i6gw49j1f0cgkj5vkxay5ihl1s5j3";
+        url = "https://elpa.gnu.org/devel/spacious-padding-0.9.2.0.20261228.0.tar";
+        sha256 = "1mspbgkkyy85p2jfni1cx1awbkd58n0hyk3brjadw6qrz1gk8ypc";
       };
       packageRequires = [ ];
       meta = {
