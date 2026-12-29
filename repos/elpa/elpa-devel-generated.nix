@@ -1818,10 +1818,10 @@
     elpaBuild {
       pname = "crdt";
       ename = "crdt";
-      version = "0.3.11.0.20261228.0";
+      version = "0.3.11.0.20261228.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/crdt-0.3.11.0.20261228.0.tar";
-        sha256 = "12jwwm97l0c8zxfmmsw6yp11l9si3jlydcp3bq1ixa5sf5601byq";
+        url = "https://elpa.gnu.org/devel/crdt-0.3.11.0.20261228.1.tar";
+        sha256 = "14p27lw5x3ir1dlpnn6z936ygzq8kaz7mlq2jb2813s7ip0r7i53";
       };
       packageRequires = [ ];
       meta = {
@@ -2818,10 +2818,10 @@
     elpaBuild {
       pname = "doric-themes";
       ename = "doric-themes";
-      version = "1.4.0.0.20261228.7";
+      version = "1.4.0.0.20261229.9";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/doric-themes-1.4.0.0.20261228.7.tar";
-        sha256 = "0nlndm9km26gk7wg8d1cn796vkh2150qj3qqprh5i2y5kybx70hb";
+        url = "https://elpa.gnu.org/devel/doric-themes-1.4.0.0.20261229.9.tar";
+        sha256 = "1pkpy9dqap171mvfsxj9j4k5d9pa7cmp6yk34v6jnpylghj73875";
       };
       packageRequires = [ modus-themes ];
       meta = {
@@ -5724,10 +5724,10 @@
     elpaBuild {
       pname = "llm";
       ename = "llm";
-      version = "0.34.2.0.20261228.5";
+      version = "0.35.0.0.20261228.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/llm-0.34.2.0.20261228.5.tar";
-        sha256 = "0ai7fs0jalnxwl38q4xg13ja85d4vhdrm79fjvbgs7kmn625nd1m";
+        url = "https://elpa.gnu.org/devel/llm-0.35.0.0.20261228.0.tar";
+        sha256 = "0h7m79bcn0cz4p7sm69b2z2vi9dy7maf8y2pfa6gsn91b7bp47cf";
       };
       packageRequires = [
         compat
@@ -10171,10 +10171,10 @@
     elpaBuild {
       pname = "tramp";
       ename = "tramp";
-      version = "2.8.2.5.0.20261129.0";
+      version = "2.8.2.6.0.20261229.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/tramp-2.8.2.5.0.20261129.0.tar";
-        sha256 = "173zqn91c9yj4bsgi2611mhw6l8gdn4f5yqrbkmgqlir3c3lh084";
+        url = "https://elpa.gnu.org/devel/tramp-2.8.2.6.0.20261229.0.tar";
+        sha256 = "0k4f06i9gd053xq0pbsyyviacr9fl5kp1v4fz3if6ixh9wfd25hd";
       };
       packageRequires = [ ];
       meta = {

@@ -5662,10 +5662,10 @@
     elpaBuild {
       pname = "llm";
       ename = "llm";
-      version = "0.34.2";
+      version = "0.35.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/llm-0.34.2.tar";
-        sha256 = "06094w9w7hvv0an3rqdidq28cjbymay62l6s83giq39441zz922g";
+        url = "https://elpa.gnu.org/packages/llm-0.35.0.tar";
+        sha256 = "02c0jl0sk0qnblhayqzm4xypm03iflfyq6nhv07c1z1sj30d3gn4";
       };
       packageRequires = [
         compat
@@ -9953,10 +9953,10 @@
     elpaBuild {
       pname = "tramp";
       ename = "tramp";
-      version = "2.8.2.5";
+      version = "2.8.2.6";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/tramp-2.8.2.5.tar";
-        sha256 = "0qc71ydbn3r25c3shm153i3ngjh0wlv9ngx7hha1l00zy3mshvix";
+        url = "https://elpa.gnu.org/packages/tramp-2.8.2.6.tar";
+        sha256 = "1hp9k5pd0ab01xzp0xqwvx6nwh832v7v5q2bln6ss2yn3zmfdnlx";
       };
       packageRequires = [ ];
       meta = {
