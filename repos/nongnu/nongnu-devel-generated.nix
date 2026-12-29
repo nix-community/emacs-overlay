@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261225.284";
+      version = "2.1.0snapshot0.20261228.286";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261225.284.tar";
-        sha256 = "1b6xpflr69jw7fw7797zvmhxrm6d02pa4c6mj08iz6af85v7zfgw";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261228.286.tar";
+        sha256 = "0b3glcab2vlzqjj4nw24nl4banxb68zvq87sxnx4shrw9xgv96xp";
       };
       packageRequires = [
         clojure-mode
@@ -3096,10 +3096,10 @@
     elpaBuild {
       pname = "hermes";
       ename = "hermes";
-      version = "0.9.12.0.20261227.0";
+      version = "0.9.13.0.20261228.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/hermes-0.9.12.0.20261227.0.tar";
-        sha256 = "1iwh8vik0l8qpg473jq2gjn81nvflczdip6kv81lzb5005p2s4ws";
+        url = "https://elpa.nongnu.org/nongnu-devel/hermes-0.9.13.0.20261228.0.tar";
+        sha256 = "0455w7z7a15c2lsk5ys9wa7hy67k9ddhdcyj31iqllsmmd6a0gm0";
       };
       packageRequires = [
         keymap-popup
@@ -5221,10 +5221,10 @@
     elpaBuild {
       pname = "rust-mode";
       ename = "rust-mode";
-      version = "1.0.6.0.20261227.57";
+      version = "1.0.6.0.20261228.59";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/rust-mode-1.0.6.0.20261227.57.tar";
-        sha256 = "1b1ban2yddk6ssaxaj52r44cax82axagn12lb5aqyf0n0g89g799";
+        url = "https://elpa.nongnu.org/nongnu-devel/rust-mode-1.0.6.0.20261228.59.tar";
+        sha256 = "1knh778w8xpc35zylvbdx1cbin77npc8bcsgxmsga44fkach5qg2";
       };
       packageRequires = [ ];
       meta = {
@@ -5461,10 +5461,10 @@
     elpaBuild {
       pname = "slime";
       ename = "slime";
-      version = "2.32snapshot0.20261222.92";
+      version = "2.32snapshot0.20261228.96";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/slime-2.32snapshot0.20261222.92.tar";
-        sha256 = "0n0vawa2sd2bvqr05x98zmf7dyh19m1nmapjf0gw9kdfdv91h2zm";
+        url = "https://elpa.nongnu.org/nongnu-devel/slime-2.32snapshot0.20261228.96.tar";
+        sha256 = "0w34v5ibfvqwljfqa1k8k9nlzr5j05c0j119i9v224mhh13x1cvg";
       };
       packageRequires = [ macrostep ];
       meta = {
