@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261228.287";
+      version = "2.1.0snapshot0.20261229.288";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261228.287.tar";
-        sha256 = "0d6znjarfpyyzsfja4mqbb3g43g3z13avvkyridrzv78i9qqskkm";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261229.288.tar";
+        sha256 = "1abga9jcsncfz31w49rqxkdsl286zi2syds4apnbvvmm7fjvl186";
       };
       packageRequires = [
         clojure-mode
@@ -1676,10 +1676,10 @@
     elpaBuild {
       pname = "evil-collection";
       ename = "evil-collection";
-      version = "3.0.3.0.20261213.21";
+      version = "3.0.3.0.20261229.23";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/evil-collection-3.0.3.0.20261213.21.tar";
-        sha256 = "19jkz2s1954zhhq6hhghjamsic410hcqz9dldx1jyz16n99xx20g";
+        url = "https://elpa.nongnu.org/nongnu-devel/evil-collection-3.0.3.0.20261229.23.tar";
+        sha256 = "0s1qmn7rwaiz9d8jbs9ggay1zzz0sby1xl7dr0mygbc10w6r3nbd";
       };
       packageRequires = [ evil ];
       meta = {
@@ -3096,10 +3096,10 @@
     elpaBuild {
       pname = "hermes";
       ename = "hermes";
-      version = "0.9.13.0.20261228.0";
+      version = "0.9.14.0.20261229.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/hermes-0.9.13.0.20261228.0.tar";
-        sha256 = "0455w7z7a15c2lsk5ys9wa7hy67k9ddhdcyj31iqllsmmd6a0gm0";
+        url = "https://elpa.nongnu.org/nongnu-devel/hermes-0.9.14.0.20261229.0.tar";
+        sha256 = "0mf1xxmr85565msbghw519604kl1ai3m0akvhha0n3kgmpsk0484";
       };
       packageRequires = [
         keymap-popup
@@ -4595,10 +4595,10 @@
     elpaBuild {
       pname = "package-lint";
       ename = "package-lint";
-      version = "0.26.0.20260903.32";
+      version = "0.26.0.20261229.35";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/package-lint-0.26.0.20260903.32.tar";
-        sha256 = "1zkdbf1x7bdnqkkk1qkdjbnyn15in29j3fpzaf80jkbyq5l028rj";
+        url = "https://elpa.nongnu.org/nongnu-devel/package-lint-0.26.0.20261229.35.tar";
+        sha256 = "0vhkzxmq8mmnz7anqxi1dr43psqz5yqwnxdjl8s0ziyzn05827fz";
       };
       packageRequires = [ let-alist ];
       meta = {
