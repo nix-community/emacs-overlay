@@ -2363,10 +2363,10 @@
     elpaBuild {
       pname = "devdocs";
       ename = "devdocs";
-      version = "0.7.0.20261110.2";
+      version = "0.7.0.20261229.7";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/devdocs-0.7.0.20261110.2.tar";
-        sha256 = "0flsbqq11rmi9zaz26s0fzhsqck58ahyvzj2scdv8w0nhvisl97c";
+        url = "https://elpa.gnu.org/devel/devdocs-0.7.0.20261229.7.tar";
+        sha256 = "00bq1cbna011yh5s4zzarimhrc37f0xnrxxsp96rzzlacqm1k68k";
       };
       packageRequires = [ compat ];
       meta = {
@@ -3246,10 +3246,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.43.1.0.20261228.1";
+      version = "1.44.0.0.20261229.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ellama-1.43.1.0.20261228.1.tar";
-        sha256 = "0lf0r5zjz6f1a1xn0y7xn8i2z1wn801vp04h4az3dpcz79s8wmy7";
+        url = "https://elpa.gnu.org/devel/ellama-1.44.0.0.20261229.1.tar";
+        sha256 = "0s0xn5f444lamzq2hz14y9z2clgfbjskvw0468by2lgzkl25b3yr";
       };
       packageRequires = [
         compat
@@ -6027,10 +6027,10 @@
     elpaBuild {
       pname = "mathjax";
       ename = "mathjax";
-      version = "0.1.0.20261227.3";
+      version = "0.1.0.20261229.6";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/mathjax-0.1.0.20261227.3.tar";
-        sha256 = "1mhx5zb9g1acax37n7r6zqx8gy8gbz0rxiaa8909lwv117pbqgfn";
+        url = "https://elpa.gnu.org/devel/mathjax-0.1.0.20261229.6.tar";
+        sha256 = "0yjc4cqpyavlba89vm0w1h5gyxssdk7nvryc454yn9pkjsvp4jwy";
       };
       packageRequires = [ ];
       meta = {
@@ -6934,10 +6934,10 @@
     elpaBuild {
       pname = "org";
       ename = "org";
-      version = "10.0pre0.20261228.1385";
+      version = "10.0pre0.20261229.1389";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261228.1385.tar";
-        sha256 = "03v07bsy3828fnl02fqq8cxarrhkinhrsyz81hn0hhd4xqaih1p1";
+        url = "https://elpa.gnu.org/devel/org-10.0pre0.20261229.1389.tar";
+        sha256 = "1jy6jbhkmisd6yprl4psy10imxhfnxxqmazkg67rhk8brckb6yyb";
       };
       packageRequires = [ compat ];
       meta = {
