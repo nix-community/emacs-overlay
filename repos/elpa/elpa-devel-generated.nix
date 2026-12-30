@@ -1414,10 +1414,10 @@
     elpaBuild {
       pname = "company";
       ename = "company";
-      version = "1.3.1.0.20261228.39";
+      version = "1.3.1.0.20261230.40";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/company-1.3.1.0.20261228.39.tar";
-        sha256 = "0szr8ia5n13wpdf5yds2mzxw43a607qm9707ycfzy6rkd03v8dwb";
+        url = "https://elpa.gnu.org/devel/company-1.3.1.0.20261230.40.tar";
+        sha256 = "15w6mdva20ls25gklcpd6cay6irzvyna88f9zcfds8pw2r96sria";
       };
       packageRequires = [ posframe ];
       meta = {
@@ -3246,10 +3246,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.44.0.0.20261229.1";
+      version = "1.44.2.0.20261229.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ellama-1.44.0.0.20261229.1.tar";
-        sha256 = "0s0xn5f444lamzq2hz14y9z2clgfbjskvw0468by2lgzkl25b3yr";
+        url = "https://elpa.gnu.org/devel/ellama-1.44.2.0.20261229.1.tar";
+        sha256 = "1wm6zzqiv2dicbc7ndq3zc521mmhj9p6v0p49fpzy7jb882b6prx";
       };
       packageRequires = [
         compat
@@ -6356,10 +6356,10 @@
     elpaBuild {
       pname = "modus-themes";
       ename = "modus-themes";
-      version = "5.3.0.0.20261228.82";
+      version = "5.3.0.0.20261230.87";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261228.82.tar";
-        sha256 = "03x129jj01x9w2c0afqf4q60cig9x1a992my5ar9drc5g5xlk5xb";
+        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261230.87.tar";
+        sha256 = "12an5a44c4lpih45gd3ff2wv0ak3mila8z4vk9fcswhsmkxmyhia";
       };
       packageRequires = [ ];
       meta = {
