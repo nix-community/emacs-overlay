@@ -2144,10 +2144,10 @@
     elpaBuild {
       pname = "denote-data";
       ename = "denote-data";
-      version = "0.1.3.0.20261217.0";
+      version = "0.1.3.0.20261230.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/denote-data-0.1.3.0.20261217.0.tar";
-        sha256 = "1xrjnf54g4n4v6j0a4zdah3rv4g0dxp2z3hyzpb33994nnvlcfhk";
+        url = "https://elpa.gnu.org/devel/denote-data-0.1.3.0.20261230.2.tar";
+        sha256 = "0xvn06z14dpzy79y3i804sgdrp4lrvw8xsp82kfw3lzyvxmc4sw0";
       };
       packageRequires = [ denote ];
       meta = {
@@ -2818,10 +2818,10 @@
     elpaBuild {
       pname = "doric-themes";
       ename = "doric-themes";
-      version = "1.4.0.0.20261230.11";
+      version = "1.4.0.0.20261231.12";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/doric-themes-1.4.0.0.20261230.11.tar";
-        sha256 = "096p1vv6zjlsl9m1w3s69dy9j2z6s836vsvgs4fh14x7cvvn1z3x";
+        url = "https://elpa.gnu.org/devel/doric-themes-1.4.0.0.20261231.12.tar";
+        sha256 = "069m2p5dxwzv8jmsg9p40bwsky5s90w6r8arwzd5hv90lri6jp81";
       };
       packageRequires = [ modus-themes ];
       meta = {
@@ -3246,10 +3246,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.44.2.0.20261229.1";
+      version = "1.44.3.0.20261231.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ellama-1.44.2.0.20261229.1.tar";
-        sha256 = "1wm6zzqiv2dicbc7ndq3zc521mmhj9p6v0p49fpzy7jb882b6prx";
+        url = "https://elpa.gnu.org/devel/ellama-1.44.3.0.20261231.1.tar";
+        sha256 = "1lgpv9j2fb52lg3iisyj44xrsh98ajxbcmx8ds72saavaf36s88j";
       };
       packageRequires = [
         compat
@@ -6356,10 +6356,10 @@
     elpaBuild {
       pname = "modus-themes";
       ename = "modus-themes";
-      version = "5.3.0.0.20261230.89";
+      version = "5.3.0.0.20261231.107";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261230.89.tar";
-        sha256 = "0y2qks7wimqfl81c7q4hdmb0j971a80idqxgrk9w1ixiwsfqgxf0";
+        url = "https://elpa.gnu.org/devel/modus-themes-5.3.0.0.20261231.107.tar";
+        sha256 = "00ichrsw9cixv1f1hx5yyjp5c97lgypgdq9vns7jr46w67vmpcwm";
       };
       packageRequires = [ ];
       meta = {
@@ -6955,10 +6955,10 @@
     elpaBuild {
       pname = "org-agenda-notify";
       ename = "org-agenda-notify";
-      version = "1.1.3.0.20261223.2";
+      version = "1.1.4.0.20261230.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/org-agenda-notify-1.1.3.0.20261223.2.tar";
-        sha256 = "0pbic19dcykrgwmlmi1kzwa64zwaila2v14mxw2hsi1lnh98spb0";
+        url = "https://elpa.gnu.org/devel/org-agenda-notify-1.1.4.0.20261230.0.tar";
+        sha256 = "1d6bfjq2il6xa7rwk7wavyqn90vqp5wczal624vyjjgc2y2msx21";
       };
       packageRequires = [ ];
       meta = {

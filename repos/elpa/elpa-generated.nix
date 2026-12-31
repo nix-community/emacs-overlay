@@ -3182,10 +3182,10 @@
     elpaBuild {
       pname = "ellama";
       ename = "ellama";
-      version = "1.44.2";
+      version = "1.44.3";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/ellama-1.44.2.tar";
-        sha256 = "11lzng0i1llc69wk2mq40fl4h6mrak7zx500i2jz33vl7k4c12yp";
+        url = "https://elpa.gnu.org/packages/ellama-1.44.3.tar";
+        sha256 = "1qz8zqp3hjglc7lzd1svcakqk0zdq0y8y3w99dv8gyp2k4xmvw9v";
       };
       packageRequires = [
         compat
@@ -6886,10 +6886,10 @@
     elpaBuild {
       pname = "org-agenda-notify";
       ename = "org-agenda-notify";
-      version = "1.1.3";
+      version = "1.1.4";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/org-agenda-notify-1.1.3.tar";
-        sha256 = "0gx0ma7yiqqj05dz9yj7jkflzihs9xm97wm1abyl47xsf2x1zhqf";
+        url = "https://elpa.gnu.org/packages/org-agenda-notify-1.1.4.tar";
+        sha256 = "1b3lg0k5q3is48p4ff0qp1zl78cybyp8jcsdjvxhahnanzjmaxn8";
       };
       packageRequires = [ ];
       meta = {
