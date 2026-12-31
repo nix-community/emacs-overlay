@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20261230.292";
+      version = "2.1.0snapshot0.20261231.294";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261230.292.tar";
-        sha256 = "11qrgj13b7ma0nvav1hv00h0xdkc3xm8wbwcpx005r3124yr931z";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20261231.294.tar";
+        sha256 = "0imd1qw3hg4i8x5wcnwrfpb1qd9nqdsgyzdc86gjg9g63ang14n7";
       };
       packageRequires = [
         clojure-mode
@@ -4944,10 +4944,10 @@
     elpaBuild {
       pname = "projectile";
       ename = "projectile";
-      version = "3.6.0snapshot0.20261130.1";
+      version = "3.6.0snapshot0.20261231.6";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/projectile-3.6.0snapshot0.20261130.1.tar";
-        sha256 = "1x10hny3f3byzbgzza37lkwqlgkbwnjplwj3h7v4200bmgc6kvyv";
+        url = "https://elpa.nongnu.org/nongnu-devel/projectile-3.6.0snapshot0.20261231.6.tar";
+        sha256 = "11f5kgxzpf64pvnp8zbi1h4ddvirk4gx9yaf6w2br0sfilxc3a8j";
       };
       packageRequires = [ compat ];
       meta = {
@@ -6167,10 +6167,10 @@
     elpaBuild {
       pname = "undo-fu-session";
       ename = "undo-fu-session";
-      version = "0.8.0.20260209.75408";
+      version = "0.8.0.20261231.3";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/undo-fu-session-0.8.0.20260209.75408.tar";
-        sha256 = "1238b4i83sw5rylh73i4bd4qdm7g4hpwpas7ynyyq000zfj52jas";
+        url = "https://elpa.nongnu.org/nongnu-devel/undo-fu-session-0.8.0.20261231.3.tar";
+        sha256 = "0jrwp1r9fcbig59wpmi0142wyn2h06470n76l1hz0g51awlvnajq";
       };
       packageRequires = [ ];
       meta = {
