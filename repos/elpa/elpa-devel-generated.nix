@@ -333,10 +333,10 @@
     elpaBuild {
       pname = "altcaps";
       ename = "altcaps";
-      version = "1.3.0.0.20261230.10";
+      version = "1.3.0.0.20270101.12";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/altcaps-1.3.0.0.20261230.10.tar";
-        sha256 = "10yhk7gaxsrbpaki7nnmwpgci3s73m2nslsddc25k8sda2hr090r";
+        url = "https://elpa.gnu.org/devel/altcaps-1.3.0.0.20270101.12.tar";
+        sha256 = "0233ncvys6j3pf0jrzbqg1vmj6hp7ynq2pba39slhcd3lsqzqg4g";
       };
       packageRequires = [ ];
       meta = {
@@ -719,10 +719,10 @@
     elpaBuild {
       pname = "beframe";
       ename = "beframe";
-      version = "1.6.1.0.20261230.2";
+      version = "1.6.1.0.20270101.3";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/beframe-1.6.1.0.20261230.2.tar";
-        sha256 = "14yryfi74c6hi3m2aywn9lk2aha2ax2p6840x6qa6hdckfc10flq";
+        url = "https://elpa.gnu.org/devel/beframe-1.6.1.0.20270101.3.tar";
+        sha256 = "0d7v742y3f8xgmnhp4c825ngjh29dmbpni7szhckw6h33fh12v4i";
       };
       packageRequires = [ ];
       meta = {
@@ -2818,10 +2818,10 @@
     elpaBuild {
       pname = "doric-themes";
       ename = "doric-themes";
-      version = "1.4.0.0.20261231.12";
+      version = "1.4.0.0.20270101.13";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/doric-themes-1.4.0.0.20261231.12.tar";
-        sha256 = "069m2p5dxwzv8jmsg9p40bwsky5s90w6r8arwzd5hv90lri6jp81";
+        url = "https://elpa.gnu.org/devel/doric-themes-1.4.0.0.20270101.13.tar";
+        sha256 = "1gvc3ibczhma3hwi30mh27pqwk0g625wyv314hpzbq39nkah91c8";
       };
       packageRequires = [ modus-themes ];
       meta = {
