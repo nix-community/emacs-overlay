@@ -1243,10 +1243,10 @@
     elpaBuild {
       pname = "ebuild-mode";
       ename = "ebuild-mode";
-      version = "1.91.0.20261223.0";
+      version = "1.91.0.20261227.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/ebuild-mode-1.91.0.20261223.0.tar";
-        sha256 = "1jypxxrq7cwnj54wcwlr7f3alcxc387ddkqn6ar67928si7lvazf";
+        url = "https://elpa.nongnu.org/nongnu-devel/ebuild-mode-1.91.0.20261227.1.tar";
+        sha256 = "14zw45iswljd3r2iy3xqn7h9n7w70l786d6m79bbimjcq1q5d4js";
       };
       packageRequires = [ ];
       meta = {
@@ -5672,10 +5672,10 @@
     elpaBuild {
       pname = "subed";
       ename = "subed";
-      version = "1.5.6.0.20261222.0";
+      version = "1.5.6.0.20261231.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/subed-1.5.6.0.20261222.0.tar";
-        sha256 = "14f7jd10g5dh3bnghgi064wad5kcjsgxyrnbd0j6bgnymsrcr90c";
+        url = "https://elpa.nongnu.org/nongnu-devel/subed-1.5.6.0.20261231.1.tar";
+        sha256 = "0qijgw3vbksk972fxrmm1a06qgxc6gplqqban9bklghiw0wn558f";
       };
       packageRequires = [ ];
       meta = {
@@ -6167,10 +6167,10 @@
     elpaBuild {
       pname = "undo-fu-session";
       ename = "undo-fu-session";
-      version = "0.8.0.20261231.3";
+      version = "0.8.0.20261231.5";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/undo-fu-session-0.8.0.20261231.3.tar";
-        sha256 = "0jrwp1r9fcbig59wpmi0142wyn2h06470n76l1hz0g51awlvnajq";
+        url = "https://elpa.nongnu.org/nongnu-devel/undo-fu-session-0.8.0.20261231.5.tar";
+        sha256 = "0n13rrfjgccwdq9pw85v2w7xmz28pw9b3xzkg6yxvzya7r2pzxcn";
       };
       packageRequires = [ ];
       meta = {
