@@ -3518,10 +3518,10 @@
     elpaBuild {
       pname = "ess";
       ename = "ess";
-      version = "26.5.0";
+      version = "26.12.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/ess-26.5.0.tar";
-        sha256 = "07mfjhcnq3wn6q0dxc4yn5aqnvb9sfnwgi581b5283pfbszhxd29";
+        url = "https://elpa.gnu.org/packages/ess-26.12.0.tar";
+        sha256 = "01pvfhih3dg81w9xpnkhyifg0as3l7q0c75hjmdckm0aaql2bb30";
       };
       packageRequires = [ ];
       meta = {
@@ -7576,10 +7576,10 @@
     elpaBuild {
       pname = "plz-media-type";
       ename = "plz-media-type";
-      version = "0.2.4";
+      version = "0.2.5";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/plz-media-type-0.2.4.tar";
-        sha256 = "1gsq86zb3bsasryafhgxbln2sy1w722iz61pd6fi4j6xszb5pb32";
+        url = "https://elpa.gnu.org/packages/plz-media-type-0.2.5.tar";
+        sha256 = "1r5sl1qny5wxbs0ijqwgarag3lmrshkqclc2gvqw2qpnysr288cm";
       };
       packageRequires = [ plz ];
       meta = {

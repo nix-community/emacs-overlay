@@ -1342,10 +1342,10 @@
     elpaBuild {
       pname = "colorful-mode";
       ename = "colorful-mode";
-      version = "1.3.0.0.20261211.0";
+      version = "1.3.0.0.20261231.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/colorful-mode-1.3.0.0.20261211.0.tar";
-        sha256 = "0b4fg03d7ks1g8vhgr45d8j20g25sdx7ipkv2b9qfz55zmn67nkz";
+        url = "https://elpa.gnu.org/devel/colorful-mode-1.3.0.0.20261231.1.tar";
+        sha256 = "1hdhr9y1xj3zdj3vf75syqk1ykidbhgn67aryvjq3sj4rq86ljli";
       };
       packageRequires = [
         compat
@@ -3582,10 +3582,10 @@
     elpaBuild {
       pname = "ess";
       ename = "ess";
-      version = "26.5.0.0.20261226.12";
+      version = "26.12.0.0.20261231.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/ess-26.5.0.0.20261226.12.tar";
-        sha256 = "1v1s5nbqz2dsg16vacg3dpakbqqmhl4abnc7cj8d0z9fc7jnihh7";
+        url = "https://elpa.gnu.org/devel/ess-26.12.0.0.20261231.0.tar";
+        sha256 = "15w99rsdwrxfl520rf2rp2g7j4dfrwx5rz9gyjc2ymgcarbqd502";
       };
       packageRequires = [ ];
       meta = {
@@ -7623,10 +7623,10 @@
     elpaBuild {
       pname = "plz-event-source";
       ename = "plz-event-source";
-      version = "0.1.5pre0.20261107.2";
+      version = "0.1.5pre0.20261231.6";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/plz-event-source-0.1.5pre0.20261107.2.tar";
-        sha256 = "0k30gg38v93ndsq3sxrdcb40wcvhqdqfv11zxcdpwanprimkvmly";
+        url = "https://elpa.gnu.org/devel/plz-event-source-0.1.5pre0.20261231.6.tar";
+        sha256 = "0raa73z1n3dksrmj4bn0hdr79i4h1myz04q77dpwps3ihdvnh421";
       };
       packageRequires = [ plz-media-type ];
       meta = {
@@ -7645,10 +7645,10 @@
     elpaBuild {
       pname = "plz-media-type";
       ename = "plz-media-type";
-      version = "0.2.5pre0.20250412.0";
+      version = "0.2.6pre0.20261231.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/plz-media-type-0.2.5pre0.20250412.0.tar";
-        sha256 = "1agd1m6pxmqd7vkqvrv382fg76wx0kz9dxkbz0pwpf5p9dlpl6mm";
+        url = "https://elpa.gnu.org/devel/plz-media-type-0.2.6pre0.20261231.0.tar";
+        sha256 = "1k5qj3p42qg2x48xj8x4h0lrl4g9lpl05r1v1zcp1xbf8w34a1cf";
       };
       packageRequires = [ plz ];
       meta = {
@@ -8939,10 +8939,10 @@
     elpaBuild {
       pname = "shell-command-plus";
       ename = "shell-command+";
-      version = "2.5.0.0.20260516.144445";
+      version = "2.5.0.0.20261231.3";
       src = fetchurl {
-        url = "https://elpa.gnu.org/devel/shell-command+-2.5.0.0.20260516.144445.tar";
-        sha256 = "1s6zwc08jgxjrbbdz7nbw4698vyd0z3zfqmkkkqx5ihklm1i1156";
+        url = "https://elpa.gnu.org/devel/shell-command+-2.5.0.0.20261231.3.tar";
+        sha256 = "0ad9p7ja3dwk1056vzc125ap5idxprw5q6bc8b7xfp9x04wrdfqz";
       };
       packageRequires = [ ];
       meta = {
