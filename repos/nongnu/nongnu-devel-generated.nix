@@ -4944,10 +4944,10 @@
     elpaBuild {
       pname = "projectile";
       ename = "projectile";
-      version = "3.6.0snapshot0.20261231.6";
+      version = "3.6.0snapshot0.20270101.8";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/projectile-3.6.0snapshot0.20261231.6.tar";
-        sha256 = "11f5kgxzpf64pvnp8zbi1h4ddvirk4gx9yaf6w2br0sfilxc3a8j";
+        url = "https://elpa.nongnu.org/nongnu-devel/projectile-3.6.0snapshot0.20270101.8.tar";
+        sha256 = "161aa98w6m2g9ka9vcm5w418ivzs6xf679hgmp6rz50kbgfxwnvv";
       };
       packageRequires = [ compat ];
       meta = {
@@ -6167,10 +6167,10 @@
     elpaBuild {
       pname = "undo-fu-session";
       ename = "undo-fu-session";
-      version = "0.8.0.20261231.5";
+      version = "0.8.0.20261231.6";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/undo-fu-session-0.8.0.20261231.5.tar";
-        sha256 = "0n13rrfjgccwdq9pw85v2w7xmz28pw9b3xzkg6yxvzya7r2pzxcn";
+        url = "https://elpa.nongnu.org/nongnu-devel/undo-fu-session-0.8.0.20261231.6.tar";
+        sha256 = "15gaskn7wv9pf5gikhc75x6bdc978n99jxlck7qz2vdz66532cx4";
       };
       packageRequires = [ ];
       meta = {
