@@ -929,10 +929,10 @@
     elpaBuild {
       pname = "buffer-env";
       ename = "buffer-env";
-      version = "0.6";
+      version = "0.7";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/buffer-env-0.6.tar";
-        sha256 = "08qaw4y1sszhh97ih13vfrm0r1nn1k410f2wwvffvncxhqgxz5lv";
+        url = "https://elpa.gnu.org/packages/buffer-env-0.7.tar";
+        sha256 = "04mfzdh31qnyh0kfzyac0zyd3il9gjhfh079fg0fyfdwp5a1brlk";
       };
       packageRequires = [ compat ];
       meta = {
@@ -2322,10 +2322,10 @@
     elpaBuild {
       pname = "devdocs";
       ename = "devdocs";
-      version = "0.7";
+      version = "0.8";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/devdocs-0.7.tar";
-        sha256 = "0jwhfmllfbmv2xhkpicyg7mmj7vl9x5pld4vmv66rrl0ha47ahgr";
+        url = "https://elpa.gnu.org/packages/devdocs-0.8.tar";
+        sha256 = "19ii84hyijqj8wg0jsg6vybbqp1112qiyyjp1rzqbzyrlm9zgrig";
       };
       packageRequires = [ compat ];
       meta = {
@@ -2776,10 +2776,10 @@
     elpaBuild {
       pname = "drepl";
       ename = "drepl";
-      version = "0.4";
+      version = "0.5";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/drepl-0.4.tar";
-        sha256 = "161aga6jviba7h8iaid8dkrgli0wikm2zl9dfkzmj4xms3czgl24";
+        url = "https://elpa.gnu.org/packages/drepl-0.5.tar";
+        sha256 = "07ipchjfv6iafxha8n47hwwlnx1zs14wd79mwf8h5vz6mp6rvrd3";
       };
       packageRequires = [ comint-mime ];
       meta = {
@@ -5963,10 +5963,10 @@
     elpaBuild {
       pname = "mathjax";
       ename = "mathjax";
-      version = "0.1";
+      version = "0.2";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/mathjax-0.1.tar";
-        sha256 = "16023kbzkc2v455bx7l4pfy3j7z1iba7rpv0ykzk2rz21i4jan7w";
+        url = "https://elpa.gnu.org/packages/mathjax-0.2.tar";
+        sha256 = "02afsp6zydaks9qyii54sws5kxnp8yf40xblah89cydchsbkwi8x";
       };
       packageRequires = [ ];
       meta = {
@@ -6178,10 +6178,10 @@
     elpaBuild {
       pname = "minimail";
       ename = "minimail";
-      version = "0.5";
+      version = "0.6";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/minimail-0.5.tar";
-        sha256 = "1m1yn8f9mn3zqf7zc0691qaya5l504ry3afz2nmjycavzh8hzk5h";
+        url = "https://elpa.gnu.org/packages/minimail-0.6.tar";
+        sha256 = "0m8y6za3ak2y51m03vis4iysqipfhnvjjqlzfqdn0a7rzy9whrns";
       };
       packageRequires = [
         compat
@@ -7554,10 +7554,10 @@
     elpaBuild {
       pname = "plz-event-source";
       ename = "plz-event-source";
-      version = "0.1.4";
+      version = "0.2.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/plz-event-source-0.1.4.tar";
-        sha256 = "08jvmh51b2dsh4hx7kpskmnkp9w3224hk4lk3saxfhb62fpbiknl";
+        url = "https://elpa.gnu.org/packages/plz-event-source-0.2.0.tar";
+        sha256 = "0hcl1yxf0zd6xpzyqf0qcfbyp6x5w5aw6952yw0g406p96q7vzws";
       };
       packageRequires = [ plz-media-type ];
       meta = {
@@ -10058,21 +10058,19 @@
       fetchurl,
       lib,
       llama,
-      seq,
     }:
     elpaBuild {
       pname = "transient";
       ename = "transient";
-      version = "0.13.9";
+      version = "0.14.0";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/transient-0.13.9.tar";
-        sha256 = "15nvz1ygk6lb3n0729ph99jg6s30xzjwi5dvd5mgsc51mzn96w5g";
+        url = "https://elpa.gnu.org/packages/transient-0.14.0.tar";
+        sha256 = "1gx0xxpfrj0jz6f3n81llvihzypdaqpkp7kbqzh7wnq3niq1kmfj";
       };
       packageRequires = [
         compat
         cond-let
         llama
-        seq
       ];
       meta = {
         homepage = "https://elpa.gnu.org/packages/transient.html";
