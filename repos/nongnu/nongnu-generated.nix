@@ -787,10 +787,10 @@
     elpaBuild {
       pname = "cond-let";
       ename = "cond-let";
-      version = "1.1.5";
+      version = "1.1.7";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/cond-let-1.1.5.tar";
-        sha256 = "1rljnnzj9c8kn1hg4l07b2k14w7n0k9lkmx3c0nw2zxkmbzyn4nb";
+        url = "https://elpa.nongnu.org/nongnu/cond-let-1.1.7.tar";
+        sha256 = "17gj0miw5nsm1rdhkzs68nwsqcp0lcmf6fkrr3vafyv850qws2nd";
       };
       packageRequires = [ ];
       meta = {
@@ -3862,24 +3862,22 @@
       lib,
       llama,
       magit-section,
-      seq,
       transient,
       with-editor,
     }:
     elpaBuild {
       pname = "magit";
       ename = "magit";
-      version = "4.7.2";
+      version = "4.8.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/magit-4.7.2.tar";
-        sha256 = "0wk5849fvmqsvsyq6fnhf5nxqf9gha3216cv6968k4zngs4hjr3h";
+        url = "https://elpa.nongnu.org/nongnu/magit-4.8.0.tar";
+        sha256 = "1jryyr9k0qvzni9kqg522f0vpjsfbizaaqsx4z8pvx98qmyhxp2l";
       };
       packageRequires = [
         compat
         cond-let
         llama
         magit-section
-        seq
         transient
         with-editor
       ];
@@ -3897,21 +3895,19 @@
       fetchurl,
       lib,
       llama,
-      seq,
     }:
     elpaBuild {
       pname = "magit-section";
       ename = "magit-section";
-      version = "4.7.2";
+      version = "4.8.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/magit-section-4.7.2.tar";
-        sha256 = "0zbn9mjkn5jqmasgm2vsi7lqncfk2bvcn241b4h515wd4vl0ivvb";
+        url = "https://elpa.nongnu.org/nongnu/magit-section-4.8.0.tar";
+        sha256 = "1ylrqpgxp8sj4yzr2gbld6nb1wlrigzxq5ms8k9ygk908jzaqy5s";
       };
       packageRequires = [
         compat
         cond-let
         llama
-        seq
       ];
       meta = {
         homepage = "https://elpa.nongnu.org/nongnu/magit-section.html";
@@ -6445,10 +6441,10 @@
     elpaBuild {
       pname = "with-editor";
       ename = "with-editor";
-      version = "3.7.0";
+      version = "3.7.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu/with-editor-3.7.0.tar";
-        sha256 = "0k9dfm1jrqs4l2hyp8sgx7z2vvd3srnb0niav7f3bvf8qbapw671";
+        url = "https://elpa.nongnu.org/nongnu/with-editor-3.7.1.tar";
+        sha256 = "0gpqzsvwrsd6lanb3nh27s04v74q0xihf04y8sy1c26qrk7m8wmd";
       };
       packageRequires = [
         compat
